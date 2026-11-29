@@ -1,0 +1,414 @@
+{
+  "activities": {
+    "search-color": {
+      "title": "Procure algo vermelho",
+      "goal": "Reconhecer as cores e dizer o nome delas enquanto se movimenta pela casa.",
+      "materials": ["4 a 6 objetos grandes e coloridos (roupas, copos de plástico, almofadas)"],
+      "steps": [
+        "Deixe vários objetos de cores diferentes bem à vista em um cômodo.",
+        "Mostre algo vermelho para a criança e diga: “Você me traz algo vermelho como isto?”",
+        "Quando ela trouxer, diga o nome da cor e do objeto juntos.",
+        "Repita com outra cor enquanto ela estiver gostando."
+      ],
+      "variants": [
+        "Mais fácil: procurem uma cor só e deixe esse objeto bem à vista.",
+        "Mais difícil: peça duas coisas de uma vez, como “algo azul e algo amarelo”."
+      ],
+      "safety": "Use objetos maiores do que a boca da criança e deixe o caminho livre para ela não tropeçar.",
+      "tags": ["cores", "roupas", "copos", "almofadas", "rápido", "em casa"]
+    },
+    "search-soft": {
+      "title": "Tesouro macio",
+      "goal": "Explorar texturas com as mãos e aprender as palavras macio e duro.",
+      "materials": ["Coisas macias de casa (toalha, bichinho de pelúcia, almofada)", "Coisas duras e seguras (copo de plástico, colher de pau, caixa)"],
+      "steps": [
+        "Toque uma toalha junto com a criança e diga devagar: “macio”.",
+        "Toque uma colher de pau e diga: “duro”.",
+        "Peça para ela trazer algo macio do cômodo.",
+        "Depois peça algo duro e comparem os dois com as mãos."
+      ],
+      "variants": [
+        "Mais fácil: coloque três coisas no chão e deixe que ela escolha a macia.",
+        "Mais difícil: acrescente outras palavras, como áspero, liso ou fofinho."
+      ],
+      "safety": "Escolha objetos sem peças soltas nem pontas afiadas, e maiores do que a boca da criança.",
+      "tags": ["texturas", "pelúcias", "toalhas", "almofadas", "antes de dormir", "calmo"]
+    },
+    "search-hidden-toy": {
+      "title": "Cadê o ursinho?",
+      "goal": "Treinar a atenção e entender que as coisas continuam ali mesmo quando não as vemos.",
+      "materials": ["Um brinquedo grande de que ela goste muito (um ursinho, um carrinho grande, uma boneca)", "Uma manta ou uma caixa grande"],
+      "steps": [
+        "Mostre o brinquedo e diga que ele vai se esconder.",
+        "Esconda-o debaixo de uma manta enquanto a criança olha e pergunte: “Cadê?”",
+        "Quando ela encontrar, comemorem com calma e escolha um novo esconderijo.",
+        "Depois esconda o brinquedo enquanto ela tapa os olhos, sempre deixando uma parte à mostra."
+      ],
+      "variants": [
+        "Mais fácil: deixe uma patinha ou uma roda aparecendo.",
+        "Mais difícil: dê pistas com palavras: “está perto da porta”, “está debaixo de algo macio”."
+      ],
+      "safety": "Esconda o brinquedo só em lugares baixos e ao alcance, nunca em armários, gavetas ou móveis altos.",
+      "tags": ["pelúcias", "carrinhos", "esconde-esconde", "manta", "caixas", "com irmãos"]
+    },
+    "search-odd-one": {
+      "title": "Qual é diferente?",
+      "goal": "Reparar nos detalhes para achar o que é diferente, como no jogo «Qual é diferente?».",
+      "materials": ["3 objetos iguais e 1 diferente (por exemplo, três colheres de pau e um copo de plástico)"],
+      "steps": [
+        "Coloque em fila três objetos iguais e um diferente.",
+        "Pergunte: “Qual não é igual?”",
+        "Quando ela apontar, pergunte em que ele é diferente.",
+        "Troque a ordem e mude o objeto diferente."
+      ],
+      "variants": [
+        "Mais fácil: use um objeto bem diferente, como uma meia no meio de três copos.",
+        "Mais difícil: use quatro objetos quase iguais, que só mudam na cor ou no tamanho."
+      ],
+      "safety": "Use só objetos de plástico, madeira ou tecido que não quebrem e sejam maiores do que a boca da criança.",
+      "tags": ["atenção", "cozinha", "colheres", "copos", "em silêncio", "na mesa"]
+    },
+    "sort-socks": {
+      "title": "Pares de meias",
+      "goal": "Encontrar os pares iguais e lembrar onde está cada um, como no Jogo da memória.",
+      "materials": ["5 ou 6 pares de meias limpas, de preferência de cores ou estampas diferentes"],
+      "steps": [
+        "Misture as meias no chão ou na cama.",
+        "Pegue uma e pergunte: “Cadê o par dela?”",
+        "Quando a criança encontrar, junte o par e deixe de lado.",
+        "Continuem até não sobrar nenhuma meia sozinha."
+      ],
+      "variants": [
+        "Mais fácil: comece com só três pares bem diferentes.",
+        "Mais difícil: coloque as meias viradas para baixo em fila e desvirem duas de cada vez, como no Jogo da memória."
+      ],
+      "safety": "Use meias limpas, sem enfeites que possam se soltar.",
+      "tags": ["meias", "roupas", "pares", "memória", "em silêncio", "cores"]
+    },
+    "sort-colors": {
+      "title": "Cada cor no seu cesto",
+      "goal": "Agrupar objetos por cor e começar a classificar.",
+      "materials": ["2 ou 3 cestos ou caixas", "Objetos grandes dessas cores (roupas, brinquedos grandes, copos de plástico)"],
+      "steps": [
+        "Coloque cada cesto no chão com um objeto de exemplo dentro: um vermelho, um azul.",
+        "Junte os outros objetos em um montinho.",
+        "Peça para a criança levar cada coisa ao cesto da sua cor.",
+        "No final, olhem juntos cada cesto e digam o nome das cores."
+      ],
+      "variants": [
+        "Mais fácil: use só duas cores bem diferentes.",
+        "Mais difícil: acrescente uma terceira cor ou separem por tipo (roupas, brinquedos, cozinha)."
+      ],
+      "safety": "Use objetos maiores do que a boca da criança e cestos baixos e leves de mover.",
+      "tags": ["cores", "caixas", "cestos", "brinquedos", "roupas", "carrinhos"]
+    },
+    "sort-sizes": {
+      "title": "Grande, médio e pequeno",
+      "goal": "Comparar tamanhos e colocar as coisas em ordem, do maior para o menor.",
+      "materials": ["3 a 5 copos, potes ou caixas de plástico de tamanhos diferentes"],
+      "steps": [
+        "Coloque os potes na mesa ou no chão, todos misturados.",
+        "Mostre o maior e o menor e diga o nome deles.",
+        "Peça para a criança enfileirá-los do maior para o menor.",
+        "Depois deixe que ela encaixe um dentro do outro."
+      ],
+      "variants": [
+        "Mais fácil: use só dois potes, um grande e um pequeno.",
+        "Mais difícil: peça que ela coloque em cada pote um brinquedo ou um carrinho do tamanho certo."
+      ],
+      "safety": "Use só potes de plástico, nunca de vidro ou de cerâmica.",
+      "tags": ["tamanhos", "cozinha", "copos", "potes", "caixas", "carrinhos"]
+    },
+    "sort-shadows": {
+      "title": "Sombras com lanterna",
+      "goal": "Ligar cada objeto à sua silhueta, como no jogo Sombras.",
+      "materials": ["Uma lanterna", "3 ou 4 brinquedos grandes de formas bem claras (animais, um carrinho, uma boneca)", "Uma parede lisa e um cômodo na penumbra"],
+      "steps": [
+        "Diminua a luz e sentem-se de frente para uma parede lisa.",
+        "Segure a lanterna e coloque um brinquedo na frente dela para a sombra aparecer.",
+        "Esconda o brinquedo atrás de você, faça a sombra de novo e pergunte: “De quem é esta sombra?”",
+        "Deixe que a criança o encontre entre os brinquedos e o coloque na luz para conferir."
+      ],
+      "variants": [
+        "Mais fácil: deixe os brinquedos à vista e deixe que ela escolha entre só dois.",
+        "Mais difícil: faça sombras de animais com as mãos e deixe que ela adivinhe qual é."
+      ],
+      "safety": "A lanterna fica sempre na sua mão: não deixe a criança brincar com ela nem com a tampa das pilhas.",
+      "tags": ["lanterna", "sombras", "animais", "brinquedos", "antes de dormir", "para um dia de chuva"]
+    },
+    "move-tape-line": {
+      "title": "Caminho de fita",
+      "goal": "Melhorar o equilíbrio e o controle do corpo andando sobre uma linha.",
+      "materials": ["Fita crepe larga", "Um espaço livre no chão"],
+      "steps": [
+        "Cole uma linha reta no chão, com uns dois ou três passos largos de comprimento.",
+        "Ande sobre ela primeiro, devagar e com os braços abertos.",
+        "Convide a criança a andar sobre a linha sem sair dela.",
+        "Quando ela conseguir, acrescente uma curva ou um zigue-zague."
+      ],
+      "variants": [
+        "Mais fácil: faça um caminho curto e largo, com duas tiras de fita lado a lado.",
+        "Mais difícil: andar na ponta dos pés, de costas, ou empurrar um carrinho pela linha como se fosse uma estrada."
+      ],
+      "safety": "Cole a fita longe das quinas dos móveis e retire-a você mesmo depois; nunca na pele nem perto da boca.",
+      "tags": ["fita", "equilíbrio", "carrinhos", "estrada", "para um dia de chuva", "movimento"]
+    },
+    "move-cushion-jumps": {
+      "title": "Pulos nas almofadas",
+      "goal": "Treinar o pulo, o equilíbrio e a coordenação com segurança.",
+      "materials": ["3 ou 4 almofadas grandes", "Um espaço livre no chão"],
+      "steps": [
+        "Coloque as almofadas no chão formando um caminho, um pouco separadas.",
+        "Mostre como passar de uma para a outra com um passo largo ou um pulinho.",
+        "Segure a mão da criança nas primeiras vezes.",
+        "Cante uma música e deixe que ela pule no ritmo."
+      ],
+      "variants": [
+        "Mais fácil: coloque as almofadas bem juntas para ela só andar por cima.",
+        "Mais difícil: afaste-as um pouco mais ou diga uma cor para ela pular até a almofada dessa cor."
+      ],
+      "safety": "Brinquem só no chão, longe das quinas dos móveis, e nunca subindo no sofá ou na cama.",
+      "tags": ["almofadas", "pular", "música", "canções", "para um dia de chuva", "movimento"]
+    },
+    "move-blanket-tunnel": {
+      "title": "Túnel de lençol",
+      "goal": "Engatinhar e se mover por um espaço novo, ganhando confiança e coordenação.",
+      "materials": ["Um lençol ou uma manta leve", "Duas cadeiras firmes ou o encosto do sofá"],
+      "steps": [
+        "Estenda um lençol sobre duas cadeiras para fazer um túnel curto, aberto nas duas pontas.",
+        "Vá para a outra ponta e chame a criança pelo nome.",
+        "Deixe que ela atravesse engatinhando até chegar a você.",
+        "Repitam, agora com um bichinho de pelúcia esperando no final."
+      ],
+      "variants": [
+        "Mais fácil: levante o lençol com as mãos para ela ver a saída.",
+        "Mais difícil: peça que ela atravesse levando um bichinho de pelúcia sem deixá-lo cair."
+      ],
+      "safety": "Use um tecido leve, deixe sempre as duas pontas abertas e confira se as cadeiras não podem tombar.",
+      "tags": ["lençol", "manta", "túnel", "engatinhar", "para um dia de chuva", "com irmãos", "pelúcias"]
+    },
+    "move-animal-walk": {
+      "title": "Andar como os bichos",
+      "goal": "Mexer o corpo de jeitos diferentes e ligar cada animal ao seu movimento e ao seu som.",
+      "materials": ["Nada, só um pouco de espaço livre"],
+      "steps": [
+        "Escolha um animal e mostre como ele se move: um pato, um gato, um sapo.",
+        "Andem juntos pelo cômodo como esse animal.",
+        "Acrescentem o som do animal enquanto andam.",
+        "Deixe que a criança escolha o próximo animal."
+      ],
+      "variants": [
+        "Mais fácil: use só dois animais e movam-se devagar.",
+        "Mais difícil: coloque uma música e, quando ela parar, diga um animal novo para mudar o jeito de andar."
+      ],
+      "safety": "Tire os brinquedos do chão e fiquem longe das quinas dos móveis e das escadas.",
+      "tags": ["animais", "bichos", "movimento", "música", "sem materiais", "com irmãos", "rápido"]
+    },
+    "art-tape-shapes": {
+      "title": "Formas de fita",
+      "goal": "Conhecer formas básicas, como o círculo, o quadrado e o triângulo.",
+      "materials": ["Fita crepe ou fita colorida", "Uma folha de papel grande ou uma mesa"],
+      "steps": [
+        "Faça um quadrado grande com fita no papel ou na mesa.",
+        "Passem o dedo pelos lados e digam juntos: um, dois, três, quatro.",
+        "Faça um triângulo e pergunte em que ele é igual e em que é diferente.",
+        "Ofereça algumas tiras de fita já cortadas para ela fazer a sua própria forma."
+      ],
+      "variants": [
+        "Mais fácil: faça você as formas e deixe que a criança coloque um brinquedo dentro de cada uma.",
+        "Mais difícil: cole as formas no chão e diga o nome de uma para ela pular dentro."
+      ],
+      "safety": "Quem corta a fita é você; as tiras vão no papel ou na mesa, nunca na pele nem perto da boca.",
+      "tags": ["fita", "formas", "papel", "artes", "na mesa", "cores"]
+    },
+    "art-paper-tear": {
+      "title": "Rasgar e colar papel",
+      "goal": "Fortalecer os dedos e criar um desenho próprio com pedaços de papel.",
+      "materials": ["Papel de seda, papel-toalha ou revistas velhas", "Uma folha de papel grande", "Fita adesiva ou cola em bastão própria para crianças"],
+      "steps": [
+        "Mostre como rasgar o papel com as duas mãos em pedaços grandes.",
+        "Rasguem juntos um montinho de pedaços coloridos.",
+        "Cole uma tira de fita com o lado que gruda para cima, ou passe você a cola na folha.",
+        "Deixe que ela cole os pedaços onde quiser e dê um nome ao desenho."
+      ],
+      "variants": [
+        "Mais fácil: só rasgar, sem colar, pelo gosto do barulho e do movimento.",
+        "Mais difícil: desenhe um contorno simples, como uma árvore, e deixe que ela o preencha com papel."
+      ],
+      "safety": "Nada de tesoura para a criança: o papel é rasgado com as mãos, e recolha os pedacinhos para não irem à boca.",
+      "tags": ["papel", "fita", "artes", "cores", "para um dia de chuva", "na mesa"]
+    },
+    "art-water-paint": {
+      "title": "Pintar com água",
+      "goal": "Explorar o traço e o movimento da mão sem fazer bagunça.",
+      "materials": ["Um pincel largo ou uma esponja grande", "Um pouco de água em um copo de plástico", "Cartolina escura ou um piso de pedra escuro do lado de fora"],
+      "steps": [
+        "Coloque um pouco de água no copo, só um dedo de altura.",
+        "Molhe o pincel e pinte uma linha: o desenho aparece escuro.",
+        "Dê o pincel para a criança e deixe que ela pinte livremente.",
+        "Vejam juntos o desenho sumir enquanto seca, e pintem de novo."
+      ],
+      "variants": [
+        "Mais fácil: deixe que ela pinte com os dedos molhados.",
+        "Mais difícil: pinte uma forma ou uma letra e deixe que ela passe o pincel por cima."
+      ],
+      "safety": "Use pouquíssima água, fique bem ao lado da criança e seque o chão depois para ninguém escorregar.",
+      "tags": ["água", "pintura", "pincel", "em silêncio", "sem sujeira", "ao ar livre"]
+    },
+    "art-sock-puppet": {
+      "title": "Fantoche de meia",
+      "goal": "Criar um personagem e dar voz a ele, para imaginar e expressar sentimentos.",
+      "materials": ["Uma meia grande e limpa", "Uma canetinha lavável (para o adulto)"],
+      "steps": [
+        "Deixe que a criança escolha uma meia e decida que animal ou personagem ela vai ser.",
+        "Desenhe você os olhos e a boca com a canetinha.",
+        "Coloque a meia na mão e faça o fantoche dizer oi com uma voz engraçada.",
+        "Entregue o fantoche para a criança e deixe que ela invente um nome e uma voz."
+      ],
+      "variants": [
+        "Mais fácil: você move o fantoche e ele só faz perguntas simples.",
+        "Mais difícil: façam dois fantoches e deixe que eles conversem um pouquinho."
+      ],
+      "safety": "Não cole olhinhos, contas nem enfeites: desenhe o rosto para não haver peças que possam se soltar.",
+      "tags": ["meias", "fantoches", "animais", "histórias", "teatrinho", "com irmãos"]
+    },
+    "language-spoon-story": {
+      "title": "História de colheres",
+      "goal": "Inventar e narrar uma história simples com personagens feitos de colheres.",
+      "materials": ["2 ou 3 colheres de pau grandes", "Um pano de prato como palco"],
+      "steps": [
+        "Apresente cada colher como um personagem: “Esta é a Vovó Colher.”",
+        "Comece uma história curta: “Um dia, a Vovó Colher saiu para passear…”",
+        "Pergunte o que acontece depois e siga a ideia da criança.",
+        "Termine a história com todos os personagens indo dormir debaixo do pano de prato."
+      ],
+      "variants": [
+        "Mais fácil: use uma colher só, que diz oi, come e vai dormir.",
+        "Mais difícil: deixe que ela narre a história enquanto você só faz perguntas."
+      ],
+      "safety": "Use colheres de pau grandes e lisas, sem farpas, e evite talheres de metal com fio.",
+      "tags": ["histórias", "colheres", "cozinha", "imaginação", "antes de dormir", "calmo"]
+    },
+    "language-what-for": {
+      "title": "Para que serve?",
+      "goal": "Ampliar o vocabulário e entender para que serve cada coisa do dia a dia.",
+      "materials": ["4 ou 5 objetos seguros do dia a dia (escova de cabelo, colher de pau, toalha, sapato, pente grande)"],
+      "steps": [
+        "Coloque os objetos na frente da criança, um de cada vez.",
+        "Pergunte: “O que é isto? Para que serve?”",
+        "Se ela não souber, finja que usa o objeto e deixe que ela imite você.",
+        "No final, pergunte ao contrário: “Com o que penteamos o cabelo?”"
+      ],
+      "variants": [
+        "Mais fácil: você diz para que serve e ela aponta o objeto.",
+        "Mais difícil: pergunte onde cada coisa fica guardada e deixe que ela a leve até lá."
+      ],
+      "safety": "Use objetos sem pontas nem fios, e nenhum pequeno o bastante para caber na boca.",
+      "tags": ["palavras", "objetos de casa", "escova", "toalha", "rápido", "na cozinha"]
+    },
+    "language-mystery-bag": {
+      "title": "O saco misterioso",
+      "goal": "Reconhecer objetos pelo tato e descrevê-los com palavras.",
+      "materials": ["Um saco de pano ou uma fronha", "3 ou 4 objetos grandes e conhecidos (bichinho de pelúcia, colher de pau, meia, bola macia)"],
+      "steps": [
+        "Coloque um objeto na fronha sem que a criança veja.",
+        "Deixe que ela enfie a mão e o apalpe sem olhar.",
+        "Pergunte: “É macio ou duro? Grande ou pequeno? O que é?”",
+        "Tire o objeto para conferir e troque por outro."
+      ],
+      "variants": [
+        "Mais fácil: mostre os objetos antes e deixe que ela adivinhe qual tocou.",
+        "Mais difícil: deixe que ela descreva o objeto sem dizer o nome enquanto você adivinha."
+      ],
+      "safety": "Use sempre um saco de pano ou uma fronha, nunca um saco de plástico, e guarde-o depois.",
+      "tags": ["tato", "texturas", "pelúcias", "antes de dormir", "em silêncio", "adivinhas"]
+    },
+    "language-sounds": {
+      "title": "O que faz esse som?",
+      "goal": "Ouvir com atenção e ligar cada som ao objeto que o produz.",
+      "materials": ["Uma panela, uma tampa e uma colher de pau", "2 ou 3 potes de plástico"],
+      "steps": [
+        "Bata na panela com a colher e deixe que a criança ouça o som.",
+        "Experimentem a tampa e um pote de plástico e comparem como soam.",
+        "Fique de costas, faça um som e pergunte: “O que faz esse som?”",
+        "Terminem fazendo música juntos, forte e depois bem baixinho."
+      ],
+      "variants": [
+        "Mais fácil: faça o som com ela olhando e deixe que ela aponte o objeto.",
+        "Mais difícil: imite sons de animais e deixe que ela adivinhe qual é."
+      ],
+      "safety": "Use só panelas frias e potes de plástico, nunca de vidro, e não coloque nada pequeno dentro para fazer chocalhos.",
+      "tags": ["música", "sons", "cozinha", "panelas", "animais", "com irmãos"]
+    },
+    "routine-toy-home": {
+      "title": "Cada brinquedo na sua casa",
+      "goal": "Aprender a arrumar e que cada coisa tem o seu lugar, como no jogo «No seu lugar».",
+      "materials": ["2 ou 3 caixas ou cestos (um para as pelúcias, um para os carrinhos, um para os blocos grandes)"],
+      "steps": [
+        "Coloque um exemplo em cada caixa: um bichinho de pelúcia, um carrinho.",
+        "Diga: “Os brinquedos vão para casa dormir.”",
+        "Entregue os brinquedos um de cada vez e deixe que a criança leve cada um à sua caixa.",
+        "No final, olhem juntos cada caixa e agradeça a ajuda."
+      ],
+      "variants": [
+        "Mais fácil: use uma caixa só para tudo.",
+        "Mais difícil: cole uma figura em cada caixa e deixe que ela arrume sozinha olhando a figura."
+      ],
+      "safety": "Use caixas leves, sem tampas pesadas que possam fechar sobre os dedos.",
+      "tags": ["brinquedos", "caixas", "carrinhos", "pelúcias", "arrumar", "antes de dormir"]
+    },
+    "routine-laundry": {
+      "title": "Ajudante da roupa",
+      "goal": "Participar das tarefas da casa e treinar separar por pessoa ou por tipo.",
+      "materials": ["Roupas limpas e secas (meias, camisetas, toalhas)", "Um cesto de roupa"],
+      "steps": [
+        "Coloque a roupa limpa no chão ou na cama.",
+        "Peça para a criança encontrar primeiro todas as roupas dela.",
+        "Depois deixe que ela separe as meias e as toalhas em montinhos.",
+        "Levem juntos cada montinho ao seu lugar."
+      ],
+      "variants": [
+        "Mais fácil: deixe que ela só tire as toalhas do cesto.",
+        "Mais difícil: deixe que ela dobre uma toalha pequena ao meio, com a sua ajuda."
+      ],
+      "safety": "Use só roupa limpa e seca, longe da máquina de lavar, do ferro e dos produtos de limpeza.",
+      "tags": ["roupas", "meias", "toalhas", "ajudar", "cores", "em casa"]
+    },
+    "routine-table": {
+      "title": "Pôr a mesa",
+      "goal": "Fazer correspondências, praticar os números e se sentir parte da família ajudando a pôr a mesa.",
+      "materials": ["Pratos, copos e colheres de plástico (que não quebrem)", "Guardanapos de pano ou de papel"],
+      "steps": [
+        "Contem juntos quantas pessoas vão comer.",
+        "Entregue os pratos um de cada vez e deixe que a criança coloque um em cada lugar.",
+        "Depois os copos, depois as colheres e os guardanapos.",
+        "Quando todos se sentarem, diga quem pôs a mesa."
+      ],
+      "variants": [
+        "Mais fácil: deixe que ela coloque só os guardanapos.",
+        "Mais difícil: deixe que ela dê a cada pessoa a sua cor, ou que diga os números em voz alta enquanto distribui."
+      ],
+      "safety": "Use só coisas que não quebram, sem facas, vidro nem pratos quentes.",
+      "tags": ["cozinha", "pratos", "colheres", "números", "ajudar", "na cozinha"]
+    },
+    "routine-shoe-pairs": {
+      "title": "Pares de sapatos",
+      "goal": "Juntar os sapatos, diferenciar tamanhos e aprender a deixá-los arrumados.",
+      "materials": ["Sapatos da família, 3 ou 4 pares"],
+      "steps": [
+        "Misture os sapatos perto da porta de entrada.",
+        "Pergunte: “Cadê o par deste sapato?”",
+        "Deixe que a criança coloque cada par junto, lado a lado.",
+        "No final, deixe que ela adivinhe de quem é cada par."
+      ],
+      "variants": [
+        "Mais fácil: use só dois pares bem diferentes.",
+        "Mais difícil: deixe que ela os coloque em fila, do maior para o menor."
+      ],
+      "safety": "Use sapatos sem cadarços compridos e deixe de lado os de salto ou com fivelas.",
+      "tags": ["sapatos", "pares", "tamanhos", "arrumar", "rápido", "com irmãos"]
+    }
+  },
+  "searchHints": ["meias", "caixas", "fita", "animais", "carrinhos", "música", "dia de chuva", "antes de dormir", "em silêncio"],
+  "noResults": "Não encontramos ideias com essa palavra. Tente outra ou toque em uma destas sugestões."
+}
