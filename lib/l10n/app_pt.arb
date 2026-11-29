@@ -241,7 +241,7 @@
   "oppositesGameInstructions": "Junte cada desenho com o seu oposto.",
   "oppositesVictoryMessage": "Cada desenho com o seu oposto!",
   "oppositesTimeUpFewerPairs": "Acabou o tempo! Vamos tentar com menos pares.",
-  "oppositesCardName": "{card, select, sun{Sol} moon{Lua} fire{Fogo} snowflake{Floco de neve} elephant{Elefante} mouse{Rato} happy{Rosto feliz} sad{Rosto triste} hare{Lebre} turtle{Tartaruga} grandpa{Avô} baby{Bebê} coffee{Bebida quente} iceCream{Sorvete} whale{Baleia} ant{Formiga} rocket{Foguete} snail{Caracol} openBook{Livro aberto} closedBook{Livro fechado} asleep{Rosto dormindo} awake{Rosto acordado} other{Desenho}}",
+  "oppositesCardName": "{card, select, sun{Sol} moon{Lua} fire{Fogo} snowflake{Floco de neve} elephant{Elefante} mouse{Ratinho} happy{Rosto feliz} sad{Rosto triste} hare{Lebre} turtle{Tartaruga} grandpa{Avô} baby{Bebê} coffee{Bebida quente} iceCream{Sorvete} whale{Baleia} ant{Formiga} rocket{Foguete} snail{Caracol} openBook{Livro aberto} closedBook{Livro fechado} asleep{Rosto dormindo} awake{Rosto acordado} other{Desenho}}",
   "oppositesConceptName": "{concept, select, dayNight{Dia e noite} hotCold{Quente e frio} bigSmall{Grande e pequeno} happySad{Feliz e triste} fastSlow{Rápido e lento} oldYoung{Idoso e bebê} openClosed{Aberto e fechado} asleepAwake{Dormindo e acordado} other{Opostos}}",
   "oppositesPairSemantics": "{first} e {second}: {concept}",
   "oppositesMatchedSemantics": "{card}, emparelhada"
