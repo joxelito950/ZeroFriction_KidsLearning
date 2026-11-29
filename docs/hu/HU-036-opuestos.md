@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Estado** | **En curso (2026-11-27)**: entrega 1 hecha en `feature/hu-036-1-pairs` (motor de parejas a la vista, sin juego en el menú). Preguntas respondidas el 2026-11-25 (sección 12); el icono (pieza 19) ya está recibido |
+| **Estado** | **En curso (2026-11-29)**: entregas 1 y 2 hechas (`feature/hu-036-2-opposites`): el juego completo de bronce a diamante, visto en el emulador de Android 8. Queda la entrega 3: las parejas dudosas (12 a 14), solo en diamante y tras la validación con niños (P4). Preguntas respondidas el 2026-11-25 y el 2026-11-29 (sección 12) |
 | **Épica** | E4 · Juegos |
 | **Prioridad** | P2 |
 | **Tamaño** | M (3 días, 3 entregas) |
@@ -120,6 +120,8 @@ En el tutorial (nivel 1, dos parejas de bronce), la mano toca ☀️ y después 
   - rápido y lento (🐇/🐢) **con** la variante 🚀/🐌.
 - Las mismas reglas valen para las cartas sin pareja: nunca pueden ser contrarias de una carta del tablero **ni entre sí** (en diamante hay dos), ni del mismo concepto cruzado (5.2).
 - Todo con test de sorteo (miles de semillas).
+- **Día y noche con caliente y frío (P9, 2026-11-29):** con todos los cruces de esta sección, las parejas de la tabla 4.1 no caben (bronce, 3; de plata a rubí, 5). El dueño decide **relajar ese cruce** entre parejas: el niño lo resuelve por descarte. El sorteo lo usa **solo cuando no caben de otra forma**: primero prueba con todos los cruces, así que el tutorial y los tableros de hasta 3 parejas nunca juntan ☀️/🌙 con 🔥/❄️ (visto en el emulador: con el cruce siempre permitido, el tutorial salía con ☀️ y ❄️ y la mano guía encima del ❄️). Con las **cartas sin pareja** vale siempre el cruce: un ☀️ suelto con un ❄️ en el tablero parecería pareja.
+- **Topes que quedan:** bronce solo tiene 4 parejas, así que sus niveles 7 y 8 llevan 4; el nivel 8 de diamante lleva 5 parejas y sus 2 cartas sin pareja (no quedan conceptos libres para 6 y 2).
 
 ## 6. Accesibilidad e idiomas
 
@@ -177,6 +179,15 @@ En el tutorial (nivel 1, dos parejas de bronce), la mano toca ☀️ y después 
 - **Tests:** reparto, toques, estrellas, y 12 cartas de al menos 64 dp sin tocarse en los teléfonos compactos en vertical y en horizontal.
 - **Queda para la entrega 2:** el `PairGameCubit` (cronómetro, rondas, progreso), la pantalla, el catálogo y el menú.
 
+**Entrega 2, hecha el 2026-11-29** (`feature/hu-036-2-opposites`), de bronce a diamante:
+
+- **Dominio** (`lib/domain/opposites/`): `OppositeCatalog` (las 11 parejas seguras de 5.1 con su concepto y su ronda; los cruces de 5.2, para parejas y para cartas sin pareja), `OppositeRules` (dos columnas y sin tiempo en bronce y plata; mezcladas y con tiempo desde oro, 12 s por pareja bajando a 6 en diamante; una carta sin pareja desde esmeralda y dos en diamante desde el nivel 5; nunca en el tutorial), `OppositeLadder` (tabla 4.1, ocho rondas, sin Premium bronce y plata) y `OppositeBoard.pick` (5.2 y P9, con test de miles de tableros por ronda).
+- **Pantalla:** `OppositesGameCubit`/`State` y `OppositesGameScreen` sobre `PairBoardView`: tocar una carta y su contraria; fallo con vaivén y sin sonido de error; la pareja suena como en Memoria; celebración, invitación tras el tutorial, aviso de tiempo; mano guía `tapThenTap` solo en el tutorial y en bronce; el lector nombra cada carta y anuncia la pareja («Sol y luna: día y noche»).
+- **App:** `GameId.opposites` (caja común de progreso, sin tipos nuevos de Hive), tarjeta del menú crema con borde coral (P6) y el icono de la pieza 19, «Nuevo» tras actualizar, Zona de Padres («Juegos» y «Su progreso»), 9 idiomas, prueba de humo.
+- **Obsidiana y diamante ya se juegan** con las parejas seguras y sus cartas sin pareja; la entrega 3 solo añade las dudosas tras la validación.
+- **Visto en el emulador de Android 8 (2026-11-29):** las 22 cartas se ven; el tutorial, elegir, fallar, juntar y la invitación. 😄 (contento) y 😃 (despierto) casi no se distinguen en esa fuente; nunca salen juntas (se cruzan, 5.2).
+- **Falta:** verlo en el moto g55 (nivel 8 en vertical y horizontal).
+
 ## 11. Tamaño estimado
 
 **3 días:** 1 día el motor de parejas, 1,5 días el juego con su pantalla, textos y menú, y 0,5 días la carta sin pareja y los ajustes. Si HU-026 ya construyó el motor, 2 días.
@@ -193,6 +204,7 @@ En el tutorial (nivel 1, dos parejas de bronce), la mano toca ☀️ y después 
 | P6 | ¿Color de la tarjeta del menú? | ✅ Decidido (2026-11-25): **crema con borde coral grueso y texto teal profundo**, como todos los juegos nuevos (HU-027 P7) |
 | P7 | ¿Icono del juego? | ✅ Decidido (2026-11-25): **ilustración 3D** (D-036) con el prompt de la **pieza 19** de `docs/brand/PROMPTS-identidad.md`: un sol y una luna de plastilina abrazados. La entrega el dueño |
 | P8 | ¿Un tablero por nivel o tres, como «¿Cuál es diferente?»? | ✅ Decidido (2026-11-25): **uno** |
+| P9 | Las parejas de 4.1 no caben con todos los cruces de 5.2 | ✅ Decidido (2026-11-29): **relajar día y noche con caliente y frío** entre parejas; el sorteo solo lo usa cuando no caben de otra forma (5.2) |
 
 ## 13. Criterios de aceptación
 

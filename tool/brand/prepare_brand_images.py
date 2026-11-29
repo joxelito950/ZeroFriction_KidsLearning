@@ -15,6 +15,7 @@ Genera:
 - assets/brand/odd_one_out_icon.png             icono del juego ¿Cuál es diferente? (HU-025)
 - assets/brand/vehicles_icon.png                icono del juego «A su sitio» (PROMPTS §16, HU-052)
 - assets/brand/counting_icon.png                icono del juego «¿Cuántos hay?» (PROMPTS §17, HU-026)
+- assets/brand/opposites_icon.png               icono del juego «Opuestos» (PROMPTS §19, HU-036)
 - assets/brand/sorting_icon.png                 icono del juego «Clasificar» (PROMPTS §18, HU-027)
 - assets/brand/sorting_basket_back.png          la cesta de «Clasificar» entera, detrás de los objetos (PROMPTS §21, HU-027)
 - assets/brand/sorting_basket_front.png         su pared delantera con los huecos transparentes, delante de los objetos
@@ -170,6 +171,9 @@ def main() -> None:
     )
     fit_box(Image.open(SRC / 'icono-cuantos-hay.png'), 256).save(
         ROOT / 'assets/brand/counting_icon.png', optimize=True
+    )
+    fit_box(Image.open(SRC / 'icono-opuestos.png'), 256).save(
+        ROOT / 'assets/brand/opposites_icon.png', optimize=True
     )
     fit_box(Image.open(SRC / 'icono-clasificar.png'), 256).save(
         ROOT / 'assets/brand/sorting_icon.png', optimize=True
