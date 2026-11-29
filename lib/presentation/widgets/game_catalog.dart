@@ -5,12 +5,14 @@ import '../../domain/odd_one_out/odd_one_out.dart';
 import '../../domain/progress/game_progress.dart';
 import '../../domain/progress/round_ladder.dart';
 import '../../domain/shadows/shadow_ladder.dart';
+import '../../domain/opposites/opposite_ladder.dart';
 import '../../domain/sorting/sort_ladder.dart';
 import '../../domain/vehicles/vehicle_ladder.dart';
 import '../../l10n/app_localizations.dart';
 import '../screens/memory_game_screen.dart';
 import '../screens/odd_one_out_screen.dart';
 import '../screens/shadow_game_screen.dart';
+import '../screens/opposites_game_screen.dart';
 import '../screens/sort_game_screen.dart';
 import '../screens/vehicle_game_screen.dart';
 import '../theme/app_palette.dart';
@@ -113,6 +115,18 @@ abstract final class GameCatalog {
       foreground: AppPalette.deepTeal,
       border: AppPalette.softCoral,
       screen: () => const SortGameScreen(),
+    ),
+    MenuGame(
+      id: GameId.opposites,
+      keyName: 'opposites',
+      title: (l10n) => l10n.oppositesGameTitle,
+      icon: (key, size) => GameIcon.opposites(key: key, size: size),
+      rounds: OppositeLadder.rounds,
+      // El estilo de los juegos nuevos (HU-036 P6, como HU-027 P7).
+      background: AppPalette.warmCream,
+      foreground: AppPalette.deepTeal,
+      border: AppPalette.softCoral,
+      screen: () => const OppositesGameScreen(),
     ),
   ];
 }

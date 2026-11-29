@@ -17,6 +17,7 @@ final class GameSettingsState {
       GameId.oddOneOut: GameDifficulty.bronze,
       GameId.vehicles: GameDifficulty.bronze,
       GameId.sorting: GameDifficulty.bronze,
+      GameId.opposites: GameDifficulty.bronze,
     },
     this.timerDisabled = false,
     this.isPremium = false,

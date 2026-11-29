@@ -236,5 +236,13 @@
   "activitiesSafety": "Sicurezza",
   "activitiesKeepPlaying": "Per continuare a giocare",
   "activitiesDailyTitle": "Idea per oggi, senza schermi",
-  "activitiesDailyHide": "Nascondi fino a domani"
+  "activitiesDailyHide": "Nascondi fino a domani",
+  "oppositesGameTitle": "Contrari",
+  "oppositesGameInstructions": "Unisci ogni disegno al suo contrario.",
+  "oppositesVictoryMessage": "Ogni disegno con il suo contrario!",
+  "oppositesTimeUpFewerPairs": "Tempo scaduto! Proviamo con meno coppie.",
+  "oppositesCardName": "{card, select, sun{Sole} moon{Luna} fire{Fuoco} snowflake{Fiocco di neve} elephant{Elefante} mouse{Topo} happy{Faccina felice} sad{Faccina triste} hare{Lepre} turtle{Tartaruga} grandpa{Nonno} baby{Bebè} coffee{Bevanda calda} iceCream{Gelato} whale{Balena} ant{Formica} rocket{Razzo} snail{Lumaca} openBook{Libro aperto} closedBook{Libro chiuso} asleep{Faccina addormentata} awake{Faccina sveglia} other{Disegno}}",
+  "oppositesConceptName": "{concept, select, dayNight{Giorno e notte} hotCold{Caldo e freddo} bigSmall{Grande e piccolo} happySad{Felice e triste} fastSlow{Veloce e lento} oldYoung{Anziano e bebè} openClosed{Aperto e chiuso} asleepAwake{Addormentato e sveglio} other{Contrari}}",
+  "oppositesPairSemantics": "{first} e {second}: {concept}",
+  "oppositesMatchedSemantics": "{card}, abbinata"
 }

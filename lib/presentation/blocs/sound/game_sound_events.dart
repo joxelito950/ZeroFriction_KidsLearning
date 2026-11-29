@@ -2,6 +2,7 @@ import '../../../domain/sound/game_sound.dart';
 import '../memory_game/memory_ladder_state.dart';
 import '../odd_one_out/odd_one_out_state.dart';
 import '../shadow_game/shadow_game_state.dart';
+import '../opposites_game/opposites_game_state.dart';
 import '../sort_game/sort_game_state.dart';
 import '../vehicle_game/vehicle_game_state.dart';
 
@@ -72,5 +73,17 @@ abstract final class GameSoundEvents {
     }
     if (previous.round != next.round || next.placed.length <= previous.placed.length) return null;
     return next.pieces.every((piece) => next.placed.contains(piece.id)) ? null : GameSound.match;
+  }
+
+  /// «Opuestos» (HU-036 3.2): juntar una pareja suena como una pareja de
+  /// Memoria; completar el tablero o ganar la medalla, como siempre. Un fallo
+  /// no suena.
+  static GameSound? opposites(OppositesGameState previous, OppositesGameState next) {
+    if (next.phase == OppositesPhase.celebrating && previous.phase != OppositesPhase.celebrating) {
+      return next.medal != null ? GameSound.badge : GameSound.complete;
+    }
+    if (previous.round != next.round || next.joinCount <= previous.joinCount) return null;
+    // La última pareja ya suena con la celebración.
+    return next.board?.isComplete(next.play.matched) ?? false ? null : GameSound.match;
   }
 }

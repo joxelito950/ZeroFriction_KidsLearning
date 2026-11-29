@@ -31,6 +31,10 @@ abstract final class BrandAssets {
   /// Icono de «¿Cuántos hay?» (HU-026, PROMPTS §17): tres peces y tres patitos.
   static const String countingIcon = 'assets/brand/counting_icon.png';
 
+  /// Icono de «Opuestos» (HU-036, PROMPTS §19): un sol y una luna de
+  /// plastilina abrazados.
+  static const String oppositesIcon = 'assets/brand/opposites_icon.png';
+
   /// Mano infantil de la ayuda (HU-022): sustituye al icono de Material.
   static const String handGuide = 'assets/brand/hand_guide.png';
 
@@ -55,6 +59,7 @@ abstract final class BrandAssets {
     shadowsIcon,
     oddOneOutIcon,
     vehiclesIcon,
+    oppositesIcon,
     sortingBasketBack,
     sortingBasketFront,
     handGuide,

@@ -173,7 +173,7 @@ Si los rayos salen finos y largos, pedir: «Rayos cortos, gruesos y redondeados,
 
 Entregar como `assets/brand/opposites_icon.png`, 1024 × 1024 px con transparencia real.
 
-**Recibida el 2026-11-26** (`docs/brand/fuentes/icono-opuestos.png`, 1254 × 1254, transparencia real). Cumple: sol ámbar con rayos cortos y redondeados, mejillas coral y ojos abiertos; luna crema dormida y sonriente; abrazados y un poco solapados en el centro; contorno teal común que la separa de la crema; sin niño ni texto; silueta compacta, y a 48 px se lee «el día y la noche juntos». Diferencias menores que no impiden usarla: las estrellas son ámbar y no dorado #A86B12, el sol abraza con un brazo en vez de con un rayo, y ocupa el 97 % del lienzo (al integrarla se recorta a su contorno y se reduce a 256 px). Se integra con HU-036.
+**Recibida el 2026-11-26** (`docs/brand/fuentes/icono-opuestos.png`, 1254 × 1254, transparencia real). Cumple: sol ámbar con rayos cortos y redondeados, mejillas coral y ojos abiertos; luna crema dormida y sonriente; abrazados y un poco solapados en el centro; contorno teal común que la separa de la crema; sin niño ni texto; silueta compacta, y a 48 px se lee «el día y la noche juntos». Diferencias menores que no impiden usarla: las estrellas son ámbar y no dorado #A86B12, el sol abraza con un brazo en vez de con un rayo, y ocupa el 97 % del lienzo (al integrarla se recorta a su contorno y se reduce a 256 px). **Integrada el 2026-11-29** con HU-036 (`assets/brand/opposites_icon.png`, 256 px): tarjeta del menú, cabecera del juego y «Su progreso»; vista en el emulador de Android 8.
 
 ## 20. Icono del juego «Semáforo» (silueta cerrada para el dorado, HU-056)
 
