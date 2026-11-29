@@ -236,5 +236,13 @@
   "activitiesSafety": "안전",
   "activitiesKeepPlaying": "이어서 놀기",
   "activitiesDailyTitle": "오늘의 아이디어, 화면 없이",
-  "activitiesDailyHide": "내일까지 숨기기"
+  "activitiesDailyHide": "내일까지 숨기기",
+  "oppositesGameTitle": "반대말",
+  "oppositesGameInstructions": "그림을 반대되는 그림과 짝지어요.",
+  "oppositesVictoryMessage": "모두 반대 짝을 찾았어요!",
+  "oppositesTimeUpFewerPairs": "시간이 다 됐어요! 짝을 줄여서 해 봐요.",
+  "oppositesCardName": "{card, select, sun{해} moon{달} fire{불} snowflake{눈송이} elephant{코끼리} mouse{생쥐} happy{웃는 얼굴} sad{우는 얼굴} hare{토끼} turtle{거북이} grandpa{할아버지} baby{아기} coffee{따뜻한 음료} iceCream{아이스크림} whale{고래} ant{개미} rocket{로켓} snail{달팽이} openBook{펼친 책} closedBook{덮은 책} asleep{자는 얼굴} awake{깬 얼굴} other{그림}}",
+  "oppositesConceptName": "{concept, select, dayNight{낮과 밤} hotCold{뜨거움과 차가움} bigSmall{큰 것과 작은 것} happySad{기쁨과 슬픔} fastSlow{빠름과 느림} oldYoung{노인과 아기} openClosed{열림과 닫힘} asleepAwake{잠듦과 깨어 있음} other{반대}}",
+  "oppositesPairSemantics": "{first}, {second}: {concept}",
+  "oppositesMatchedSemantics": "{card}, 짝 완료"
 }

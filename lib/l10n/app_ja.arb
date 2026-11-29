@@ -236,5 +236,13 @@
   "activitiesSafety": "安全のために",
   "activitiesKeepPlaying": "もっと遊ぶなら",
   "activitiesDailyTitle": "今日のアイデア（画面なし）",
-  "activitiesDailyHide": "明日まで隠す"
+  "activitiesDailyHide": "明日まで隠す",
+  "oppositesGameTitle": "はんたいことば",
+  "oppositesGameInstructions": "はんたいの えを みつけて あわせよう。",
+  "oppositesVictoryMessage": "ぜんぶ はんたいと いっしょ！",
+  "oppositesTimeUpFewerPairs": "じかんぎれ！ ペアを へらして やってみよう。",
+  "oppositesCardName": "{card, select, sun{たいよう} moon{つき} fire{ひ} snowflake{ゆきのけっしょう} elephant{ぞう} mouse{ねずみ} happy{にこにこの かお} sad{ないている かお} hare{うさぎ} turtle{かめ} grandpa{おじいさん} baby{あかちゃん} coffee{あたたかい のみもの} iceCream{アイスクリーム} whale{くじら} ant{あり} rocket{ロケット} snail{かたつむり} openBook{ひらいた ほん} closedBook{とじた ほん} asleep{ねている かお} awake{おきている かお} other{え}}",
+  "oppositesConceptName": "{concept, select, dayNight{ひると よる} hotCold{あつい と つめたい} bigSmall{おおきい と ちいさい} happySad{うれしい と かなしい} fastSlow{はやい と おそい} oldYoung{おとしより と あかちゃん} openClosed{ひらいている と とじている} asleepAwake{ねている と おきている} other{はんたい}}",
+  "oppositesPairSemantics": "{first} と {second}：{concept}",
+  "oppositesMatchedSemantics": "{card}、ペアに なった"
 }
