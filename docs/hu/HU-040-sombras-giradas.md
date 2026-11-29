@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Estado** | **En curso (2026-11-27)**: entrega 1 hecha en `feature/hu-040-1-twists` (espejo en esmeralda con su pista, vista en el emulador de Android 8). Los tres giros están programados, pero boca abajo, 90° y la mezcla de diamante esperan la validación con niños (`ShadowTwists.lateTwistsEnabled = false`); mientras tanto, zafiro, obsidiana y diamante siguen con el espejo, sin pista. Preguntas respondidas el 2026-11-25 (sección 12) |
+| **Estado** | **En curso (2026-11-27)**: entrega 1 hecha en `feature/hu-040-1-twists` (espejo en esmeralda con su pista, vista en el emulador de Android 8). Los tres giros están programados, pero boca abajo, 90° y la mezcla de diamante esperan la validación con niños (`ShadowTwists.lateTwistsEnabled = false`); mientras tanto, zafiro, obsidiana y diamante siguen con el espejo, sin pista. Preguntas respondidas el 2026-11-25 (sección 12). **2026-11-29: guía de la validación con niños lista (sección 15)**; la entrega 2 sigue apagada hasta hacerla |
 | **Épica** | E4 · Juegos |
 | **Prioridad** | P2 |
 | **Tamaño** | S (1–1,5 días, 2 entregas) |
@@ -170,3 +170,39 @@ Ninguno nuevo: la sombra sigue siendo el emoji en teal profundo (`ColorFilter` d
 - Ángulos distintos de 90° y 180°, y dos giros a la vez sobre la misma sombra.
 - Transformar los objetos de la bandeja.
 - Sombras transformadas en «A su sitio» o en otros juegos.
+
+## 15. Guía de la validación con niños (P2, preparada el 2026-11-29)
+
+Antes de encender la entrega 2 (`ShadowTwists.lateTwistsEnabled`), según P2: con **3 a 5 niños de 4 a 5 años** que ya hayan jugado a Sombras.
+
+### 15.1 Preparación
+
+- **Versión de prueba:** una compilación local con `lateTwistsEnabled = true`, instalada en un teléfono de prueba, **no** en el de un niño con su progreso (el moto g55 del dueño tampoco).
+- **Ronda:** se elige en la Zona de Padres, «Juegos» → Sombras. Cada niño juega **2 tableros de cada giro**, en este orden: esmeralda (espejo, referencia, ya publicada), zafiro (boca abajo), obsidiana (90°) y diamante (mezcla, sin pista).
+- **Nivel:** del 4 al 6 (con sombras transformadas y sin el tablero más grande).
+- **Tiempo:** con «Jugar sin tiempo» en la primera pasada, para medir lo que tarda sin presión. Si se valida con tiempo, anotar en qué tableros se acaba.
+- Sesiones cortas: como mucho 15 minutos por niño, y se para si se cansa.
+
+### 15.2 Qué hace el adulto
+
+- Solo da el teléfono y dice «Busca la sombra de cada dibujo». No ayuda ni señala; si el niño pregunta, «¿Dónde crees que va?».
+- La pista de la app sí cuenta (sale sola a los 4 s en zafiro y obsidiana): es parte de lo que se valida.
+
+### 15.3 Hoja de observación (una fila por tablero)
+
+| Niño (edad) | Ronda y giro | ¿Lo termina sin ayuda del adulto? | Tiempo | Tiempo de un tablero normal del mismo nivel | Fallos en la sombra girada | ¿Vio la pista? | ¿Abandona o se frustra? | Comentario o gesto |
+|---|---|---|---|---|---|---|---|---|
+
+El tiempo de referencia sale de un tablero de oro o rubí del mismo nivel, jugado antes por el mismo niño.
+
+### 15.4 Cuándo se da por buena (por giro)
+
+| Criterio | Bueno | Qué hacer si no |
+|---|---|---|
+| Tableros terminados sin ayuda | **8 de cada 10** o más | Ese giro no se enciende; repetir más adelante con niños mayores |
+| Tiempo | **Hasta 1,5 veces** el del tablero normal | Encenderlo con **+5 s por sombra transformada** (P4) |
+| Abandonos | **Ninguno** por culpa del giro | No encenderlo |
+| Una sombra concreta se confunde | — | Quitar ese objeto de la lista de su giro (tabla 5) o añadirlo a los parecidos (4.2) |
+
+- Cada giro se decide por separado: se puede encender boca abajo y dejar fuera los 90°. Si se encienden solo algunos, diamante mezcla solo esos.
+- Con el resultado se rellena la sección 12 (P2 y P4) y se publica la entrega 2.
