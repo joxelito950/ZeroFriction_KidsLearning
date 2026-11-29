@@ -1359,5 +1359,63 @@
   "activitiesDailyHide": "Hide until tomorrow",
   "@activitiesDailyHide": {
     "description": "Tooltip of the small ✕ on the daily suggestion card: hides it until tomorrow (HU-047 P13)."
+  },
+  "oppositesGameTitle": "Opposites",
+  "@oppositesGameTitle": {
+    "description": "Name of the «Opposites» game (HU-036): match each picture with its opposite (sun and moon, fire and snow)."
+  },
+  "oppositesGameInstructions": "Match each picture with its opposite.",
+  "@oppositesGameInstructions": {
+    "description": "One-line instructions under the title of the «Opposites» game, for the adult."
+  },
+  "oppositesVictoryMessage": "Every picture with its opposite!",
+  "@oppositesVictoryMessage": {
+    "description": "Message of the celebration when a board of «Opposites» is completed."
+  },
+  "oppositesTimeUpFewerPairs": "Time's up! Let's try with fewer pairs.",
+  "@oppositesTimeUpFewerPairs": {
+    "description": "Shown when the time is up in «Opposites» and the next board has fewer pairs."
+  },
+  "oppositesCardName": "{card, select, sun{Sun} moon{Moon} fire{Fire} snowflake{Snowflake} elephant{Elephant} mouse{Mouse} happy{Happy face} sad{Sad face} hare{Hare} turtle{Turtle} grandpa{Grandpa} baby{Baby} coffee{Hot drink} iceCream{Ice cream} whale{Whale} ant{Ant} rocket{Rocket} snail{Snail} openBook{Open book} closedBook{Closed book} asleep{Sleeping face} awake{Awake face} other{Picture}}",
+  "@oppositesCardName": {
+    "description": "Name of a card for the screen reader (not visible). One case per card of the game; keep the same keys.",
+    "placeholders": {
+      "card": {
+        "type": "String"
+      }
+    }
+  },
+  "oppositesConceptName": "{concept, select, dayNight{Day and night} hotCold{Hot and cold} bigSmall{Big and small} happySad{Happy and sad} fastSlow{Fast and slow} oldYoung{Old and baby} openClosed{Open and closed} asleepAwake{Asleep and awake} other{Opposites}}",
+  "@oppositesConceptName": {
+    "description": "Name of a pair of opposites for the screen reader (not visible), said when the two cards are matched.",
+    "placeholders": {
+      "concept": {
+        "type": "String"
+      }
+    }
+  },
+  "oppositesPairSemantics": "{first} and {second}: {concept}",
+  "@oppositesPairSemantics": {
+    "description": "Screen-reader announcement (not visible) when two opposite cards are matched: «Sun and moon: day and night».",
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "second": {
+        "type": "String"
+      },
+      "concept": {
+        "type": "String"
+      }
+    }
+  },
+  "oppositesMatchedSemantics": "{card}, matched",
+  "@oppositesMatchedSemantics": {
+    "description": "Screen-reader label (not visible) of a card already matched with its opposite.",
+    "placeholders": {
+      "card": {
+        "type": "String"
+      }
+    }
   }
 }

@@ -236,5 +236,13 @@
   "activitiesSafety": "السلامة",
   "activitiesKeepPlaying": "لمواصلة اللعب",
   "activitiesDailyTitle": "فكرة لليوم بلا شاشات",
-  "activitiesDailyHide": "إخفاء حتى الغد"
+  "activitiesDailyHide": "إخفاء حتى الغد",
+  "oppositesGameTitle": "الأضداد",
+  "oppositesGameInstructions": "صِل كل صورة بعكسها.",
+  "oppositesVictoryMessage": "كل صورة مع عكسها!",
+  "oppositesTimeUpFewerPairs": "انتهى الوقت! لنجرّب بأزواج أقل.",
+  "oppositesCardName": "{card, select, sun{شمس} moon{قمر} fire{نار} snowflake{ندفة ثلج} elephant{فيل} mouse{فأر} happy{وجه سعيد} sad{وجه حزين} hare{أرنب} turtle{سلحفاة} grandpa{جدّ} baby{طفل رضيع} coffee{مشروب ساخن} iceCream{مثلجات} whale{حوت} ant{نملة} rocket{صاروخ} snail{حلزون} openBook{كتاب مفتوح} closedBook{كتاب مغلق} asleep{وجه نائم} awake{وجه مستيقظ} other{صورة}}",
+  "oppositesConceptName": "{concept, select, dayNight{النهار والليل} hotCold{حار وبارد} bigSmall{كبير وصغير} happySad{سعيد وحزين} fastSlow{سريع وبطيء} oldYoung{كبير السن ورضيع} openClosed{مفتوح ومغلق} asleepAwake{نائم ومستيقظ} other{أضداد}}",
+  "oppositesPairSemantics": "{first} و{second}: {concept}",
+  "oppositesMatchedSemantics": "{card}، تمت المطابقة"
 }
