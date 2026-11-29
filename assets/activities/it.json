@@ -1,0 +1,414 @@
+{
+  "activities": {
+    "search-color": {
+      "title": "Trova qualcosa di rosso",
+      "goal": "Riconoscere i colori e dar loro un nome mentre ci si muove per casa.",
+      "materials": ["Da 4 a 6 oggetti grandi e colorati (vestiti, tazze di plastica, cuscini)"],
+      "steps": [
+        "Lascia in vista, in una stanza, diversi oggetti di colori diversi.",
+        "Mostra a tuo figlio qualcosa di rosso e digli: «Mi porti qualcosa di rosso come questo?»",
+        "Quando te lo porta, nomina insieme il colore e l'oggetto.",
+        "Ripeti con un altro colore finché si diverte."
+      ],
+      "variants": [
+        "Più facile: cercate un solo colore e lascia quell'oggetto ben in vista.",
+        "Più difficile: chiedi due cose insieme, come «qualcosa di blu e qualcosa di giallo»."
+      ],
+      "safety": "Usa oggetti più grandi della bocca del bambino e lascia libero il passaggio perché non inciampi.",
+      "tags": ["colori", "vestiti", "tazze", "cuscini", "veloce", "a casa"]
+    },
+    "search-soft": {
+      "title": "Il tesoro morbido",
+      "goal": "Esplorare le consistenze con le mani e imparare le parole morbido e duro.",
+      "materials": ["Cose morbide di casa (asciugamano, peluche, cuscino)", "Cose dure e sicure (tazza di plastica, cucchiaio di legno, scatola)"],
+      "steps": [
+        "Tocca un asciugamano insieme a tuo figlio e di' piano: «morbido».",
+        "Tocca un cucchiaio di legno e di': «duro».",
+        "Chiedigli di portarti qualcosa di morbido dalla stanza.",
+        "Poi chiedi qualcosa di duro e confrontate le due cose con le mani."
+      ],
+      "variants": [
+        "Più facile: metti tre cose sul pavimento e lascia che scelga quella morbida.",
+        "Più difficile: aggiungi altre parole come ruvido, liscio o molle."
+      ],
+      "safety": "Scegli oggetti senza parti staccabili né spigoli taglienti, e più grandi della sua bocca.",
+      "tags": ["consistenze", "peluche", "asciugamani", "cuscini", "prima di dormire", "calma"]
+    },
+    "search-hidden-toy": {
+      "title": "Dov'è l'orsetto?",
+      "goal": "Allenare l'attenzione e capire che le cose ci sono anche quando non si vedono.",
+      "materials": ["Un giocattolo grande che ama (un orsetto, una macchinina grande, una bambola)", "Una coperta o una scatola grande"],
+      "steps": [
+        "Mostragli il giocattolo e digli che sta per nascondersi.",
+        "Nascondilo sotto una coperta mentre guarda e chiedi: «Dov'è?»",
+        "Quando lo trova, festeggiate con calma e scegliete un nuovo nascondiglio.",
+        "Poi nascondilo mentre si copre gli occhi, lasciandone sempre una parte in vista."
+      ],
+      "variants": [
+        "Più facile: lascia spuntare una zampa o una ruota.",
+        "Più difficile: dai indizi a parole: «è vicino alla porta», «è sotto qualcosa di morbido»."
+      ],
+      "safety": "Nascondi il giocattolo solo in posti bassi e a portata di mano, mai in armadi, cassetti o su mobili alti.",
+      "tags": ["peluche", "macchinine", "nascondino", "coperta", "scatole", "con i fratelli"]
+    },
+    "search-odd-one": {
+      "title": "Trova quello diverso",
+      "goal": "Notare i dettagli per trovare quello diverso, proprio come nel gioco «Qual è diverso?».",
+      "materials": ["3 oggetti uguali e 1 diverso (per esempio, tre cucchiai di legno e una tazza di plastica)"],
+      "steps": [
+        "Metti in fila tre oggetti uguali e uno diverso.",
+        "Chiedi: «Quale non è uguale?»",
+        "Quando lo indica, chiedigli in cosa è diverso.",
+        "Cambia l'ordine e cambia l'oggetto diverso."
+      ],
+      "variants": [
+        "Più facile: scegli un oggetto molto diverso, come un calzino tra tre tazze.",
+        "Più difficile: usa quattro oggetti quasi identici che cambiano solo per colore o grandezza."
+      ],
+      "safety": "Usa solo oggetti di plastica, legno o stoffa che non si rompono e più grandi della sua bocca.",
+      "tags": ["attenzione", "cucina", "cucchiai", "tazze", "in silenzio", "a tavola"]
+    },
+    "sort-socks": {
+      "title": "Coppie di calzini",
+      "goal": "Trovare le coppie uguali e ricordare dove si trova ciascuna, proprio come nel gioco Memoria.",
+      "materials": ["5 o 6 paia di calzini puliti, meglio se di colori o fantasie diverse"],
+      "steps": [
+        "Mescola i calzini sul pavimento o sul letto.",
+        "Prendine uno e chiedi: «Dov'è il suo compagno?»",
+        "Quando lo trova, unite la coppia e mettetela da parte.",
+        "Continuate finché nessun calzino rimane da solo."
+      ],
+      "variants": [
+        "Più facile: inizia con solo tre paia molto diverse.",
+        "Più difficile: disponi i calzini coperti in fila e scopritene due alla volta, come in Memoria."
+      ],
+      "safety": "Usa calzini puliti, senza decorazioni che si possano staccare.",
+      "tags": ["calzini", "vestiti", "coppie", "memoria", "in silenzio", "colori"]
+    },
+    "sort-colors": {
+      "title": "Ogni colore nel suo cesto",
+      "goal": "Raggruppare gli oggetti per colore e iniziare a classificare.",
+      "materials": ["2 o 3 cesti o scatole", "Oggetti grandi di quei colori (vestiti, giocattoli grandi, tazze di plastica)"],
+      "steps": [
+        "Metti ogni cesto sul pavimento con un oggetto d'esempio dentro: uno rosso, uno blu.",
+        "Raccogli gli altri oggetti in un mucchio.",
+        "Chiedigli di portare ogni cosa nel cesto del suo colore.",
+        "Alla fine, controllate insieme ogni cesto e nominate i colori."
+      ],
+      "variants": [
+        "Più facile: usa solo due colori molto diversi.",
+        "Più difficile: aggiungi un terzo colore, oppure dividete per tipo (vestiti, giocattoli, cucina)."
+      ],
+      "safety": "Usa oggetti più grandi della sua bocca e cesti bassi e leggeri da spostare.",
+      "tags": ["colori", "scatole", "cesti", "giocattoli", "macchinine", "riordinare"]
+    },
+    "sort-sizes": {
+      "title": "Grande, medio e piccolo",
+      "goal": "Confrontare le grandezze e mettere le cose in ordine dalla più grande alla più piccola.",
+      "materials": ["Da 3 a 5 tazze, bicchieri o contenitori di plastica di grandezze diverse"],
+      "steps": [
+        "Metti i contenitori sul tavolo o sul pavimento, tutti mescolati.",
+        "Mostragli il più grande e il più piccolo, e nominali.",
+        "Chiedigli di metterli in fila dal più grande al più piccolo.",
+        "Poi lascia che li infili uno dentro l'altro."
+      ],
+      "variants": [
+        "Più facile: usa solo due contenitori, uno grande e uno piccolo.",
+        "Più difficile: chiedigli di mettere in ogni contenitore un giocattolo o una macchinina della misura giusta."
+      ],
+      "safety": "Usa solo contenitori di plastica, mai di vetro o di ceramica.",
+      "tags": ["grandezze", "cucina", "tazze", "contenitori", "scatole", "macchinine"]
+    },
+    "sort-shadows": {
+      "title": "Ombre con la torcia",
+      "goal": "Abbinare ogni oggetto alla sua sagoma, proprio come nel gioco Ombre.",
+      "materials": ["Una torcia", "3 o 4 giocattoli grandi dalle forme chiare (animali, una macchinina, una bambola)", "Una parete liscia e una stanza in penombra"],
+      "steps": [
+        "Abbassa le luci e sedetevi davanti a una parete liscia.",
+        "Tieni la torcia e metti un giocattolo davanti alla luce perché appaia la sua ombra.",
+        "Nascondi il giocattolo dietro di te, rifai l'ombra e chiedi: «Di chi è quest'ombra?»",
+        "Lascia che lo trovi tra i giocattoli e che lo metta davanti alla luce per controllare."
+      ],
+      "variants": [
+        "Più facile: lascia i giocattoli in vista e fallo scegliere tra due soltanto.",
+        "Più difficile: fai ombre di animali con le mani e lascia che indovini quale."
+      ],
+      "safety": "La torcia la tieni sempre tu: non lasciare che il bambino ci giochi né che apra il vano delle pile.",
+      "tags": ["torcia", "ombre", "animali", "luce", "prima di dormire", "per un giorno di pioggia"]
+    },
+    "move-tape-line": {
+      "title": "Il sentiero di nastro",
+      "goal": "Migliorare l'equilibrio e il controllo del corpo camminando lungo una linea.",
+      "materials": ["Nastro di carta o nastro adesivo largo", "Uno spazio libero sul pavimento"],
+      "steps": [
+        "Attacca una linea dritta sul pavimento, lunga circa due o tre passi grandi.",
+        "Percorrila prima tu, piano, con le braccia aperte.",
+        "Invitalo a camminare sulla linea senza uscire.",
+        "Quando ci riesce, aggiungi una curva o uno zigzag."
+      ],
+      "variants": [
+        "Più facile: fallo corto e largo, con due strisce di nastro una accanto all'altra.",
+        "Più difficile: camminate in punta di piedi, all'indietro, oppure spingete una macchinina lungo la linea come se fosse una strada."
+      ],
+      "safety": "Attacca il nastro lontano dagli spigoli dei mobili e toglilo tu alla fine; mai sulla pelle né vicino alla bocca.",
+      "tags": ["nastro adesivo", "equilibrio", "macchinine", "strada", "per un giorno di pioggia", "movimento"]
+    },
+    "move-cushion-jumps": {
+      "title": "Salti sui cuscini",
+      "goal": "Allenare il salto, l'equilibrio e la coordinazione in sicurezza.",
+      "materials": ["3 o 4 cuscini grandi", "Uno spazio libero sul pavimento"],
+      "steps": [
+        "Disponi i cuscini sul pavimento a formare un percorso, un po' distanziati.",
+        "Mostragli come passare da uno all'altro con un passo lungo o un saltello.",
+        "Le prime volte tienilo per mano.",
+        "Canta una canzone e lascia che salti a ritmo di musica."
+      ],
+      "variants": [
+        "Più facile: metti i cuscini vicini così deve solo camminarci sopra.",
+        "Più difficile: allontanali un po' di più, oppure di' un colore e lascia che salti su quel cuscino."
+      ],
+      "safety": "Giocate solo sul pavimento, lontano dagli spigoli dei mobili, e mai arrampicandosi sul divano o sul letto.",
+      "tags": ["cuscini", "salti", "musica", "canzoni", "per un giorno di pioggia", "movimento"]
+    },
+    "move-blanket-tunnel": {
+      "title": "Il tunnel di lenzuolo",
+      "goal": "Gattonare e muoversi in uno spazio nuovo, acquistando sicurezza e coordinazione.",
+      "materials": ["Un lenzuolo o una coperta leggera", "Due sedie robuste o lo schienale del divano"],
+      "steps": [
+        "Stendi un lenzuolo su due sedie per fare un tunnel corto, aperto ai due lati.",
+        "Mettiti dall'altra parte e chiamalo per nome.",
+        "Lascia che gattoni dentro fino a raggiungerti.",
+        "Rifatelo, ora con un peluche che lo aspetta all'uscita."
+      ],
+      "variants": [
+        "Più facile: solleva il lenzuolo con le mani così vede l'uscita.",
+        "Più difficile: chiedigli di attraversarlo portando un peluche senza farlo cadere."
+      ],
+      "safety": "Usa un tessuto leggero, lascia sempre aperti entrambi i lati e controlla che le sedie non possano ribaltarsi.",
+      "tags": ["lenzuolo", "coperta", "tunnel", "gattonare", "per un giorno di pioggia", "con i fratelli", "peluche"]
+    },
+    "move-animal-walk": {
+      "title": "Cammina come un animale",
+      "goal": "Muovere il corpo in modi diversi e collegare ogni animale al suo movimento e al suo verso.",
+      "materials": ["Niente, solo un po' di spazio libero"],
+      "steps": [
+        "Scegli un animale e mostra come si muove: una papera, un gatto, una rana.",
+        "Muovetevi insieme per la stanza come quell'animale.",
+        "Aggiungete il verso dell'animale mentre camminate.",
+        "Lascia che scelga lui il prossimo animale."
+      ],
+      "variants": [
+        "Più facile: usate solo due animali e muovetevi piano.",
+        "Più difficile: metti della musica e, quando si ferma, di' un nuovo animale per cambiare modo di camminare."
+      ],
+      "safety": "Togli i giocattoli dal pavimento e state lontani dagli spigoli dei mobili e dalle scale.",
+      "tags": ["animali", "movimento", "musica", "senza materiali", "con i fratelli", "veloce"]
+    },
+    "art-tape-shapes": {
+      "title": "Forme di nastro",
+      "goal": "Conoscere le forme di base come cerchio, quadrato e triangolo.",
+      "materials": ["Nastro di carta o nastro adesivo colorato", "Un grande foglio di carta o un tavolo"],
+      "steps": [
+        "Fai un grande quadrato con il nastro sul foglio o sul tavolo.",
+        "Percorrete i lati con il suo dito e contateli insieme.",
+        "Fai un triangolo e chiedigli in cosa è uguale e in cosa è diverso.",
+        "Offrigli qualche striscia di nastro già tagliata perché faccia la sua forma."
+      ],
+      "variants": [
+        "Più facile: fai tu le forme e lascia che metta un giocattolo dentro ognuna.",
+        "Più difficile: attacca le forme sul pavimento e dinne una in cui saltare."
+      ],
+      "safety": "Il nastro lo tagli tu; le strisce vanno sul foglio o sul tavolo, mai sulla pelle né vicino alla bocca.",
+      "tags": ["nastro adesivo", "forme", "carta", "lavoretti", "a tavola", "colori"]
+    },
+    "art-paper-tear": {
+      "title": "Strappa e incolla la carta",
+      "goal": "Rafforzare le dita e creare un proprio disegno con pezzi di carta.",
+      "materials": ["Carta velina, carta da cucina o vecchie riviste", "Un grande foglio di carta", "Nastro adesivo o una colla stick adatta ai bambini"],
+      "steps": [
+        "Mostragli come strappare la carta con tutte e due le mani in pezzi grandi.",
+        "Strappate insieme un mucchio di pezzi colorati.",
+        "Attacca una striscia di nastro con la parte adesiva verso l'alto, oppure stendi tu la colla sul foglio.",
+        "Lascia che incolli i pezzi dove vuole e date un nome al suo disegno."
+      ],
+      "variants": [
+        "Più facile: solo strappare, senza incollare, per il piacere del rumore e del movimento.",
+        "Più difficile: disegna un contorno semplice, come un albero, e lascia che lo riempia di carta."
+      ],
+      "safety": "Niente forbici per il bambino: la carta si strappa a mano, e raccogli i pezzetti piccoli perché non finiscano in bocca.",
+      "tags": ["carta", "nastro adesivo", "lavoretti", "colori", "per un giorno di pioggia", "a tavola"]
+    },
+    "art-water-paint": {
+      "title": "Dipingere con l'acqua",
+      "goal": "Esplorare il tratto e il movimento della mano senza sporcare.",
+      "materials": ["Un pennello largo o una spugna grande", "Un po' d'acqua in una tazza di plastica", "Cartoncino scuro o una mattonella scura all'aperto"],
+      "steps": [
+        "Versa un po' d'acqua nella tazza, un dito appena.",
+        "Intingi il pennello e traccia una linea: il disegno appare più scuro.",
+        "Dagli il pennello e lascia che dipinga liberamente.",
+        "Guardate insieme come il disegno sparisce asciugandosi, e dipingete di nuovo."
+      ],
+      "variants": [
+        "Più facile: lascia che dipinga con le dita bagnate.",
+        "Più difficile: dipingi una forma o una lettera e lascia che la ripassi con il pennello."
+      ],
+      "safety": "Usa pochissima acqua, stai sempre accanto al bambino e asciuga il pavimento alla fine perché nessuno scivoli.",
+      "tags": ["acqua", "pittura", "pennello", "in silenzio", "senza sporcare", "all'aperto"]
+    },
+    "art-sock-puppet": {
+      "title": "Il burattino calzino",
+      "goal": "Creare un personaggio e dargli voce, per immaginare ed esprimere emozioni.",
+      "materials": ["Un calzino grande e pulito", "Un pennarello lavabile (per l'adulto)"],
+      "steps": [
+        "Lascia che scelga un calzino e decida quale animale o personaggio sarà.",
+        "Disegna tu gli occhi e la bocca con il pennarello.",
+        "Infila il calzino sulla mano e fallo salutare con una voce buffa.",
+        "Dagli il burattino e lascia che inventi un nome e una voce."
+      ],
+      "variants": [
+        "Più facile: muovi tu il burattino e fagli fare solo domande semplici.",
+        "Più difficile: fate due burattini e lasciate che facciano una piccola chiacchierata."
+      ],
+      "safety": "Non incollare occhi, perline o decorazioni: disegna la faccia perché non ci siano parti che si possano staccare.",
+      "tags": ["calzini", "burattini", "animali", "storie", "gioco di finzione", "con i fratelli"]
+    },
+    "language-spoon-story": {
+      "title": "La storia dei cucchiai",
+      "goal": "Inventare e raccontare una storia semplice con personaggi fatti di cucchiai.",
+      "materials": ["2 o 3 cucchiai di legno grandi", "Uno strofinaccio come palcoscenico"],
+      "steps": [
+        "Presenta ogni cucchiaio come un personaggio: «Questa è Nonna Cucchiaio».",
+        "Inizia una storia breve: «Un giorno, Nonna Cucchiaio andò a fare una passeggiata…»",
+        "Chiedigli che cosa succede dopo e segui la sua idea.",
+        "Concludi la storia con tutti i personaggi che vanno a dormire sotto lo strofinaccio."
+      ],
+      "variants": [
+        "Più facile: usa un solo cucchiaio che saluta, mangia e va a dormire.",
+        "Più difficile: lascia che sia lui a raccontare la storia mentre tu fai solo domande."
+      ],
+      "safety": "Usa cucchiai di legno grandi e lisci, senza schegge, ed evita le posate di metallo con il bordo tagliente.",
+      "tags": ["storie", "cucchiai", "cucina", "fantasia", "prima di dormire", "calma"]
+    },
+    "language-what-for": {
+      "title": "A cosa serve?",
+      "goal": "Arricchire il vocabolario e capire a cosa serve ogni oggetto di tutti i giorni.",
+      "materials": ["4 o 5 oggetti di tutti i giorni sicuri (spazzola, cucchiaio di legno, asciugamano, scarpa, pettine grande)"],
+      "steps": [
+        "Metti gli oggetti davanti a lui, uno alla volta.",
+        "Chiedi: «Che cos'è? A cosa serve?»",
+        "Se non lo sa, mima come si usa e lascia che ti imiti.",
+        "Alla fine, chiedi al contrario: «Con che cosa ci pettiniamo i capelli?»"
+      ],
+      "variants": [
+        "Più facile: di' tu a cosa serve e lui indica l'oggetto.",
+        "Più difficile: chiedigli dove si tiene ogni cosa e lascia che ce la porti."
+      ],
+      "safety": "Usa oggetti senza spigoli taglienti né cordini, e nessuno così piccolo da entrare in bocca.",
+      "tags": ["parole", "oggetti di casa", "spazzola", "asciugamano", "veloce", "in cucina"]
+    },
+    "language-mystery-bag": {
+      "title": "Il sacchetto misterioso",
+      "goal": "Riconoscere gli oggetti al tatto e descriverli con le parole.",
+      "materials": ["Un sacchetto di stoffa o una federa", "3 o 4 oggetti grandi e conosciuti (peluche, cucchiaio di legno, calzino, palla morbida)"],
+      "steps": [
+        "Metti un oggetto nella federa senza che lui lo veda.",
+        "Lascia che infili la mano e lo tocchi senza guardare.",
+        "Chiedi: «È morbido o duro? Grande o piccolo? Che cos'è?»",
+        "Tira fuori l'oggetto per controllare e cambialo con un altro."
+      ],
+      "variants": [
+        "Più facile: mostragli prima gli oggetti e lascia che indovini quale ha toccato.",
+        "Più difficile: lascia che descriva l'oggetto senza dirne il nome mentre tu indovini."
+      ],
+      "safety": "Usa sempre un sacchetto di stoffa o una federa, mai un sacchetto di plastica, e mettilo via alla fine.",
+      "tags": ["tatto", "consistenze", "peluche", "prima di dormire", "in silenzio", "indovinelli"]
+    },
+    "language-sounds": {
+      "title": "Che cosa suona così?",
+      "goal": "Ascoltare con attenzione e collegare ogni suono all'oggetto che lo produce.",
+      "materials": ["Una pentola, un coperchio e un cucchiaio di legno", "2 o 3 contenitori di plastica"],
+      "steps": [
+        "Batti sulla pentola con il cucchiaio e lascia che ascolti il suono.",
+        "Prova con il coperchio e con un contenitore di plastica, e confrontate come suonano.",
+        "Girati di spalle, fai un suono e chiedi: «Che cosa suona così?»",
+        "Finite facendo musica insieme, forte e poi pianissimo."
+      ],
+      "variants": [
+        "Più facile: fai il suono mentre guarda e lascia che indichi l'oggetto.",
+        "Più difficile: imita i versi degli animali e lascia che indovini quale."
+      ],
+      "safety": "Usa solo pentole fredde e contenitori di plastica, mai di vetro, e non metterci dentro niente di piccolo per fare maracas.",
+      "tags": ["musica", "suoni", "cucina", "pentole", "animali", "con i fratelli"]
+    },
+    "routine-toy-home": {
+      "title": "Ogni giocattolo a casa sua",
+      "goal": "Imparare a riordinare e che ogni cosa ha il suo posto, proprio come nel gioco «Al suo posto».",
+      "materials": ["2 o 3 scatole o cesti (uno per i peluche, uno per le macchinine, uno per i blocchi grandi)"],
+      "steps": [
+        "Metti un esempio in ogni scatola: un peluche, una macchinina.",
+        "Di': «I giocattoli tornano a casa a dormire».",
+        "Passagli i giocattoli uno alla volta e lascia che porti ognuno nella sua scatola.",
+        "Alla fine, controllate insieme ogni scatola e ringrazialo."
+      ],
+      "variants": [
+        "Più facile: usa una sola scatola per tutto.",
+        "Più difficile: metti un'immagine su ogni scatola e lascia che riordini da solo guardando l'immagine."
+      ],
+      "safety": "Usa scatole leggere, senza coperchi pesanti che possano chiudersi sulle dita.",
+      "tags": ["giocattoli", "scatole", "macchinine", "peluche", "riordinare", "prima di dormire"]
+    },
+    "routine-laundry": {
+      "title": "Aiutante del bucato",
+      "goal": "Partecipare alle faccende di casa e allenarsi a dividere per persona o per tipo.",
+      "materials": ["Vestiti puliti e asciutti (calzini, magliette, asciugamani)", "Un cesto della biancheria"],
+      "steps": [
+        "Metti i vestiti puliti sul pavimento o sul letto.",
+        "Chiedigli di trovare prima tutti i suoi vestiti.",
+        "Poi lascia che metta calzini e asciugamani in mucchietti separati.",
+        "Portate insieme ogni mucchietto al suo posto."
+      ],
+      "variants": [
+        "Più facile: lascia che tolga solo gli asciugamani dal cesto.",
+        "Più difficile: lascia che pieghi a metà un asciugamano piccolo, con il tuo aiuto."
+      ],
+      "safety": "Usa solo vestiti puliti e asciutti, lontano dalla lavatrice, dal ferro da stiro e dai detersivi.",
+      "tags": ["vestiti", "calzini", "asciugamani", "aiutare", "colori", "a casa"]
+    },
+    "routine-table": {
+      "title": "Apparecchiare la tavola",
+      "goal": "Contare, abbinare e sentirsi parte della famiglia aiutando ad apparecchiare.",
+      "materials": ["Piatti, tazze e cucchiai di plastica (infrangibili)", "Tovaglioli di stoffa o di carta"],
+      "steps": [
+        "Contate insieme quante persone mangiano.",
+        "Passagli i piatti uno alla volta e lascia che ne metta uno a ogni posto.",
+        "Poi le tazze, poi i cucchiai e i tovaglioli.",
+        "Quando tutti si siedono, di' chi ha apparecchiato la tavola."
+      ],
+      "variants": [
+        "Più facile: lascia che metta solo i tovaglioli.",
+        "Più difficile: lascia che dia a ogni persona il suo colore, oppure che conti ad alta voce mentre distribuisce."
+      ],
+      "safety": "Usa solo cose infrangibili, senza coltelli, vetro o piatti caldi.",
+      "tags": ["cucina", "piatti", "cucchiai", "contare", "aiutare", "in cucina"]
+    },
+    "routine-shoe-pairs": {
+      "title": "Coppie di scarpe",
+      "goal": "Abbinare le scarpe, distinguere le misure e imparare a lasciarle in ordine.",
+      "materials": ["Scarpe di famiglia, 3 o 4 paia"],
+      "steps": [
+        "Mescola le scarpe vicino alla porta d'ingresso.",
+        "Chiedi: «Dov'è la compagna di questa scarpa?»",
+        "Lascia che metta ogni paio insieme, una accanto all'altra.",
+        "Alla fine, lascia che indovini di chi è ogni paio."
+      ],
+      "variants": [
+        "Più facile: usa solo due paia molto diverse.",
+        "Più difficile: lascia che le metta in fila dalla più grande alla più piccola."
+      ],
+      "safety": "Usa scarpe senza lacci lunghi, e metti da parte quelle con tacchi o fibbie.",
+      "tags": ["scarpe", "coppie", "misure", "riordinare", "veloce", "con i fratelli"]
+    }
+  },
+  "searchHints": ["calzini", "scatole", "nastro adesivo", "animali", "macchinine", "musica", "giorno di pioggia", "prima di dormire", "in silenzio"],
+  "noResults": "Non abbiamo trovato idee con questa parola. Provane un'altra, oppure tocca uno di questi suggerimenti."
+}
