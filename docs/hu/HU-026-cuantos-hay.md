@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Estado** | **En curso (2026-11-30)**: entregas 1 y 2, y casi toda la 3, en `feature/hu-026-counting`: el séptimo juego de bronce a diamante, con las plantillas de dado. Faltan las disposiciones «fila» y «sueltos» (esmeralda a diamante), que a 28 dp no caben como dice 3.4 (sección 10). Preguntas respondidas el 2026-11-24 (sección 12) |
+| **Estado** | **En curso (2026-11-30)**: las tres entregas hechas en `feature/hu-026-counting`: el séptimo juego de bronce a diamante, con dado, filas de como mucho 3 y sueltos. Falta verlo en el moto g55 y lo que digan los testers. Preguntas respondidas el 2026-11-24 y el 2026-11-30 (sección 12) |
 | **Épica** | E4 · Juegos |
 | **Prioridad** | P2 |
 | **Tamaño** | M (3 días solo; 2 días si HU-036 ya hizo el motor de parejas) |
@@ -160,7 +160,7 @@ En el tutorial (nivel 1: una carta con 1 y otra con 3, cada una dos veces), la m
 - **Pantalla:** `CountingGameScreen` y `CountCard` sobre el motor de Opuestos (`PairBoardView`): tocar una carta y la que tiene los mismos; destello ámbar uno a uno al juntar, solo en el tutorial y en bronce (P5) y nunca con «reducir animaciones»; el lector dice «3 manzanas», una carta mezclada «2 manzanas y 1 pez» y la pareja «3 manzanas y 3 peces», en 9 idiomas (el árabe con sus seis formas de plural).
 - **App:** `GameId.counting`, tarjeta del menú crema con borde coral (P6) y el icono de la pieza 17, «Nuevo», Zona de Padres, prueba de humo.
 - **El menú con siete juegos (decidido el 2026-11-30):** en el compacto ya no cabían tarjetas de 96 dp sin desplazar (88 dp en horizontal). Se combinan tres cosas: con 7 juegos o más el logo se reduce (del 32 % al 24 % del lado corto) y, en horizontal, la columna de los juegos es más ancha que la del logo (3 a 2); y el mínimo de una tarjeta baja de 96 a 84 dp. Si aun así no caben, la cuadrícula se desplaza (HU-023 R2). Probado en los 9 idiomas, los 4 teléfonos y con el texto al máximo.
-- **Falta (entrega 3, a decidir):** las disposiciones **«fila»** (esmeralda y zafiro) y **«sueltos»** (obsidiana y diamante). Mientras tanto, esas rondas usan el dado. A 28 dp **no cabe una fila de 4 o 5 objetos** en una carta de 107 dp (necesita unos 160): propuesta, filas de como mucho 3 (el 4 como 3 + 1 y el 5 como 3 + 2), que se distinguen del dado (cuadrado y X). Los sueltos, 3 plantillas por cantidad hechas a mano con la misma separación.
+- **Filas y sueltos (entrega 3, decidido el 2026-11-30):** a 28 dp no cabe una fila de 4 o 5 objetos en una carta de 105 dp (necesita unos 160), así que **las filas llevan como mucho 3**: el 4 como 3 + 1 y el 5 como 3 + 2, alineados a la izquierda (distintos del cuadrado y la X del dado). **Sueltos:** 3 plantillas por cantidad, buscadas fuera de la app con la separación mínima y fijas en el código. Con objetos de 28 dp solo caben formas irregulares hasta el 4; el 5 admite pirámide, pirámide invertida y zigzag, y el 6 solo dos filas de 3. Esmeralda: una carta en dado y su pareja en fila; zafiro: dado o fila al azar en cada carta; obsidiana y diamante: sueltos.
 
 ## 11. Tamaño estimado
 
@@ -178,6 +178,7 @@ En el tutorial (nivel 1: una carta con 1 y otra con 3, cada una dos veces), la m
 | P6 | ¿Color de la tarjeta del menú? | ✅ Decidido (2026-11-24, HU-027 P7): **crema con borde coral grueso y texto teal profundo**, como todos los juegos nuevos. El icono (pieza 17) ya se recibió y se lee sobre ella |
 | P7 | ¿Icono del juego? | ✅ Decidido (2026-11-24): **ilustración 3D** (D-036) con el prompt de la **pieza 17** de `docs/brand/PROMPTS-identidad.md`: dos cartas con tres peces y tres patitos. Recibido el 2026-11-24: `docs/brand/fuentes/icono-cuantos-hay.png` |
 | P8 | ¿Un juego de «juntar con el número» más adelante? | ✅ Decidido (2026-11-24): **sí, pero no en esta historia.** La app no tiene edad máxima: los niños crecen y piden retos mayores. Se abre **HU-057, juegos de números y retos mayores**, todos Premium |
+| P9 | Las filas de hasta 5 no caben a 28 dp | ✅ Decidido (2026-11-30): **como mucho 3 por fila** (4 = 3 + 1, 5 = 3 + 2) |
 
 ## 13. Criterios de aceptación
 
