@@ -28,22 +28,45 @@ void main() {
     test('from 1 to 6: inside the card, no overlaps and at least 30 % of the object apart', () {
       const double half = CountTemplates.objectFraction / 2;
       const double minDistance = CountTemplates.objectFraction * (1 + CountTemplates.minGap);
-      for (var quantity = 1; quantity <= 6; quantity++) {
-        final List<(double, double)> points = CountTemplates.positions(CountPattern.dice, quantity);
-        expect(points, hasLength(quantity));
-        for (final (double x, double y) in points) {
-          expect(x - half >= 0 && x + half <= 1 && y - half >= 0 && y + half <= 1, isTrue, reason: '$quantity');
-        }
-        for (var a = 0; a < points.length; a++) {
-          for (var b = a + 1; b < points.length; b++) {
-            // Cuadrados que no se tocan: basta con que se separen en un eje.
-            final double dx = (points[a].$1 - points[b].$1).abs();
-            final double dy = (points[a].$2 - points[b].$2).abs();
-            expect(max(dx, dy), greaterThanOrEqualTo(minDistance - 1e-9), reason: '$quantity: $a and $b');
+      for (final CountPattern pattern in CountPattern.values) {
+        for (var variant = 0; variant < CountTemplates.scatteredVariants; variant++) {
+          for (var quantity = 1; quantity <= 6; quantity++) {
+            final List<(double, double)> points = CountTemplates.positions(pattern, quantity, variant: variant);
+            expect(points, hasLength(quantity));
+            for (final (double x, double y) in points) {
+              expect(x - half >= 0 && x + half <= 1 && y - half >= 0 && y + half <= 1, isTrue,
+                  reason: '${pattern.name}/$variant $quantity');
+            }
+            for (var a = 0; a < points.length; a++) {
+              for (var b = a + 1; b < points.length; b++) {
+                // Cuadrados que no se tocan: basta con que se separen en un eje.
+                final double dx = (points[a].$1 - points[b].$1).abs();
+                final double dy = (points[a].$2 - points[b].$2).abs();
+                expect(max(dx, dy), greaterThanOrEqualTo(minDistance - 1e-9),
+                    reason: '${pattern.name}/$variant $quantity: $a and $b');
+              }
+            }
           }
         }
       }
     });
+  });
+
+  test('rows have at most 3 per line (2026-11-30); dice, row and scattered look different up to 5', () {
+    for (var quantity = 1; quantity <= 6; quantity++) {
+      final List<(double, double)> row = CountTemplates.positions(CountPattern.row, quantity);
+      final Map<double, int> perLine = {};
+      for (final (_, double y) in row) {
+        perLine[y] = (perLine[y] ?? 0) + 1;
+      }
+      expect(perLine.values.every((count) => count <= 3), isTrue, reason: '$quantity');
+    }
+    for (var quantity = 2; quantity <= 5; quantity++) {
+      expect(CountTemplates.positions(CountPattern.row, quantity),
+          isNot(CountTemplates.positions(CountPattern.dice, quantity)));
+      expect(CountTemplates.positions(CountPattern.scattered, quantity),
+          isNot(CountTemplates.positions(CountPattern.dice, quantity)));
+    }
   });
 
   group('CountingRules (4.2)', () {
@@ -129,6 +152,26 @@ void main() {
         }
       });
     }
+
+    test('layouts: dice up to ruby, dice and row in emerald, either in sapphire, scattered after', () {
+      Set<CountPattern> patterns(GameDifficulty round) => {
+            for (var seed = 0; seed < 100; seed++)
+              for (final PairCard<CountGroup> card
+                  in CountingBoard.pick(Random(seed), CountingRules(round: round, level: 5)).cards)
+                card.content.pattern,
+          };
+      expect(patterns(GameDifficulty.ruby), {CountPattern.dice});
+      expect(patterns(GameDifficulty.sapphire), {CountPattern.dice, CountPattern.row});
+      expect(patterns(GameDifficulty.obsidian), {CountPattern.scattered});
+      for (var seed = 0; seed < 100; seed++) {
+        final PairBoard<CountGroup> board =
+            CountingBoard.pick(Random(seed), const CountingRules(round: GameDifficulty.emerald, level: 5));
+        for (final PairCard<CountGroup> card in board.cards.where((card) => card.id.endsWith('-a'))) {
+          final CountPattern partner = board.card(board.partnerOf(card.id)!).content.pattern;
+          expect({card.content.pattern, partner}, {CountPattern.dice, CountPattern.row}, reason: 'seed $seed');
+        }
+      }
+    });
 
     test('bronze avoids neighbouring quantities: two pairs are always 1 and 3', () {
       for (var seed = 0; seed < 100; seed++) {

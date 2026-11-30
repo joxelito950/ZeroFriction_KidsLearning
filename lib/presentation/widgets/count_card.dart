@@ -50,7 +50,7 @@ class CountCard extends StatelessWidget {
 
   Widget _build(BuildContext context, double side) {
     final bool reduceMotion = MediaQuery.disableAnimationsOf(context);
-    final List<(double, double)> positions = CountTemplates.positions(group.pattern, group.quantity);
+    final List<(double, double)> positions = CountTemplates.positions(group.pattern, group.quantity, variant: group.variant);
     final double object = side * CountTemplates.objectFraction;
     final bool flashing = flashToken != 0 && !reduceMotion;
     return SizedBox.square(

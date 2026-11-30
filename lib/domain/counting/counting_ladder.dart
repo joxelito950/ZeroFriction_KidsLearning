@@ -35,6 +35,21 @@ enum CountObjects {
   mixed,
 }
 
+/// Cómo se colocan los objetos en las cartas de una ronda (tabla 4.2).
+enum CountLayouts {
+  /// Bronce a rubí: dado en las dos cartas de la pareja.
+  dice,
+
+  /// Esmeralda: una carta en dado y su pareja en fila.
+  diceAndRow,
+
+  /// Zafiro: dado o fila en cada carta, al azar.
+  diceOrRow,
+
+  /// Obsidiana y diamante: sueltos.
+  scattered,
+}
+
 /// Cómo se juega un nivel de una ronda (tabla 4.2).
 final class CountingRules {
   const CountingRules({required this.round, required this.level, this.timerDisabled = false});
@@ -62,6 +77,13 @@ final class CountingRules {
     if (_from(GameDifficulty.gold)) return CountObjects.sameTheme;
     return CountObjects.same;
   }
+
+  CountLayouts get layouts => switch (round) {
+        GameDifficulty.emerald => CountLayouts.diceAndRow,
+        GameDifficulty.sapphire => CountLayouts.diceOrRow,
+        GameDifficulty.obsidian || GameDifficulty.diamond => CountLayouts.scattered,
+        _ => CountLayouts.dice,
+      };
 
   /// En bronce y plata, el sorteo evita cantidades vecinas (1 y 3 antes que
   /// 1 y 2).
@@ -144,7 +166,27 @@ abstract final class CountingBoard {
       CountObjects.unrelated => _unrelated(random, quantities, mix: false),
       CountObjects.mixed => _unrelated(random, quantities, mix: true),
     };
-    return PairBoard<CountGroup>.deal(random, pairs: pairs, layout: PairLayout.mixed);
+    return PairBoard<CountGroup>.deal(
+      random,
+      pairs: [for (final (CountGroup a, CountGroup b) in pairs) _place(random, rules.layouts, a, b)],
+      layout: PairLayout.mixed,
+    );
+  }
+
+  /// Las disposiciones de las dos cartas de una pareja (tabla 4.2).
+  static (CountGroup, CountGroup) _place(Random random, CountLayouts layouts, CountGroup a, CountGroup b) {
+    CountPattern either() => random.nextBool() ? CountPattern.dice : CountPattern.row;
+    int variant() => random.nextInt(CountTemplates.scatteredVariants);
+    return switch (layouts) {
+      CountLayouts.dice => (a, b),
+      CountLayouts.diceAndRow =>
+        random.nextBool() ? (a, b.withPattern(CountPattern.row)) : (a.withPattern(CountPattern.row), b),
+      CountLayouts.diceOrRow => (a.withPattern(either()), b.withPattern(either())),
+      CountLayouts.scattered => (
+          a.withPattern(CountPattern.scattered, variant: variant()),
+          b.withPattern(CountPattern.scattered, variant: variant()),
+        ),
+    };
   }
 
   /// Las cantidades del tablero, distintas entre sí.
