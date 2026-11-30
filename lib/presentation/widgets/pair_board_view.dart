@@ -11,8 +11,10 @@ import '../theme/app_palette.dart';
 final class PairBoardGeometry {
   PairBoardGeometry._({required this.side, required this.rects});
 
-  /// Separación entre cartas.
-  static const double gap = 14;
+  /// Separación entre cartas. Era 14; con 10, las cartas de «¿Cuántos hay?»
+  /// ganan el hueco que necesitan sus objetos de 28 dp en el compacto en
+  /// horizontal (HU-026 3.4, 2026-11-30).
+  static const double gap = 10;
 
   /// Separación entre los dos lados con [PairLayout.columns]: se ve que son dos
   /// grupos.

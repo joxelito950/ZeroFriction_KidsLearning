@@ -60,6 +60,7 @@ abstract final class BrandAssets {
     oddOneOutIcon,
     vehiclesIcon,
     oppositesIcon,
+    countingIcon,
     sortingBasketBack,
     sortingBasketFront,
     handGuide,

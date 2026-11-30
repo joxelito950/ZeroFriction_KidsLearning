@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../domain/odd_one_out/odd_one_out.dart';
+import '../../domain/counting/counting_ladder.dart';
 import '../../domain/opposites/opposite_ladder.dart';
 import '../../domain/sorting/sort_ladder.dart';
 import '../../domain/vehicles/vehicle_ladder.dart';
@@ -26,6 +27,7 @@ abstract final class ParentsGamesTexts {
         GameId.vehicles => l10n.vehiclesGameTitle,
         GameId.sorting => l10n.sortingGameTitle,
         GameId.opposites => l10n.oppositesGameTitle,
+        GameId.counting => l10n.countingGameTitle,
       };
 
   /// Resumen de la fila «Juegos» (HU-046 §4.1): la ronda de cada juego.
@@ -144,6 +146,7 @@ class _ParentsGamesPageState extends State<ParentsGamesPage> {
                           GameId.vehicles => VehicleLadder.lastFreeRound,
                           GameId.sorting => SortLadder.lastFreeRound,
                           GameId.opposites => OppositeLadder.lastFreeRound,
+                          GameId.counting => CountingLadder.lastFreeRound,
                           _ => GameDifficulty.diamond,
                         }.index)
                       ChoiceChip(

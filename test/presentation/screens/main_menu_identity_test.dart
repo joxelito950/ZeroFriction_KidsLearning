@@ -30,6 +30,26 @@ void main() {
     await tester.pump();
   }
 
+  // Visto en el emulador de 360 × 640 dp (2026-11-30): con tarjetas de 84 dp,
+  // «Opposites» se partía en «Opposite / s».
+  testWidgets('on a small phone no game name is cut in the middle of a word', (tester) async {
+    tester.view.physicalSize = const Size(720, 1280);
+    tester.view.devicePixelRatio = 2;
+    addTearDown(tester.view.reset);
+    final repository = MockPersistenceRepository();
+    stubPersistenceRepository(repository);
+    await tester.pumpWidget(ToddlerLogicApp(repository: repository, locale: const Locale('en')));
+    await tester.pump();
+    final AppLocalizations en = lookupAppLocalizations(const Locale('en'));
+    for (final String title in [en.oppositesGameTitle, en.shadowsGameTitle, en.sortingGameTitle]) {
+      final Finder text = find.text(title);
+      await tester.ensureVisible(text);
+      final Text widget = tester.widget<Text>(text);
+      final double line = widget.style!.fontSize! * widget.style!.height!;
+      expect(tester.getSize(text).height, lessThan(line * 1.5), reason: '«$title» in one line');
+    }
+  });
+
   testWidgets('the menu shows the logo above the title and the game icon in the button', (tester) async {
     final SemanticsHandle semantics = tester.ensureSemantics();
     await pumpApp(tester);

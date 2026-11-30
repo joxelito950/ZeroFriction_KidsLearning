@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Estado** | **Lista (2026-11-24)**: el dueño responde las preguntas el 2026-11-24 (sección 12) |
+| **Estado** | **En curso (2026-11-30)**: entregas 1 y 2, y casi toda la 3, en `feature/hu-026-counting`: el séptimo juego de bronce a diamante, con las plantillas de dado. Faltan las disposiciones «fila» y «sueltos» (esmeralda a diamante), que a 28 dp no caben como dice 3.4 (sección 10). Preguntas respondidas el 2026-11-24 (sección 12) |
 | **Épica** | E4 · Juegos |
 | **Prioridad** | P2 |
 | **Tamaño** | M (3 días solo; 2 días si HU-036 ya hizo el motor de parejas) |
@@ -152,6 +152,15 @@ En el tutorial (nivel 1: una carta con 1 y otra con 3, cada una dos veces), la m
 | 1 | **Cartas de cantidad:** plantillas, `CountCard` y medición en el compacto (si HU-036 no está, también el motor de parejas) | Sí: no cambia nada visible |
 | 2 | **El juego de bronce a oro** (mismo objeto, dado): escalera, pantalla, tutorial, menú, progreso, «Nuevo», 9 idiomas | Sí |
 | 3 | **Rubí a diamante:** objetos distintos, fila, sueltos y el 6 | Sí |
+
+**Hecho el 2026-11-30** (`feature/hu-026-counting`):
+
+- **Medida en el compacto** (entrega 1): con 10 cartas, en horizontal, el hueco de cada carta mide unos 105 dp (unos 90 en el teléfono pequeño de gama baja). El objeto ocupa el 27 % del hueco: **28,4 dp** en el compacto, con la separación mínima del 30 % (test de plantillas). Para llegar, la separación entre cartas del motor de parejas baja de 14 a 10 dp (también en Opuestos).
+- **Dominio** (`lib/domain/counting/`): `CountObject` (los 20 objetos de la sección 5 con su temática), `CountGroup` (los objetos de una carta, uno por posición), `CountTemplates` (las plantillas de dado de 1 a 6; el 6 en dos filas de 3, P2), `CountingRules` (tabla 4.2: cantidades hasta 3, 4, 5 y 6; mismo objeto en bronce y plata, misma temática en oro y rubí, temáticas sin relación desde esmeralda y mezcla en diamante; bronce y plata evitan cantidades vecinas; zafiro junta 3, 4 y 5; tiempo por pareja desde oro), `CountingLadder` y `CountingBoard.pick` (cada cantidad dos veces exactas; test de miles de tableros por ronda).
+- **Pantalla:** `CountingGameScreen` y `CountCard` sobre el motor de Opuestos (`PairBoardView`): tocar una carta y la que tiene los mismos; destello ámbar uno a uno al juntar, solo en el tutorial y en bronce (P5) y nunca con «reducir animaciones»; el lector dice «3 manzanas», una carta mezclada «2 manzanas y 1 pez» y la pareja «3 manzanas y 3 peces», en 9 idiomas (el árabe con sus seis formas de plural).
+- **App:** `GameId.counting`, tarjeta del menú crema con borde coral (P6) y el icono de la pieza 17, «Nuevo», Zona de Padres, prueba de humo.
+- **El menú con siete juegos (decidido el 2026-11-30):** en el compacto ya no cabían tarjetas de 96 dp sin desplazar (88 dp en horizontal). Se combinan tres cosas: con 7 juegos o más el logo se reduce (del 32 % al 24 % del lado corto) y, en horizontal, la columna de los juegos es más ancha que la del logo (3 a 2); y el mínimo de una tarjeta baja de 96 a 84 dp. Si aun así no caben, la cuadrícula se desplaza (HU-023 R2). Probado en los 9 idiomas, los 4 teléfonos y con el texto al máximo.
+- **Falta (entrega 3, a decidir):** las disposiciones **«fila»** (esmeralda y zafiro) y **«sueltos»** (obsidiana y diamante). Mientras tanto, esas rondas usan el dado. A 28 dp **no cabe una fila de 4 o 5 objetos** en una carta de 107 dp (necesita unos 160): propuesta, filas de como mucho 3 (el 4 como 3 + 1 y el 5 como 3 + 2), que se distinguen del dado (cuadrado y X). Los sueltos, 3 plantillas por cantidad hechas a mano con la misma separación.
 
 ## 11. Tamaño estimado
 

@@ -18,6 +18,7 @@ final class GameSettingsState {
       GameId.vehicles: GameDifficulty.bronze,
       GameId.sorting: GameDifficulty.bronze,
       GameId.opposites: GameDifficulty.bronze,
+      GameId.counting: GameDifficulty.bronze,
     },
     this.timerDisabled = false,
     this.isPremium = false,

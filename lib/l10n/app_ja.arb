@@ -244,5 +244,14 @@
   "oppositesCardName": "{card, select, sun{たいよう} moon{つき} fire{ひ} snowflake{ゆきのけっしょう} elephant{ぞう} mouse{ねずみ} happy{にこにこの かお} sad{ないている かお} hare{うさぎ} turtle{かめ} grandpa{おじいさん} baby{あかちゃん} coffee{あたたかい のみもの} iceCream{アイスクリーム} whale{くじら} ant{あり} rocket{ロケット} snail{かたつむり} openBook{ひらいた ほん} closedBook{とじた ほん} asleep{ねている かお} awake{おきている かお} other{え}}",
   "oppositesConceptName": "{concept, select, dayNight{ひると よる} hotCold{あつい と つめたい} bigSmall{おおきい と ちいさい} happySad{うれしい と かなしい} fastSlow{はやい と おそい} oldYoung{おとしより と あかちゃん} openClosed{ひらいている と とじている} asleepAwake{ねている と おきている} other{はんたい}}",
   "oppositesPairSemantics": "{first} と {second}：{concept}",
-  "oppositesMatchedSemantics": "{card}、ペアに なった"
+  "oppositesMatchedSemantics": "{card}、ペアに なった",
+  "countingGameTitle": "いくつ？",
+  "countingGameInstructions": "おなじ かずの カードを あわせよう。",
+  "countingVictoryMessage": "ぜんぶ ペアに なった！",
+  "countingTimeUpFewerPairs": "じかんぎれ！ ペアを へらして やってみよう。",
+  "countingObjectOne": "{object, select, apple{りんご} tangerine{みかん} lemon{レモン} strawberry{いちご} pear{ようなし} cookie{クッキー} fish{さかな} ladybug{てんとうむし} chick{ひよこ} dog{いぬ} cat{ねこ} duck{あひる} blossom{はな} sunflower{ひまわり} mushroom{きのこ} star{ほし} moon{つき} balloon{ふうせん} soccerBall{ボール} car{くるま} other{もの}}",
+  "countingObjectMany": "{object, select, apple{りんご} tangerine{みかん} lemon{レモン} strawberry{いちご} pear{ようなし} cookie{クッキー} fish{さかな} ladybug{てんとうむし} chick{ひよこ} dog{いぬ} cat{ねこ} duck{あひる} blossom{はな} sunflower{ひまわり} mushroom{きのこ} star{ほし} moon{つき} balloon{ふうせん} soccerBall{ボール} car{くるま} other{もの}}",
+  "countingGroupSemantics": "{count, plural, =1{{one}が 1こ} other{{many}が {count}こ}}",
+  "countingAnd": "{first} と {second}",
+  "countingMatchedSemantics": "{card}、ペアに なった"
 }
