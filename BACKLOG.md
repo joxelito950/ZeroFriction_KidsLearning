@@ -128,7 +128,7 @@ Actualizado el 2026-11-27.
 
 **Hecho:** pendientes técnicos (TD-001 a TD-004, TD-006 a TD-009), HU-001 (memoria), HU-002 y HU-016 (dorado y pérdida de estrellas), HU-004 (Zona de padres), HU-005 (sonidos), HU-007 (Sombras, sin pago), HU-009 (tiempo diario), HU-011 y HU-012 (idiomas), HU-021, HU-022 (tutorial visual), HU-025 (¿Cuál es diferente?), HU-030 (dificultad), HU-023 (menú en cuadrícula), HU-032 (enviar comentarios), HU-037 (rondas y medallas), HU-046 (Zona de Padres por filas), TD-011 para español e inglés. **Versión `1.0.0-rc.7`** (etiqueta `v1.0.0-rc.7`) **subida a la prueba cerrada el 2026-11-24**, con las actividades sin pantallas (HU-047), la hora de dormir (HU-038), «Cómo juega» (HU-039, HU-031) y los movimientos en todos los juegos; antes, la `rc.6` (2026-11-19), con «A su sitio» y su edición de Navidad (HU-052, HU-042), «Nuevo» (HU-041) y la ronda en cada juego (HU-034, HU-048); la `rc.5` se publicó el 2026-11-18. HU-010, descartada por absorbida.
 
-1. **HU-014:** prueba cerrada con `1.0.0-rc.7` en marcha. Los 14 días se cumplen hacia el 2 de diciembre: entonces se pide el acceso a producción. Cerrar HU-031, HU-038, HU-039, HU-042, HU-047 y HU-048 a HU-052 con lo que digan los testers.
+1. **HU-014:** prueba cerrada cumplida (unos 25 testers, `rc.5` a `rc.8`); el 2026-11-30 se puede **pedir el acceso a producción** (respuestas en `docs/store/produccion.md`). Cerrar HU-031, HU-038, HU-039, HU-042, HU-047 y HU-048 a HU-052 con lo que digan los testers (hasta ahora, sin comentarios nuevos).
 2. **Ver en el teléfono o el emulador:** la lista «Pendiente de ver», al final. Cada punto cierra su historia (o la devuelve con un arreglo).
 3. **`rc.8`, mientras termina la prueba cerrada** (decidido el 2026-11-27):
    - **HU-027 (Clasificar)**, ya en `develop` con la cesta ilustrada: falta M1 (diamante en horizontal en el moto g55);
@@ -136,12 +136,13 @@ Actualizado el 2026-11-27.
    - **HU-036 entrega 1** (motor de parejas, no cambia nada visible), en `feature/hu-036-1-pairs`;
    - versión `1.0.0-rc.8+9`, etiqueta `v1.0.0-rc.8` y AAB a la prueba cerrada. **Publicada** (confirmado el 2026-11-29). **Preparada el 2026-11-27**, con todo en `develop` (PR #174 a #178): probada en el moto g55 (Clasificar diamante en horizontal) y en el emulador de Android 8.0 (Sombras esmeralda y los colores de Clasificar). En el moto apareció un fallo de la bandeja en horizontal (las piezas se salían de su zona, también en Sombras), arreglado en `fix/hu-027-tray-columns`.
    - **Después (`rc.9`):** HU-036 entregas 2 y 3 (Opuestos), luego HU-026 (¿Cuántos hay?, sobre el mismo motor), HU-056 (Semáforo); HU-047 entrega 3; **TD-013**, ya lista: medir los cinco escenarios en `LowEnd_API26` (E6). La validación de HU-040 con 3–5 niños de 4–5 años abre su entrega 2.
-4. **Antes de producción:**
+4. **`rc.9` y acceso a producción** (2026-11-30): versión `1.0.0-rc.9+10` con Opuestos (HU-036), ¿Cuántos hay? (HU-026) y las actividades en 9 idiomas (HU-047 entrega 3), a la prueba cerrada mientras Google revisa la solicitud de producción ([docs/store/produccion.md](docs/store/produccion.md)): prueba cumplida con unos 25 testers y el botón ya activo. Con el acceso aprobado, la `1.0.0` a producción.
+5. **Antes de producción:**
    - **TD-010:** pantallazos de los padres testers que prueban solo en tablets (sin fallos reportados hasta ahora);
    - **TD-012 medida:** 10,5 MB para instalar en Play, sin bloqueo;
    - el resto de TD-011 (7 idiomas, ahora también los nombres de vehículos y sitios de «A su sitio»).
-5. **HU-006** (pago, lista): va en la **`rc.9` o la `rc.10`** (decidido el 2026-11-24; antes, «al salir a producción»). Hasta entonces, todo es gratis (D-040).
-6. **Después:** HU-054 y HU-055 (ideas del 2026-11-23, encajan con la hora de dormir y las actividades), HU-024, HU-028, HU-029, HU-043, HU-044, HU-053 y el juego C de HU-052 (juegos), HU-033, HU-045 (padres), HU-035, HU-017, HU-015, HU-019, HU-020, TD-005, TD-014.
+6. **HU-006** (pago, lista): va en la **`rc.9` o la `rc.10`** (decidido el 2026-11-24; antes, «al salir a producción»). Hasta entonces, todo es gratis (D-040).
+7. **Después:** HU-054 y HU-055 (ideas del 2026-11-23, encajan con la hora de dormir y las actividades), HU-024, HU-028, HU-029, HU-043, HU-044, HU-053 y el juego C de HU-052 (juegos), HU-033, HU-045 (padres), HU-035, HU-017, HU-015, HU-019, HU-020, TD-005, TD-014.
 
 **Pendiente del dueño:** verificar la cuenta de Play Console y configurarla (pasos en `docs/store/README.md`), reunir a los 15 testers y, opcional, la escena con varios juegos y las cartas con las esquinas redondeadas (HU-013). ✅ Hechos el 2026-11-06: GitHub Pages, el correo `toddler.logic.app@outlook.com` y la cuenta de Play Console.
 

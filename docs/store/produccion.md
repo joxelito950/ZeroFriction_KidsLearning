@@ -1,6 +1,6 @@
 # Solicitud de acceso a producción (HU-014, entrega 5)
 
-Preparada el 2026-11-30 para pedir el acceso a producción en cuanto la prueba cerrada cumpla **14 días seguidos con al menos 12 testers** (hacia el 2026-12-02). Las respuestas se basan en lo que pasó de verdad en la prueba (versiones `1.0.0-rc.5` a `1.0.0-rc.8`, tabla de versiones en [README.md](README.md)). Lo marcado con **[completar]** solo lo sabe el dueño.
+Preparada el 2026-11-30 para pedir el acceso a producción en cuanto la prueba cerrada cumpla **14 días seguidos con al menos 12 testers** (hacia el 2026-12-02). Las respuestas se basan en lo que pasó de verdad en la prueba (versiones `1.0.0-rc.5` a `1.0.0-rc.8`, tabla de versiones en [README.md](README.md)). Respuestas del dueño el 2026-11-30: unos 25 testers, ningún comentario más que los de la sección 2, y el botón «Solicitar acceso a producción» ya está activo.
 
 ## 1. Antes de pedirlo
 
@@ -16,11 +16,11 @@ Preparada el 2026-11-30 para pedir el acceso a producción en cuanto la prueba c
 
 ### Sobre la prueba cerrada
 
-**¿Qué tan fácil fue reclutar testers?** [completar: muy fácil · fácil · ni fácil ni difícil · difícil · muy difícil]
+**¿Qué tan fácil fue reclutar testers?** **Fácil** (propuesta: se reunieron unos 25, el doble del mínimo; el dueño puede elegir otra opción)
 
 **Describe la participación de los testers durante la prueba cerrada.**
 
-> [completar: cuántos testers, y cómo se consiguieron: familia, amigos, familias con niños pequeños]. Cada tester instaló la app en el teléfono o la tablet de casa y la usó con sus hijos de 2 a 5 años. Durante la prueba publicamos cuatro versiones (rc.5 a rc.8, del 18 al 27 de noviembre): cada una añadía juegos o arreglos, y los testers la recibían como actualización sin perder el progreso del niño. La app tiene un botón «Enviar comentarios» en la Zona de Padres que abre un correo preparado con el modelo del teléfono y la versión, y también recibimos comentarios directos de los padres.
+> Unos 25 testers, el doble de los 12 que pide la prueba, entre familia, amigos y familias con niños pequeños. Cada tester instaló la app en el teléfono o la tablet de casa y la usó con sus hijos de 2 a 5 años. Durante la prueba publicamos cuatro versiones (rc.5 a rc.8, del 18 al 27 de noviembre): cada una añadía juegos o arreglos, y los testers la recibían como actualización sin perder el progreso del niño. La app tiene un botón «Enviar comentarios» en la Zona de Padres que abre un correo preparado con el modelo del teléfono y la versión, y también recibimos comentarios directos de los padres.
 
 **Resume los comentarios que recibiste y cómo los recogiste.**
 
@@ -28,7 +28,6 @@ Preparada el 2026-11-30 para pedir el acceso a producción en cuanto la prueba c
 > - En «Su progreso», los padres confundían la ronda que juega el niño con las medallas ganadas, y al elegir una ronda más fácil creían que el niño perdía lo conseguido.
 > - En «Clasificar», un padre no veía que la tarjeta con la muestra era una cesta: parecía un objeto más.
 > - Algunos padres probaron solo en tablets; no hubo fallos de diseño.
-> - [completar: otros comentarios que hayan llegado]
 
 ### Sobre la app
 
@@ -40,7 +39,7 @@ Preparada el 2026-11-30 para pedir el acceso a producción en cuanto la prueba c
 
 > ToddlerLogic tiene juegos de lógica y atención sin anuncios, sin compras y sin recoger datos: memoria, sombras, encontrar el diferente, llevar cada vehículo a su sitio, clasificar por color y tamaño, opuestos y contar cantidades. Los niveles crecen poco a poco en ocho rondas con medallas, sin textos para el niño, y la app funciona sin conexión. Para los padres hay un límite de tiempo diario, hora de dormir, un resumen del progreso y 24 actividades sin pantallas con materiales de casa. Está en 9 idiomas.
 
-**¿Cuántas instalaciones esperas en el primer año?** [completar: rango del formulario; propuesta: «0–10.000»]
+**¿Cuántas instalaciones esperas en el primer año?** **0–10.000** (confirmado por el dueño el 2026-11-30: expectativas bajas el primer año)
 
 ### Preparación para producción
 
