@@ -5,6 +5,7 @@ import '../../domain/odd_one_out/odd_one_out.dart';
 import '../../domain/progress/game_progress.dart';
 import '../../domain/progress/round_ladder.dart';
 import '../../domain/shadows/shadow_ladder.dart';
+import '../../domain/counting/counting_ladder.dart';
 import '../../domain/opposites/opposite_ladder.dart';
 import '../../domain/sorting/sort_ladder.dart';
 import '../../domain/vehicles/vehicle_ladder.dart';
@@ -12,6 +13,7 @@ import '../../l10n/app_localizations.dart';
 import '../screens/memory_game_screen.dart';
 import '../screens/odd_one_out_screen.dart';
 import '../screens/shadow_game_screen.dart';
+import '../screens/counting_game_screen.dart';
 import '../screens/opposites_game_screen.dart';
 import '../screens/sort_game_screen.dart';
 import '../screens/vehicle_game_screen.dart';
@@ -127,6 +129,18 @@ abstract final class GameCatalog {
       foreground: AppPalette.deepTeal,
       border: AppPalette.softCoral,
       screen: () => const OppositesGameScreen(),
+    ),
+    MenuGame(
+      id: GameId.counting,
+      keyName: 'counting',
+      title: (l10n) => l10n.countingGameTitle,
+      icon: (key, size) => GameIcon.counting(key: key, size: size),
+      rounds: CountingLadder.rounds,
+      // El estilo de los juegos nuevos (HU-026 P6).
+      background: AppPalette.warmCream,
+      foreground: AppPalette.deepTeal,
+      border: AppPalette.softCoral,
+      screen: () => const CountingGameScreen(),
     ),
   ];
 }

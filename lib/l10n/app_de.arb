@@ -244,5 +244,14 @@
   "oppositesCardName": "{card, select, sun{Sonne} moon{Mond} fire{Feuer} snowflake{Schneeflocke} elephant{Elefant} mouse{Maus} happy{Fröhliches Gesicht} sad{Trauriges Gesicht} hare{Hase} turtle{Schildkröte} grandpa{Opa} baby{Baby} coffee{Heißes Getränk} iceCream{Eis} whale{Wal} ant{Ameise} rocket{Rakete} snail{Schnecke} openBook{Offenes Buch} closedBook{Geschlossenes Buch} asleep{Schlafendes Gesicht} awake{Waches Gesicht} other{Bild}}",
   "oppositesConceptName": "{concept, select, dayNight{Tag und Nacht} hotCold{Heiß und kalt} bigSmall{Groß und klein} happySad{Fröhlich und traurig} fastSlow{Schnell und langsam} oldYoung{Alt und Baby} openClosed{Offen und geschlossen} asleepAwake{Schlafend und wach} other{Gegenteile}}",
   "oppositesPairSemantics": "{first} und {second}: {concept}",
-  "oppositesMatchedSemantics": "{card}, zugeordnet"
+  "oppositesMatchedSemantics": "{card}, zugeordnet",
+  "countingGameTitle": "Wie viele?",
+  "countingGameInstructions": "Verbinde die Karten mit gleich vielen Dingen.",
+  "countingVictoryMessage": "Alle Paare zusammen!",
+  "countingTimeUpFewerPairs": "Die Zeit ist um! Versuchen wir es mit weniger Paaren.",
+  "countingObjectOne": "{object, select, apple{Apfel} tangerine{Mandarine} lemon{Zitrone} strawberry{Erdbeere} pear{Birne} cookie{Keks} fish{Fisch} ladybug{Marienkäfer} chick{Küken} dog{Hund} cat{Katze} duck{Ente} blossom{Blüte} sunflower{Sonnenblume} mushroom{Pilz} star{Stern} moon{Mond} balloon{Luftballon} soccerBall{Fußball} car{Auto} other{Ding}}",
+  "countingObjectMany": "{object, select, apple{Äpfel} tangerine{Mandarinen} lemon{Zitronen} strawberry{Erdbeeren} pear{Birnen} cookie{Kekse} fish{Fische} ladybug{Marienkäfer} chick{Küken} dog{Hunde} cat{Katzen} duck{Enten} blossom{Blüten} sunflower{Sonnenblumen} mushroom{Pilze} star{Sterne} moon{Monde} balloon{Luftballons} soccerBall{Fußbälle} car{Autos} other{Dinge}}",
+  "countingGroupSemantics": "{count, plural, =1{1 {one}} other{{count} {many}}}",
+  "countingAnd": "{first} und {second}",
+  "countingMatchedSemantics": "{card}, zugeordnet"
 }

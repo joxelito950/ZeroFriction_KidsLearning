@@ -244,5 +244,14 @@
   "oppositesCardName": "{card, select, sun{Sol} moon{Lua} fire{Fogo} snowflake{Floco de neve} elephant{Elefante} mouse{Ratinho} happy{Rosto feliz} sad{Rosto triste} hare{Lebre} turtle{Tartaruga} grandpa{Avô} baby{Bebê} coffee{Bebida quente} iceCream{Sorvete} whale{Baleia} ant{Formiga} rocket{Foguete} snail{Caracol} openBook{Livro aberto} closedBook{Livro fechado} asleep{Rosto dormindo} awake{Rosto acordado} other{Desenho}}",
   "oppositesConceptName": "{concept, select, dayNight{Dia e noite} hotCold{Quente e frio} bigSmall{Grande e pequeno} happySad{Feliz e triste} fastSlow{Rápido e lento} oldYoung{Idoso e bebê} openClosed{Aberto e fechado} asleepAwake{Dormindo e acordado} other{Opostos}}",
   "oppositesPairSemantics": "{first} e {second}: {concept}",
-  "oppositesMatchedSemantics": "{card}, emparelhada"
+  "oppositesMatchedSemantics": "{card}, emparelhada",
+  "countingGameTitle": "Quantos são?",
+  "countingGameInstructions": "Junte as cartas com a mesma quantidade.",
+  "countingVictoryMessage": "Todos os pares juntos!",
+  "countingTimeUpFewerPairs": "Acabou o tempo! Vamos tentar com menos pares.",
+  "countingObjectOne": "{object, select, apple{maçã} tangerine{tangerina} lemon{limão} strawberry{morango} pear{pera} cookie{biscoito} fish{peixe} ladybug{joaninha} chick{pintinho} dog{cachorro} cat{gato} duck{pato} blossom{flor} sunflower{girassol} mushroom{cogumelo} star{estrela} moon{lua} balloon{balão} soccerBall{bola} car{carro} other{coisa}}",
+  "countingObjectMany": "{object, select, apple{maçãs} tangerine{tangerinas} lemon{limões} strawberry{morangos} pear{peras} cookie{biscoitos} fish{peixes} ladybug{joaninhas} chick{pintinhos} dog{cachorros} cat{gatos} duck{patos} blossom{flores} sunflower{girassóis} mushroom{cogumelos} star{estrelas} moon{luas} balloon{balões} soccerBall{bolas} car{carros} other{coisas}}",
+  "countingGroupSemantics": "{count, plural, =1{1 {one}} other{{count} {many}}}",
+  "countingAnd": "{first} e {second}",
+  "countingMatchedSemantics": "{card}, emparelhada"
 }

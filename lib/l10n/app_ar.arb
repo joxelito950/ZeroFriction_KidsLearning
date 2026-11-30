@@ -244,5 +244,14 @@
   "oppositesCardName": "{card, select, sun{شمس} moon{قمر} fire{نار} snowflake{ندفة ثلج} elephant{فيل} mouse{فأر} happy{وجه سعيد} sad{وجه حزين} hare{أرنب} turtle{سلحفاة} grandpa{جدّ} baby{طفل رضيع} coffee{مشروب ساخن} iceCream{مثلجات} whale{حوت} ant{نملة} rocket{صاروخ} snail{حلزون} openBook{كتاب مفتوح} closedBook{كتاب مغلق} asleep{وجه نائم} awake{وجه مستيقظ} other{صورة}}",
   "oppositesConceptName": "{concept, select, dayNight{النهار والليل} hotCold{حار وبارد} bigSmall{كبير وصغير} happySad{سعيد وحزين} fastSlow{سريع وبطيء} oldYoung{كبير السن ورضيع} openClosed{مفتوح ومغلق} asleepAwake{نائم ومستيقظ} other{أضداد}}",
   "oppositesPairSemantics": "{first} و{second}: {concept}",
-  "oppositesMatchedSemantics": "{card}، تمت المطابقة"
+  "oppositesMatchedSemantics": "{card}، تمت المطابقة",
+  "countingGameTitle": "كم عددها؟",
+  "countingGameInstructions": "صِل البطاقات التي فيها العدد نفسه.",
+  "countingVictoryMessage": "كل الأزواج معًا!",
+  "countingTimeUpFewerPairs": "انتهى الوقت! لنجرّب بأزواج أقل.",
+  "countingObjectOne": "{object, select, apple{تفاحة} tangerine{يوسفية} lemon{ليمونة} strawberry{فراولة} pear{كمثرى} cookie{بسكويتة} fish{سمكة} ladybug{دعسوقة} chick{كتكوت} dog{كلب} cat{قطة} duck{بطة} blossom{زهرة} sunflower{زهرة عباد الشمس} mushroom{فطر} star{نجمة} moon{قمر} balloon{بالون} soccerBall{كرة} car{سيارة} other{شيء}}",
+  "countingObjectMany": "{object, select, apple{تفاحات} tangerine{يوسفيات} lemon{ليمونات} strawberry{فراولات} pear{كمثريات} cookie{بسكويتات} fish{سمكات} ladybug{دعسوقات} chick{كتاكيت} dog{كلاب} cat{قطط} duck{بطات} blossom{زهرات} sunflower{زهرات عباد الشمس} mushroom{فطريات} star{نجمات} moon{أقمار} balloon{بالونات} soccerBall{كرات} car{سيارات} other{أشياء}}",
+  "countingGroupSemantics": "{count, plural, zero{{count} {many}} one{{one}} two{{count} {many}} few{{count} {many}} many{{count} {one}} other{{count} {one}}}",
+  "countingAnd": "{first} و{second}",
+  "countingMatchedSemantics": "{card}، تمت المطابقة"
 }

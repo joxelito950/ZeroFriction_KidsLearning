@@ -1417,5 +1417,75 @@
         "type": "String"
       }
     }
+  },
+  "countingGameTitle": "How many?",
+  "@countingGameTitle": {
+    "description": "Name of the «How many?» game (HU-026): match the cards that have the same number of things."
+  },
+  "countingGameInstructions": "Match the cards with the same number of things.",
+  "@countingGameInstructions": {
+    "description": "One-line instructions under the title of the «How many?» game, for the adult."
+  },
+  "countingVictoryMessage": "All the pairs together!",
+  "@countingVictoryMessage": {
+    "description": "Message of the celebration when a board of «How many?» is completed."
+  },
+  "countingTimeUpFewerPairs": "Time's up! Let's try with fewer pairs.",
+  "@countingTimeUpFewerPairs": {
+    "description": "Shown when the time is up in «How many?» and the next board has fewer pairs."
+  },
+  "countingObjectOne": "{object, select, apple{apple} tangerine{tangerine} lemon{lemon} strawberry{strawberry} pear{pear} cookie{biscuit} fish{fish} ladybug{ladybird} chick{chick} dog{dog} cat{cat} duck{duck} blossom{flower} sunflower{sunflower} mushroom{mushroom} star{star} moon{moon} balloon{balloon} soccerBall{ball} car{car} other{thing}}",
+  "@countingObjectOne": {
+    "description": "Singular name of an object of «How many?» for the screen reader (not visible). One case per object; keep the same keys.",
+    "placeholders": {
+      "object": {
+        "type": "String"
+      }
+    }
+  },
+  "countingObjectMany": "{object, select, apple{apples} tangerine{tangerines} lemon{lemons} strawberry{strawberries} pear{pears} cookie{biscuits} fish{fish} ladybug{ladybirds} chick{chicks} dog{dogs} cat{cats} duck{ducks} blossom{flowers} sunflower{sunflowers} mushroom{mushrooms} star{stars} moon{moons} balloon{balloons} soccerBall{balls} car{cars} other{things}}",
+  "@countingObjectMany": {
+    "description": "Plural name of an object of «How many?» for the screen reader (not visible). One case per object; keep the same keys.",
+    "placeholders": {
+      "object": {
+        "type": "String"
+      }
+    }
+  },
+  "countingGroupSemantics": "{count, plural, =1{1 {one}} other{{count} {many}}}",
+  "@countingGroupSemantics": {
+    "description": "Screen-reader label (not visible) of a group on a card: «3 apples». {one} and {many} are the singular and plural names.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "one": {
+        "type": "String"
+      },
+      "many": {
+        "type": "String"
+      }
+    }
+  },
+  "countingAnd": "{first} and {second}",
+  "@countingAnd": {
+    "description": "Joins two groups for the screen reader: «2 apples and 1 fish», and the announcement of a pair: «3 apples and 3 fish».",
+    "placeholders": {
+      "first": {
+        "type": "String"
+      },
+      "second": {
+        "type": "String"
+      }
+    }
+  },
+  "countingMatchedSemantics": "{card}, matched",
+  "@countingMatchedSemantics": {
+    "description": "Screen-reader label (not visible) of a card already matched.",
+    "placeholders": {
+      "card": {
+        "type": "String"
+      }
+    }
   }
 }

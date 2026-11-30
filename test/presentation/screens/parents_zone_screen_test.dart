@@ -321,6 +321,8 @@ void main() {
   group('bedtime in the parents zone (HU-038)', () {
     testWidgets('saving a bedtime updates the «Play time» row at once (moto g55)', (tester) async {
       await pumpZone(tester, settings: ParentalSettings(dailyLimitMinutes: 60));
+      // Con siete juegos, el resumen de «Juegos» empuja la fila hacia abajo.
+      await tester.scrollUntilVisible(row('play-time'), 200);
       expect(find.text(l10n.parentsZonePlayTimePerDay(60)), findsOneWidget);
       final PlayTimeCubit cubit = tester.element(find.byType(ParentsZoneScreen)).read<PlayTimeCubit>();
       await cubit.setSchedule(const RestSchedule(night: RestSchedule.defaultNight));
@@ -335,6 +337,7 @@ void main() {
         settings:
             ParentalSettings(dailyLimitMinutes: 60, restSchedule: const RestSchedule(night: RestSchedule.defaultNight)),
       );
+      await tester.scrollUntilVisible(row('play-time'), 200);
       expect(find.textContaining(l10n.parentsZonePlayTimePerDay(60)), findsOneWidget);
       expect(find.textContaining(' · '), findsWidgets);
     });

@@ -17,8 +17,11 @@ final class GridFit {
   static const double maxSide = 200;
 
   /// Por debajo de este lado, la tarjeta ya no se entiende: la cuadrícula se
-  /// desplaza en lugar de encoger más (R2, red de seguridad).
-  static const double minSide = 96;
+  /// desplaza en lugar de encoger más (R2, red de seguridad). Era 96 dp; con
+  /// el séptimo juego (HU-026, 2026-11-30) baja a 84 para que el compacto
+  /// siga sin desplazar, junto con el logo más pequeño y la columna de juegos
+  /// más ancha en horizontal ([MainMenuScreen]).
+  static const double minSide = 84;
 
   /// La forma de repartir [count] tarjetas cuadradas en [width] × [height] que
   /// las deja más grandes. En vertical, al menos [minColumns] columnas.

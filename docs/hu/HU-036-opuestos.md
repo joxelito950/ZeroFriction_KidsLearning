@@ -186,7 +186,7 @@ En el tutorial (nivel 1, dos parejas de bronce), la mano toca ☀️ y después 
 - **App:** `GameId.opposites` (caja común de progreso, sin tipos nuevos de Hive), tarjeta del menú crema con borde coral (P6) y el icono de la pieza 19, «Nuevo» tras actualizar, Zona de Padres («Juegos» y «Su progreso»), 9 idiomas, prueba de humo.
 - **Obsidiana y diamante ya se juegan** con las parejas seguras y sus cartas sin pareja; la entrega 3 solo añade las dudosas tras la validación.
 - **Visto en el emulador de Android 8 (2026-11-29):** las 22 cartas se ven; el tutorial, elegir, fallar, juntar y la invitación. 😄 (contento) y 😃 (despierto) casi no se distinguen en esa fuente; nunca salen juntas (se cruzan, 5.2).
-- **Falta:** verlo en el moto g55 (nivel 8 en vertical y horizontal).
+- **Visto en el moto g55 (2026-11-29):** tutorial, bronce y diamante del 2 al 8; el nivel 8 cabe en 3 × 4 en vertical y en 6 × 2 en horizontal. **Para los testers:** con esa fuente, 😃 (despierto) se lee más como «contento», y 📖/📕 parecen dos libros distintos (blanco y rojo), como ya avisaba la tabla 5.1.
 
 ## 11. Tamaño estimado
 
