@@ -73,7 +73,7 @@
 | 2 | Política de privacidad ✅ | Texto en `docs/privacy/` y en la Zona de Padres (idiomas de la ficha), publicación en una URL pública (P4) |
 | 3 | Ficha 🟡 | Textos por idioma revisado, capturas en vertical y horizontal (con la identidad de HU-013), gráfico destacado, respuestas de la sección 5 en `docs/store/`. **2026-11-05:** icono de 512 px y gráfico destacado hechos; textos en borrador en [docs/store/ficha.md](../store/ficha.md); faltan las capturas, la revisión de TD-011 y el correo de contacto |
 | 4 | Prueba cerrada | Alta en Play Console, subida del AAB firmado, 12+ testers durante 14 días, recogida de fallos |
-| 5 | Producción | Solicitud de acceso a producción, revisión de Google y lanzamiento (P6) |
+| 5 | Producción | Solicitud de acceso a producción, revisión de Google y lanzamiento (P6). **2026-11-30:** checklist y respuestas preparadas en [docs/store/produccion.md](../store/produccion.md); faltan los datos que solo sabe el dueño |
 
 Las entregas 1 y 2 no dependen de TD-003 ni de HU-013 y pueden empezar ya.
 
