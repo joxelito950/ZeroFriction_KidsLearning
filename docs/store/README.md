@@ -57,6 +57,10 @@ Requisitos: la clave de subida y `android/key.properties` en tu equipo ([TD-003]
    ```
 7. Sube `build/app/outputs/bundle/release/app-release.aab` a Play Console.
 
+## Acceso a producción
+
+Checklist y respuestas para pedirlo al terminar la prueba cerrada: [produccion.md](produccion.md).
+
 ## Versiones subidas
 
 | Fecha | Versión | `versionCode` | Pista | Notas |
