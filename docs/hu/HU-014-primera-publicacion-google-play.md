@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Estado** | En curso: **prueba cerrada cumplida** (unos 25 testers, `1.0.0-rc.5` a `1.0.0-rc.8`); el **2026-11-30** el botón «Solicitar acceso a producción» ya está activo y las respuestas están listas en [docs/store/produccion.md](../store/produccion.md). La `1.0.0-rc.9` va a la prueba cerrada mientras Google revisa. Correo, GitHub Pages y cuenta de Play Console hechos el 2026-11-06 |
+| **Estado** | En curso: **prueba cerrada cumplida** (unos 25 testers, `1.0.0-rc.5` a `1.0.0-rc.8`); **solicitud de acceso a producción enviada el 2026-11-30** (2:27 p. m.; Google responde por correo, normalmente en 7 días o menos), con las respuestas de [docs/store/produccion.md](../store/produccion.md). La `1.0.0-rc.9` va a la prueba cerrada mientras Google revisa. Correo, GitHub Pages y cuenta de Play Console hechos el 2026-11-06 |
 | **Épica** | E6 · Publicación y distribución |
 | **Prioridad** | P2 |
 | **Tamaño** | L: unas 3–4 semanas de calendario, de las que **14 días** son la prueba cerrada obligatoria; el trabajo técnico es de unos 4–5 días |

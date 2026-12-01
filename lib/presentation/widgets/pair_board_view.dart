@@ -65,14 +65,19 @@ final class PairBoardGeometry {
     final int count = math.max(1, ids.length);
     var best = 0.0;
     var columns = 1;
+    int shapeOf(int candidate) => ((count / candidate).ceil() - candidate).abs();
     for (var candidate = 1; candidate <= count; candidate++) {
       final int rows = (count / candidate).ceil();
       final double side = math.min(
         (size.width - gap * (candidate - 1)) / candidate,
         (size.height - gap * (rows - 1)) / rows,
       );
-      // Con el mismo tamaño, menos columnas: filas más llenas.
-      if (math.min(side, maxSide) > math.min(best, maxSide) + 0.5) {
+      final double capped = math.min(side, maxSide);
+      final double bestCapped = math.min(best, maxSide);
+      // Las cartas más grandes; a igual tamaño (las dos llegan al máximo), la
+      // cuadrícula más cuadrada. En el moto g55, 4 cartas salían en una sola
+      // columna (2026-11-30).
+      if (capped > bestCapped + 0.5 || (capped > bestCapped - 0.5 && shapeOf(candidate) < shapeOf(columns))) {
         best = side;
         columns = candidate;
       }

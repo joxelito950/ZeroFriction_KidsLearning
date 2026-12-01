@@ -56,6 +56,9 @@ Preparada el 2026-11-30 para pedir el acceso a producción en cuanto la prueba c
 
 ## 3. Después de pedirlo
 
+**Solicitud enviada el 2026-11-30 a las 2:27 p. m.** Play Console: «Estamos revisando el formulario de solicitud. Le enviaremos al propietario de la cuenta un correo electrónico con una actualización. Este proceso suele demorar 7 días o menos».
+
+
 1. Google revisa la solicitud (suele tardar hasta 7 días).
 2. Mientras tanto, la prueba cerrada sigue: conviene subir la `1.0.0-rc.9` (Opuestos, ¿Cuántos hay?, actividades en 9 idiomas) para que los testers la usen antes de producción.
 3. Con el acceso aprobado, se publica la **`1.0.0`** en producción (HU-014 R1) con el mismo contenido que la última rc probada, y se anota aquí y en la tabla de versiones.
