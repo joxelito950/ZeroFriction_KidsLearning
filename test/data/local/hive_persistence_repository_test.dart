@@ -146,8 +146,9 @@ void main() {
 
       final result = await repository.readUserProfile();
 
-      // Guardado antes de HU-041: había visto lo de rc.5.
-      expect(result, UserProfile(isPremium: true, isSoundEnabled: false, discovery: Discovery.beforeNews()));
+      // Guardado antes de HU-041: había visto lo de rc.5; y antes de HU-006: fundador.
+      expect(result,
+          UserProfile(isPremium: true, isSoundEnabled: false, discovery: Discovery.beforeNews(), founder: true));
       verify(() => userProfileBox.get('current_user_profile')).called(1);
       verifyNever(() => userProfileBox.isNotEmpty);
     });
@@ -171,10 +172,31 @@ void main() {
 
       final result = await repository.readUserProfile();
 
-      expect(result, UserProfile(isPremium: false, isSoundEnabled: false, discovery: Discovery.beforeNews()));
+      expect(result,
+          UserProfile(isPremium: false, isSoundEnabled: false, discovery: Discovery.beforeNews(), founder: true));
       verify(() => userProfileBox.get('current_user_profile')).called(1);
       verify(() => userProfileBox.isNotEmpty).called(1);
       verify(() => userProfileBox.values).called(1);
+    });
+
+    // HU-006 (2026-12-01): quien ya usaba la app antes del pago conserva Premium.
+    test('founders: a profile saved before HU-006 is a founder; a new install and a new profile are not', () async {
+      when(() => userProfileBox.get('current_user_profile'))
+          .thenReturn(const UserProfileHiveModel(isPremium: false, isSoundEnabled: true));
+      expect((await repository.readUserProfile())!.founder, isTrue, reason: 'saved by an earlier version');
+      expect((await repository.readUserProfile())!.hasPremium, isTrue);
+
+      when(() => userProfileBox.get('current_user_profile')).thenReturn(null);
+      when(() => userProfileBox.isNotEmpty).thenReturn(false);
+      expect((await repository.readUserProfile())!.founder, isFalse, reason: 'nothing saved: a new install');
+
+      final UserProfileHiveModel saved =
+          UserProfileHiveModel.fromEntity(const UserProfile(isPremium: false, isSoundEnabled: true));
+      expect(saved.founder, isFalse, reason: 'this version saves it explicitly');
+      expect(saved.toEntity().founder, isFalse);
+      expect(UserProfileHiveModel.fromEntity(const UserProfile(isPremium: false, isSoundEnabled: true, founder: true))
+          .toEntity()
+          .founder, isTrue, reason: 'a founder stays a founder after saving');
     });
 
     test('saveUserProfile stores the persistence model under the fixed key', () async {

@@ -74,7 +74,7 @@ class OddOneOutCubit extends Cubit<OddOneOutState> {
   Future<void> _readAccess() async {
     try {
       final ParentalSettings settings = await _repository.readParentalSettings();
-      _premium = AccessPolicy.hasPremium(purchased: (await _repository.readUserProfile())?.isPremium ?? false);
+      _premium = AccessPolicy.hasPremium(purchased: (await _repository.readUserProfile())?.hasPremium ?? false);
       if (settings.timerDisabled && !_premium) {
         await _repository.updateParentalSettings((current) => current.withTimerDisabled(false));
       }

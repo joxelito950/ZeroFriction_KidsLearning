@@ -18,6 +18,7 @@ class UserProfileHiveModel {
     this.seenFeatures,
     this.highestSeenDate,
     this.activityHiddenOn,
+    this.founder,
   });
 
   /// Sin nada descubierto aún (instalación nueva), se guarda todo como visto
@@ -32,6 +33,7 @@ class UserProfileHiveModel {
       seenFeatures: [for (final ParentsFeature feature in discovery.seenFeatures) feature.name],
       highestSeenDate: entity.highestSeenDate,
       activityHiddenOn: entity.activityHiddenOn,
+      founder: entity.founder,
     );
   }
 
@@ -59,9 +61,16 @@ class UserProfileHiveModel {
   final DateTime? highestSeenDate;
 
   /// Añadido en HU-047: el día en que se cerró la tarjeta de la actividad del
-  /// día (P13). `null` en los perfiles anteriores. Siguiente índice libre: 7.
+  /// día (P13). `null` en los perfiles anteriores.
   @HiveField(6)
   final DateTime? activityHiddenOn;
+
+  /// Añadido en HU-006: fundador. **`null` en los perfiles guardados por una
+  /// versión anterior**, y eso es justo lo que hace fundador a quien ya usaba
+  /// la app antes del pago (decidido el 2026-12-01). Un perfil nuevo lo guarda
+  /// en `false`. Siguiente índice libre: 8.
+  @HiveField(7)
+  final bool? founder;
 
   UserProfile toEntity() {
     final Map<String, int>? opens = gameOpens;
@@ -72,6 +81,7 @@ class UserProfileHiveModel {
       languageCode: languageCode,
       highestSeenDate: highestSeenDate,
       activityHiddenOn: activityHiddenOn,
+      founder: founder ?? true,
       // Un perfil anterior a HU-041 había visto lo de `1.0.0-rc.5` (sección 5).
       discovery: opens == null || features == null
           ? Discovery.beforeNews()

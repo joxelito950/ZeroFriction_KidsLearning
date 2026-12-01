@@ -42,8 +42,9 @@ void main() {
 
     expect(
       HivePersistenceConfig.userProfileBox.get('current_user_profile')!.toEntity(),
-      // Sin los campos de HU-041: había visto lo de rc.5.
-      UserProfile(isPremium: true, isSoundEnabled: false, discovery: Discovery.beforeNews()),
+      // Sin los campos de HU-041: había visto lo de rc.5. Sin el de HU-006:
+      // un perfil de una versión anterior al pago es de un fundador.
+      UserProfile(isPremium: true, isSoundEnabled: false, discovery: Discovery.beforeNews(), founder: true),
     );
     // Los perfiles guardados antes de HU-011 no tienen idioma: se leen como null.
     expect(
