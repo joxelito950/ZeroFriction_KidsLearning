@@ -8,8 +8,10 @@ class UserProfile {
     this.discovery,
     this.highestSeenDate,
     this.activityHiddenOn,
+    this.founder = false,
   });
 
+  /// Premium comprado en Google Play (HU-006).
   final bool isPremium;
   final bool isSoundEnabled;
 
@@ -31,6 +33,17 @@ class UserProfile {
   /// nunca se cerró.
   final DateTime? activityHiddenOn;
 
+  /// Fundador (HU-006, decidido el 2026-12-01): ya usaba la app antes de que
+  /// existiera el pago, y conserva Premium en este teléfono sin pagar ni
+  /// canjear códigos. Lo decide la capa de datos: un perfil guardado por una
+  /// versión anterior a HU-006 es de un fundador. Como no hay copia de
+  /// seguridad (D-033), se pierde al borrar los datos, desinstalar o cambiar de
+  /// teléfono.
+  final bool founder;
+
+  /// Premium por cualquiera de los dos caminos.
+  bool get hasPremium => isPremium || founder;
+
   bool get soundEnabled => isSoundEnabled;
 
   /// Lo descubierto, con la regla de la instalación nueva aplicada.
@@ -43,6 +56,7 @@ class UserProfile {
     Discovery? discovery,
     DateTime? highestSeenDate,
     DateTime? activityHiddenOn,
+    bool? founder,
   }) {
     return UserProfile(
       isPremium: isPremium ?? this.isPremium,
@@ -51,6 +65,7 @@ class UserProfile {
       discovery: discovery ?? this.discovery,
       highestSeenDate: highestSeenDate ?? this.highestSeenDate,
       activityHiddenOn: activityHiddenOn ?? this.activityHiddenOn,
+      founder: founder ?? this.founder,
     );
   }
 
@@ -63,10 +78,11 @@ class UserProfile {
         other.languageCode == languageCode &&
         other.discovery == discovery &&
         other.highestSeenDate == highestSeenDate &&
-        other.activityHiddenOn == activityHiddenOn;
+        other.activityHiddenOn == activityHiddenOn &&
+        other.founder == founder;
   }
 
   @override
   int get hashCode =>
-      Object.hash(isPremium, isSoundEnabled, languageCode, discovery, highestSeenDate, activityHiddenOn);
+      Object.hash(isPremium, isSoundEnabled, languageCode, discovery, highestSeenDate, activityHiddenOn, founder);
 }

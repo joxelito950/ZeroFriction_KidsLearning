@@ -3,6 +3,7 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hive_ce/hive.dart';
+import 'package:toddler_logic/domain/settings/access_policy.dart';
 import 'package:toddler_logic/data/local/hive_persistence_config.dart';
 import 'package:toddler_logic/data/local/models/game_progress_hive_model.dart';
 import 'package:toddler_logic/data/local/models/level_state_hive_model.dart';
@@ -36,6 +37,14 @@ Future<List<Object>> _collectUncaughtErrors(Future<void> Function() body) async 
 /// HivePersistenceConfig guarda estado estático, así que estos tests
 /// se ejecutan en orden: primero los fallos y luego la inicialización correcta.
 void main() {
+  // Guardar y leer sin pérdida, como en la versión con pago (HU-006): mientras
+  // todo es gratis, un perfil guardado vuelve como fundador a propósito.
+  late bool wasFree;
+  setUpAll(() {
+    wasFree = AccessPolicy.everythingFree;
+    AccessPolicy.everythingFree = false;
+  });
+  tearDownAll(() => AccessPolicy.everythingFree = wasFree);
   late Directory tempDir;
   late File notADirectory;
 

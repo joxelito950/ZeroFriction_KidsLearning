@@ -80,7 +80,7 @@ class GameSettingsCubit extends Cubit<GameSettingsState> {
     try {
       ParentalSettings settings = await _repository.readParentalSettings();
       final bool premium =
-          AccessPolicy.hasPremium(purchased: (await _repository.readUserProfile())?.isPremium ?? false);
+          AccessPolicy.hasPremium(purchased: (await _repository.readUserProfile())?.hasPremium ?? false);
       // Sin Premium, «Jugar sin tiempo» vuelve a su valor por defecto (R11).
       if (settings.timerDisabled && !premium) {
         settings = await _repository.updateParentalSettings((current) => current.withTimerDisabled(false));

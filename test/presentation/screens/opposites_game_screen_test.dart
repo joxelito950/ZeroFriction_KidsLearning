@@ -9,6 +9,7 @@ import 'package:toddler_logic/domain/opposites/opposite_catalog.dart';
 import 'package:toddler_logic/domain/pairs/pair_board.dart';
 import 'package:toddler_logic/domain/progress/game_progress.dart';
 import 'package:toddler_logic/domain/repositories/i_persistence_repository.dart';
+import 'package:toddler_logic/domain/settings/access_policy.dart';
 import 'package:toddler_logic/domain/settings/game_difficulty.dart';
 import 'package:toddler_logic/l10n/app_localizations.dart';
 import 'package:toddler_logic/presentation/blocs/opposites_game/opposites_game_cubit.dart';
@@ -177,6 +178,29 @@ void main() {
     await tester.pump(OppositesGameCubit.timeUpDuration);
     await tester.pump(const Duration(milliseconds: 500));
   });
+
+  // HU-006 (2026-12-01): sin «todo gratis», quien ya usaba la app antes del pago
+  // sigue con Premium; quien llega después, no.
+  for (final (bool founder, GameDifficulty plays) in [(true, GameDifficulty.gold), (false, GameDifficulty.silver)]) {
+    testWidgets('once payments exist, a ${founder ? 'founder' : 'new user'} plays ${plays.name}', (tester) async {
+      final bool wasFree = AccessPolicy.everythingFree;
+      AccessPolicy.everythingFree = false;
+      addTearDown(() => AccessPolicy.everythingFree = wasFree);
+      when(() => repository.readUserProfile())
+          .thenAnswer((_) async => UserProfile(isPremium: false, isSoundEnabled: true, founder: founder));
+      when(() => repository.readGameProgress(GameId.opposites))
+          .thenAnswer((_) async => progressAt(5, round: GameDifficulty.gold));
+      tester.view.physicalSize = portrait * 2;
+      tester.view.devicePixelRatio = 2;
+      addTearDown(tester.view.reset);
+      await tester.pumpWidget(RepositoryProvider<IPersistenceRepository>.value(
+          value: repository, child: localizedApp(home: const _Launcher())));
+      await tester.tap(find.text('launcher'));
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 600));
+      expect(stateOf(tester).gameRound, plays);
+    });
+  }
 
   testWidgets('without Premium, gold plays silver (8)', (tester) async {
     await pumpScreen(tester, level: 5, round: GameDifficulty.gold);

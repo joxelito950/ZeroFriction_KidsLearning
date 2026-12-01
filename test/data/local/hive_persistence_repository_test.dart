@@ -15,6 +15,7 @@ import 'package:toddler_logic/domain/parental/daily_play_time.dart';
 import 'package:toddler_logic/domain/parental/rest_schedule.dart';
 import 'package:toddler_logic/domain/settings/game_difficulty.dart';
 import 'package:toddler_logic/domain/entities/user_profile.dart';
+import 'package:toddler_logic/domain/settings/access_policy.dart';
 import 'package:toddler_logic/domain/news/discovery.dart';
 
 class _MockLevelStateBox extends Mock implements Box<LevelStateHiveModel> {}
@@ -49,6 +50,14 @@ Matcher _isLevelModelOf(LevelState expected) =>
     isA<LevelStateHiveModel>().having((model) => model.toEntity(), 'toEntity()', expected);
 
 void main() {
+  // Guardar y leer sin pérdida, como en la versión con pago (HU-006): mientras
+  // todo es gratis, un perfil guardado vuelve como fundador a propósito.
+  late bool wasFree;
+  setUpAll(() {
+    wasFree = AccessPolicy.everythingFree;
+    AccessPolicy.everythingFree = false;
+  });
+  tearDownAll(() => AccessPolicy.everythingFree = wasFree);
   setUpAll(() {
     registerFallbackValue(_FakeLevelStateHiveModel());
     registerFallbackValue(_FakeUserProfileHiveModel());
@@ -146,8 +155,9 @@ void main() {
 
       final result = await repository.readUserProfile();
 
-      // Guardado antes de HU-041: había visto lo de rc.5.
-      expect(result, UserProfile(isPremium: true, isSoundEnabled: false, discovery: Discovery.beforeNews()));
+      // Guardado antes de HU-041: había visto lo de rc.5; y antes de HU-006: fundador.
+      expect(result,
+          UserProfile(isPremium: true, isSoundEnabled: false, discovery: Discovery.beforeNews(), founder: true));
       verify(() => userProfileBox.get('current_user_profile')).called(1);
       verifyNever(() => userProfileBox.isNotEmpty);
     });
@@ -171,10 +181,41 @@ void main() {
 
       final result = await repository.readUserProfile();
 
-      expect(result, UserProfile(isPremium: false, isSoundEnabled: false, discovery: Discovery.beforeNews()));
+      expect(result,
+          UserProfile(isPremium: false, isSoundEnabled: false, discovery: Discovery.beforeNews(), founder: true));
       verify(() => userProfileBox.get('current_user_profile')).called(1);
       verify(() => userProfileBox.isNotEmpty).called(1);
       verify(() => userProfileBox.values).called(1);
+    });
+
+    // HU-006 (2026-12-01): quien ya usaba la app antes del pago conserva Premium.
+    test('founders: a profile saved before HU-006 is a founder; a new install and a new profile are not', () async {
+      when(() => userProfileBox.get('current_user_profile'))
+          .thenReturn(const UserProfileHiveModel(isPremium: false, isSoundEnabled: true));
+      expect((await repository.readUserProfile())!.founder, isTrue, reason: 'saved by an earlier version');
+      expect((await repository.readUserProfile())!.hasPremium, isTrue);
+
+      when(() => userProfileBox.get('current_user_profile')).thenReturn(null);
+      when(() => userProfileBox.isNotEmpty).thenReturn(false);
+      expect((await repository.readUserProfile())!.founder, isFalse, reason: 'nothing saved: a new install');
+
+      final bool wasFree = AccessPolicy.everythingFree;
+      addTearDown(() => AccessPolicy.everythingFree = wasFree);
+      // Mientras todo es gratis, quien guarda su perfil será fundador al llegar el pago.
+      AccessPolicy.everythingFree = true;
+      final UserProfileHiveModel whileFree =
+          UserProfileHiveModel.fromEntity(const UserProfile(isPremium: false, isSoundEnabled: true));
+      expect(whileFree.founder, isNull, reason: 'undecided while everything is free');
+      expect(whileFree.toEntity().founder, isTrue);
+      // Con el pago publicado, quien llega después no lo es.
+      AccessPolicy.everythingFree = false;
+      final UserProfileHiveModel saved =
+          UserProfileHiveModel.fromEntity(const UserProfile(isPremium: false, isSoundEnabled: true));
+      expect(saved.founder, isFalse, reason: 'the payments version saves it explicitly');
+      expect(saved.toEntity().founder, isFalse);
+      expect(UserProfileHiveModel.fromEntity(const UserProfile(isPremium: false, isSoundEnabled: true, founder: true))
+          .toEntity()
+          .founder, isTrue, reason: 'a founder stays a founder after saving');
     });
 
     test('saveUserProfile stores the persistence model under the fixed key', () async {

@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Estado** | Lista (2026-11-11): P1, P3, P11 y P12 decididas; el resto con su recomendación. **Se desarrolla después del tercer juego (HU-025)**, por decisión del dueño |
+| **Estado** | **En curso (2026-12-01)**: entrega 1 en `feature/hu-006-1-premium-domain` (dominio, tienda falsa, `PremiumCubit` y fundadores). Decidido el 2026-12-01: **fundadores** (P13) y **salida a 2,99 USD** (P1). Antes: «Lista» el 2026-11-11 |
 | **Épica** | E3 · Premium y monetización |
 | **Prioridad** | P2: sin ella, todo lo Premium queda bloqueado en la versión publicada |
 | **Tamaño** | L (estimación: 1–1,5 semanas, sin contar la espera de Google para probar compras) |
@@ -194,3 +194,23 @@ Mientras dure la prueba cerrada y hasta desarrollar esta historia, **todo lo Pre
 2. Revisar la ficha de la tienda y las notas de la versión: lo que hoy se ve gratis pasa a ser Premium.
 3. Contar en la Zona de Padres qué deja de estar abierto, con un texto tranquilo, sin presionar a comprar.
 
+## 15. Decisiones del 2026-12-01
+
+| # | Pregunta | Decisión |
+|---|---|---|
+| P1 | ¿Precio de salida? | ✅ **2,99 USD desde el principio** (el tope de la tabla 12.3): la app ya tiene 6 juegos con parte Premium. Sin escalones por ahora |
+| P13 | ¿Qué pasa con quien ya usaba la app antes del pago (testers y quien instale la `1.0.0` gratis)? | ✅ **Fundadores:** conservan Premium en ese teléfono sin pagar ni canjear códigos. Lo pierden si borran los datos, desinstalan o cambian de teléfono (sin copia de seguridad, D-033) |
+
+**Cómo se reconoce a un fundador:** el perfil guardado tiene un campo nuevo (`founder`, índice 7 de Hive). Un perfil guardado por una versión anterior, **o por cualquier versión mientras todo es gratis (D-040)**, no lo tiene, y eso lo hace fundador. Solo la versión que publique el pago guarda «no fundador» en los perfiles nuevos. Así, aunque este código salga antes en una versión gratis (la `1.0.0`), quien la instale también será fundador. Cualquiera que haya abierto la app antes tiene perfil, porque el primer arranque guarda el idioma (HU-011). Quien la instaló pero nunca la abrió no tiene perfil y no se le puede reconocer.
+
+**Fundadores y tienda:** su Premium no depende de Google Play: un reembolso o «Restaurar compra» no se lo quitan, y no se les ofrece comprar.
+
+### 15.1 Entrega 1, hecha el 2026-12-01 (`feature/hu-006-1-premium-domain`)
+
+- **Dominio** (`lib/domain/premium/premium_store.dart`): `IPremiumStore` (precio, «¿tiene la compra?», comprar y los resultados), `PremiumOwnership` (comprado, pendiente, no comprado, sin conexión) y `PurchaseResult` (comprado, pendiente, cancelado, fallido); `premiumProductId = 'premium'` (P2).
+- **Tienda falsa** (`lib/data/premium/fake_premium_store.dart`) para los tests y la depuración (R11).
+- **`PremiumCubit`:** lo guardado primero (sin conexión vale) y después la tienda; comprar, pendiente que se confirma, cancelar sin aviso, fallo con aviso amable, restaurar con su respuesta, y el reembolso que quita Premium y devuelve «Jugar sin tiempo» a su valor por defecto (HU-030 R11).
+- **`UserProfile.founder` y `hasPremium`:** los ocho juegos y ajustes usan ya `hasPremium` (compra o fundador). Probado con «todo gratis» apagado: un fundador juega oro en Opuestos; un usuario nuevo, plata.
+- **«Todo gratis» (D-040) sigue encendido** hasta la versión que publique el pago.
+- **Siguen:** entrega 2 (Google Play con `in_app_purchase`, confirmación de compras, permiso `BILLING`), entrega 3 (sección «Premium» en la Zona de Padres, 9 idiomas, política, ficha, formulario de datos y el interruptor de depuración) y entrega 4 (prueba real con probadores de licencias).
+- **Pendiente del dueño en Play Console** (sección 10.2): el **perfil de pagos** (lo más lento), el producto `premium` a 2,99 USD y los probadores de licencias.
