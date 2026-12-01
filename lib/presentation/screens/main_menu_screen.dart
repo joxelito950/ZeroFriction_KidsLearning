@@ -39,6 +39,14 @@ class MainMenuScreen extends StatelessWidget {
 
   static const EdgeInsets _padding = EdgeInsets.symmetric(horizontal: 24.0, vertical: 16.0);
 
+  /// Desde cuántos juegos el menú hace sitio a la cuadrícula (2026-11-30, con
+  /// el séptimo): el logo se reduce y, en horizontal, la columna de los juegos
+  /// es más ancha que la del logo. Si aun así no caben a un tamaño legible, la
+  /// cuadrícula se desplaza ([GridFit.minSide], HU-023 R2).
+  static const int manyGames = 7;
+
+  static bool get _manyGames => GameCatalog.all.length >= manyGames;
+
   /// Cierra la app; el gesto «atrás» del menú pide repetirlo antes (HU-001 R19).
   static void _closeApp() => SystemNavigator.pop();
 
@@ -63,6 +71,7 @@ class MainMenuScreen extends StatelessWidget {
                     ? Row(
                         children: [
                           Expanded(
+                            flex: _manyGames ? 2 : 1,
                             child: SingleChildScrollView(
                               child: Column(
                                 mainAxisSize: MainAxisSize.min,
@@ -80,7 +89,10 @@ class MainMenuScreen extends StatelessWidget {
                             ),
                           ),
                           const SizedBox(width: 32),
-                          const Expanded(child: _MenuActions(minColumns: 1, withActivities: false)),
+                          Expanded(
+                            flex: _manyGames ? 3 : 1,
+                            child: const _MenuActions(minColumns: 1, withActivities: false),
+                          ),
                         ],
                       )
                     : Column(
@@ -116,8 +128,12 @@ class _MenuHeader extends StatelessWidget {
     final l10n = AppLocalizations.of(context);
 
     // El logo crece con la pantalla, sin pasar de 160 dp ni dejar sin sitio a
-    // los botones en un teléfono pequeño en horizontal.
-    final double logoSize = math.min(160, MediaQuery.sizeOf(context).shortestSide * 0.32);
+    // los botones en un teléfono pequeño en horizontal. Con muchos juegos,
+    // más pequeño: el sitio es para las tarjetas.
+    final double logoSize = math.min(
+      160,
+      MediaQuery.sizeOf(context).shortestSide * (MainMenuScreen._manyGames ? 0.24 : 0.32),
+    );
 
     return Column(
       mainAxisSize: MainAxisSize.min,
@@ -341,6 +357,28 @@ class _GameCard extends StatelessWidget {
   /// Grosor del borde de los juegos nuevos (HU-027 P7).
   static const double borderWidth = 4;
 
+  /// Tamaño del nombre: 15, o menos si la palabra más larga no cabe en la
+  /// tarjeta. Con tarjetas pequeñas (desde 84 dp, 2026-11-30) «Opposites» se
+  /// partía a mitad de palabra en un teléfono de 360 dp.
+  double _titleSize(BuildContext context, String title) {
+    const double base = 15;
+    final TextScaler scaler = MediaQuery.textScalerOf(context).clamp(maxScaleFactor: maxTitleScale);
+    final double available = side - 20;
+    double widest = 0;
+    for (final String word in title.split(RegExp(r'\s+'))) {
+      final TextPainter painter = TextPainter(
+        text: TextSpan(text: word, style: const TextStyle(fontSize: base, height: 1.15, fontWeight: FontWeight.bold)),
+        textDirection: Directionality.of(context),
+        textScaler: scaler,
+        maxLines: 1,
+      )..layout();
+      widest = math.max(widest, painter.width);
+      painter.dispose();
+    }
+    // Un 5 % de margen: justo al límite, el redondeo la pasaba a otra línea.
+    return widest <= available ? base : base * available * 0.95 / widest;
+  }
+
   @override
   Widget build(BuildContext context) {
     final l10n = AppLocalizations.of(context);
@@ -352,6 +390,7 @@ class _GameCard extends StatelessWidget {
         gold > 0 ? [Shadow(color: AppPalette.deepTeal.withValues(alpha: 0.6), blurRadius: 4)] : null;
     final double medalRadius = (side * 0.13).clamp(14.0, 26.0);
     final GameDifficulty? medal = progress.bestMedal;
+    final double titleSize = _titleSize(context, title);
 
     return Semantics(
       button: true,
@@ -398,7 +437,7 @@ class _GameCard extends StatelessWidget {
                         maxLines: 2,
                         overflow: TextOverflow.ellipsis,
                         style: TextStyle(
-                          fontSize: 15,
+                          fontSize: titleSize,
                           height: 1.15,
                           fontWeight: FontWeight.bold,
                           color: game.foreground,

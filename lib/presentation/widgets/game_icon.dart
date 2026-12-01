@@ -36,6 +36,10 @@ class GameIcon extends StatefulWidget {
   const GameIcon.vehicles({Key? key, required double size, double goldFraction = 0, bool animateGold = false})
       : this(key: key, asset: BrandAssets.vehiclesIcon, size: size, goldFraction: goldFraction, animateGold: animateGold);
 
+  /// «¿Cuántos hay?» (HU-026): tres peces y tres patitos.
+  const GameIcon.counting({Key? key, required double size, double goldFraction = 0, bool animateGold = false})
+      : this(key: key, asset: BrandAssets.countingIcon, size: size, goldFraction: goldFraction, animateGold: animateGold);
+
   /// «Opuestos» (HU-036): un sol y una luna abrazados.
   const GameIcon.opposites({Key? key, required double size, double goldFraction = 0, bool animateGold = false})
       : this(key: key, asset: BrandAssets.oppositesIcon, size: size, goldFraction: goldFraction, animateGold: animateGold);

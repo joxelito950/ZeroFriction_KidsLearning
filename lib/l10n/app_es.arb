@@ -244,5 +244,14 @@
   "oppositesCardName": "{card, select, sun{Sol} moon{Luna} fire{Fuego} snowflake{Copo de nieve} elephant{Elefante} mouse{Ratón} happy{Cara contenta} sad{Cara triste} hare{Liebre} turtle{Tortuga} grandpa{Abuelo} baby{Bebé} coffee{Bebida caliente} iceCream{Helado} whale{Ballena} ant{Hormiga} rocket{Cohete} snail{Caracol} openBook{Libro abierto} closedBook{Libro cerrado} asleep{Cara dormida} awake{Cara despierta} other{Dibujo}}",
   "oppositesConceptName": "{concept, select, dayNight{Día y noche} hotCold{Caliente y frío} bigSmall{Grande y pequeño} happySad{Contento y triste} fastSlow{Rápido y lento} oldYoung{Mayor y bebé} openClosed{Abierto y cerrado} asleepAwake{Dormido y despierto} other{Contrarios}}",
   "oppositesPairSemantics": "{first} y {second}: {concept}",
-  "oppositesMatchedSemantics": "{card}, emparejada"
+  "oppositesMatchedSemantics": "{card}, emparejada",
+  "countingGameTitle": "¿Cuántos hay?",
+  "countingGameInstructions": "Junta las cartas que tienen la misma cantidad.",
+  "countingVictoryMessage": "¡Todas las parejas juntas!",
+  "countingTimeUpFewerPairs": "¡Se acabó el tiempo! Probemos con menos parejas.",
+  "countingObjectOne": "{object, select, apple{manzana} tangerine{mandarina} lemon{limón} strawberry{fresa} pear{pera} cookie{galleta} fish{pez} ladybug{mariquita} chick{pollito} dog{perro} cat{gato} duck{pato} blossom{flor} sunflower{girasol} mushroom{hongo} star{estrella} moon{luna} balloon{globo} soccerBall{pelota} car{coche} other{cosa}}",
+  "countingObjectMany": "{object, select, apple{manzanas} tangerine{mandarinas} lemon{limones} strawberry{fresas} pear{peras} cookie{galletas} fish{peces} ladybug{mariquitas} chick{pollitos} dog{perros} cat{gatos} duck{patos} blossom{flores} sunflower{girasoles} mushroom{hongos} star{estrellas} moon{lunas} balloon{globos} soccerBall{pelotas} car{coches} other{cosas}}",
+  "countingGroupSemantics": "{count, plural, =1{1 {one}} other{{count} {many}}}",
+  "countingAnd": "{first} y {second}",
+  "countingMatchedSemantics": "{card}, emparejada"
 }

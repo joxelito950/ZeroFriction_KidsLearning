@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Estado** | En curso: **prueba cerrada con `1.0.0-rc.7`** (subida el 2026-11-24). Los 14 días se cumplen hacia el 2026-12-02; entonces se pide el acceso a producción. Correo, GitHub Pages y cuenta de Play Console hechos el 2026-11-06 |
+| **Estado** | En curso: **prueba cerrada cumplida** (unos 25 testers, `1.0.0-rc.5` a `1.0.0-rc.8`); **solicitud de acceso a producción enviada el 2026-11-30** (2:27 p. m.; Google responde por correo, normalmente en 7 días o menos), con las respuestas de [docs/store/produccion.md](../store/produccion.md). La `1.0.0-rc.9` va a la prueba cerrada mientras Google revisa. Correo, GitHub Pages y cuenta de Play Console hechos el 2026-11-06 |
 | **Épica** | E6 · Publicación y distribución |
 | **Prioridad** | P2 |
 | **Tamaño** | L: unas 3–4 semanas de calendario, de las que **14 días** son la prueba cerrada obligatoria; el trabajo técnico es de unos 4–5 días |
@@ -73,7 +73,7 @@
 | 2 | Política de privacidad ✅ | Texto en `docs/privacy/` y en la Zona de Padres (idiomas de la ficha), publicación en una URL pública (P4) |
 | 3 | Ficha 🟡 | Textos por idioma revisado, capturas en vertical y horizontal (con la identidad de HU-013), gráfico destacado, respuestas de la sección 5 en `docs/store/`. **2026-11-05:** icono de 512 px y gráfico destacado hechos; textos en borrador en [docs/store/ficha.md](../store/ficha.md); faltan las capturas, la revisión de TD-011 y el correo de contacto |
 | 4 | Prueba cerrada | Alta en Play Console, subida del AAB firmado, 12+ testers durante 14 días, recogida de fallos |
-| 5 | Producción | Solicitud de acceso a producción, revisión de Google y lanzamiento (P6) |
+| 5 | Producción | Solicitud de acceso a producción, revisión de Google y lanzamiento (P6). **2026-11-30:** checklist y respuestas preparadas en [docs/store/produccion.md](../store/produccion.md); faltan los datos que solo sabe el dueño |
 
 Las entregas 1 y 2 no dependen de TD-003 ni de HU-013 y pueden empezar ya.
 

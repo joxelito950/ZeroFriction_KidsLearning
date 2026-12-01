@@ -244,5 +244,14 @@
   "oppositesCardName": "{card, select, sun{Soleil} moon{Lune} fire{Feu} snowflake{Flocon de neige} elephant{Éléphant} mouse{Souris} happy{Visage content} sad{Visage triste} hare{Lièvre} turtle{Tortue} grandpa{Papi} baby{Bébé} coffee{Boisson chaude} iceCream{Glace} whale{Baleine} ant{Fourmi} rocket{Fusée} snail{Escargot} openBook{Livre ouvert} closedBook{Livre fermé} asleep{Visage endormi} awake{Visage réveillé} other{Dessin}}",
   "oppositesConceptName": "{concept, select, dayNight{Le jour et la nuit} hotCold{Chaud et froid} bigSmall{Grand et petit} happySad{Content et triste} fastSlow{Rapide et lent} oldYoung{Âgé et bébé} openClosed{Ouvert et fermé} asleepAwake{Endormi et réveillé} other{Contraires}}",
   "oppositesPairSemantics": "{first} et {second} : {concept}",
-  "oppositesMatchedSemantics": "{card}, associée"
+  "oppositesMatchedSemantics": "{card}, associée",
+  "countingGameTitle": "Combien ?",
+  "countingGameInstructions": "Associe les cartes qui ont la même quantité.",
+  "countingVictoryMessage": "Toutes les paires ensemble !",
+  "countingTimeUpFewerPairs": "Le temps est écoulé ! Essayons avec moins de paires.",
+  "countingObjectOne": "{object, select, apple{pomme} tangerine{mandarine} lemon{citron} strawberry{fraise} pear{poire} cookie{biscuit} fish{poisson} ladybug{coccinelle} chick{poussin} dog{chien} cat{chat} duck{canard} blossom{fleur} sunflower{tournesol} mushroom{champignon} star{étoile} moon{lune} balloon{ballon} soccerBall{ballon de foot} car{voiture} other{chose}}",
+  "countingObjectMany": "{object, select, apple{pommes} tangerine{mandarines} lemon{citrons} strawberry{fraises} pear{poires} cookie{biscuits} fish{poissons} ladybug{coccinelles} chick{poussins} dog{chiens} cat{chats} duck{canards} blossom{fleurs} sunflower{tournesols} mushroom{champignons} star{étoiles} moon{lunes} balloon{ballons} soccerBall{ballons de foot} car{voitures} other{choses}}",
+  "countingGroupSemantics": "{count, plural, =1{1 {one}} other{{count} {many}}}",
+  "countingAnd": "{first} et {second}",
+  "countingMatchedSemantics": "{card}, associée"
 }

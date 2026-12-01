@@ -244,5 +244,14 @@
   "oppositesCardName": "{card, select, sun{Sole} moon{Luna} fire{Fuoco} snowflake{Fiocco di neve} elephant{Elefante} mouse{Topo} happy{Faccina felice} sad{Faccina triste} hare{Lepre} turtle{Tartaruga} grandpa{Nonno} baby{Bebè} coffee{Bevanda calda} iceCream{Gelato} whale{Balena} ant{Formica} rocket{Razzo} snail{Lumaca} openBook{Libro aperto} closedBook{Libro chiuso} asleep{Faccina addormentata} awake{Faccina sveglia} other{Disegno}}",
   "oppositesConceptName": "{concept, select, dayNight{Giorno e notte} hotCold{Caldo e freddo} bigSmall{Grande e piccolo} happySad{Felice e triste} fastSlow{Veloce e lento} oldYoung{Anziano e bebè} openClosed{Aperto e chiuso} asleepAwake{Addormentato e sveglio} other{Contrari}}",
   "oppositesPairSemantics": "{first} e {second}: {concept}",
-  "oppositesMatchedSemantics": "{card}, abbinata"
+  "oppositesMatchedSemantics": "{card}, abbinata",
+  "countingGameTitle": "Quanti sono?",
+  "countingGameInstructions": "Unisci le carte con la stessa quantità.",
+  "countingVictoryMessage": "Tutte le coppie insieme!",
+  "countingTimeUpFewerPairs": "Tempo scaduto! Proviamo con meno coppie.",
+  "countingObjectOne": "{object, select, apple{mela} tangerine{mandarino} lemon{limone} strawberry{fragola} pear{pera} cookie{biscotto} fish{pesce} ladybug{coccinella} chick{pulcino} dog{cane} cat{gatto} duck{anatra} blossom{fiore} sunflower{girasole} mushroom{fungo} star{stella} moon{luna} balloon{palloncino} soccerBall{pallone} car{macchina} other{cosa}}",
+  "countingObjectMany": "{object, select, apple{mele} tangerine{mandarini} lemon{limoni} strawberry{fragole} pear{pere} cookie{biscotti} fish{pesci} ladybug{coccinelle} chick{pulcini} dog{cani} cat{gatti} duck{anatre} blossom{fiori} sunflower{girasoli} mushroom{funghi} star{stelle} moon{lune} balloon{palloncini} soccerBall{palloni} car{macchine} other{cose}}",
+  "countingGroupSemantics": "{count, plural, =1{1 {one}} other{{count} {many}}}",
+  "countingAnd": "{first} e {second}",
+  "countingMatchedSemantics": "{card}, abbinata"
 }

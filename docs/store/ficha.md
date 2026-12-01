@@ -87,6 +87,20 @@ In 9 languages: English, Spanish, Portuguese, German, French, Italian, Japanese,
 
 ## Novedades de la versión (campo «Notas de la versión» de Play Console, máx. 500 caracteres)
 
+**`1.0.0-rc.9` · es-419:**
+
+> Dos juegos nuevos: Opuestos (junta cada dibujo con su contrario) y ¿Cuántos hay? (junta las cartas con la misma cantidad).
+> Actividades sin pantallas en 9 idiomas.
+> El menú se adapta mejor a pantallas pequeñas.
+> Tus medallas y estrellas se conservan.
+
+**`1.0.0-rc.9` · en-US:**
+
+> Two new games: Opposites (match each picture with its opposite) and How many? (match the cards with the same number of things).
+> Screen-free activities in 9 languages.
+> The menu fits small screens better.
+> Your medals and stars are kept.
+
 **`1.0.0-rc.8` · es-419:**
 
 > Nuevo juego: Clasificar. Lleva cada cosa a su cesta: por color, por tamaño o por los dos.
