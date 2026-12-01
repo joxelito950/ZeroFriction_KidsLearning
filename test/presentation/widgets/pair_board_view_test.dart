@@ -57,6 +57,14 @@ void main() {
       expect(b.left - a.right, closeTo(PairBoardGeometry.sideGap, 1e-9));
     });
 
+    test('when the cards reach their largest size, the grid is as square as it can be (moto g55)', () {
+      final PairBoard<String> board = PairBoard.deal(Random(2), pairs: six.take(2).toList(), layout: PairLayout.mixed);
+      final PairBoardGeometry geometry = PairBoardGeometry.compute(size: const Size(474, 900), board: board);
+      final Set<double> lefts = {for (final Rect rect in geometry.rects.values) rect.left};
+      final Set<double> tops = {for (final Rect rect in geometry.rects.values) rect.top};
+      expect((lefts.length, tops.length), (2, 2), reason: '2 × 2, not one column of 4');
+    });
+
     test('with few cards they stop growing and stay centred', () {
       final PairBoard<String> board = PairBoard.deal(Random(2), pairs: six.take(2).toList(), layout: PairLayout.mixed);
       final PairBoardGeometry geometry = PairBoardGeometry.compute(size: const Size(800, 800), board: board);
