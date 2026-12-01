@@ -78,7 +78,7 @@ void main() {
     test('opens and seen options survive a round trip; unknown names are ignored', () {
       final UserProfile profile = const UserProfile(isPremium: false, isSoundEnabled: true)
           .copyWith(discovery: Discovery().openedGame(GameId.oddOneOut).sawFeature(ParentsFeature.games));
-      expect(UserProfileHiveModel.fromEntity(profile).toEntity(), profile);
+      expect(UserProfileHiveModel.fromEntity(profile).toEntity().discovery, profile.discovery);
 
       const UserProfileHiveModel future = UserProfileHiveModel(
         isPremium: false,

@@ -3,6 +3,7 @@ import 'package:hive_ce/hive.dart';
 import '../../../domain/entities/user_profile.dart';
 import '../../../domain/news/discovery.dart';
 import '../../../domain/progress/game_progress.dart';
+import '../../../domain/settings/access_policy.dart';
 
 part 'user_profile_hive_model.g.dart';
 
@@ -33,7 +34,10 @@ class UserProfileHiveModel {
       seenFeatures: [for (final ParentsFeature feature in discovery.seenFeatures) feature.name],
       highestSeenDate: entity.highestSeenDate,
       activityHiddenOn: entity.activityHiddenOn,
-      founder: entity.founder,
+      // Mientras todo sea gratis (D-040), sin decidir: quien guarde su perfil
+      // antes de que salga el pago será fundador, sea cual sea la versión gratis
+      // que instaló. Solo la versión con pago guarda «no» a quien llega después.
+      founder: entity.founder ? true : (AccessPolicy.everythingFree ? null : false),
     );
   }
 
@@ -66,9 +70,10 @@ class UserProfileHiveModel {
   final DateTime? activityHiddenOn;
 
   /// Añadido en HU-006: fundador. **`null` en los perfiles guardados por una
-  /// versión anterior**, y eso es justo lo que hace fundador a quien ya usaba
-  /// la app antes del pago (decidido el 2026-12-01). Un perfil nuevo lo guarda
-  /// en `false`. Siguiente índice libre: 8.
+  /// versión anterior** o mientras todo es gratis (D-040), y eso es justo lo
+  /// que hace fundador a quien ya usaba la app antes del pago (decidido el
+  /// 2026-12-01). Con el pago publicado, un perfil nuevo lo guarda en `false`.
+  /// Siguiente índice libre: 8.
   @HiveField(7)
   final bool? founder;
 

@@ -201,7 +201,7 @@ Mientras dure la prueba cerrada y hasta desarrollar esta historia, **todo lo Pre
 | P1 | ¿Precio de salida? | ✅ **2,99 USD desde el principio** (el tope de la tabla 12.3): la app ya tiene 6 juegos con parte Premium. Sin escalones por ahora |
 | P13 | ¿Qué pasa con quien ya usaba la app antes del pago (testers y quien instale la `1.0.0` gratis)? | ✅ **Fundadores:** conservan Premium en ese teléfono sin pagar ni canjear códigos. Lo pierden si borran los datos, desinstalan o cambian de teléfono (sin copia de seguridad, D-033) |
 
-**Cómo se reconoce a un fundador:** el perfil guardado tiene un campo nuevo (`founder`, índice 7 de Hive). Un perfil guardado por una versión anterior no lo tiene, y eso lo hace fundador; un perfil nuevo lo guarda en falso. Cualquiera que haya abierto la app antes tiene perfil, porque el primer arranque guarda el idioma (HU-011). Quien la instaló pero nunca la abrió no tiene perfil y no se le puede reconocer.
+**Cómo se reconoce a un fundador:** el perfil guardado tiene un campo nuevo (`founder`, índice 7 de Hive). Un perfil guardado por una versión anterior, **o por cualquier versión mientras todo es gratis (D-040)**, no lo tiene, y eso lo hace fundador. Solo la versión que publique el pago guarda «no fundador» en los perfiles nuevos. Así, aunque este código salga antes en una versión gratis (la `1.0.0`), quien la instale también será fundador. Cualquiera que haya abierto la app antes tiene perfil, porque el primer arranque guarda el idioma (HU-011). Quien la instaló pero nunca la abrió no tiene perfil y no se le puede reconocer.
 
 **Fundadores y tienda:** su Premium no depende de Google Play: un reembolso o «Restaurar compra» no se lo quitan, y no se les ofrece comprar.
 
