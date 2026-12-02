@@ -3,11 +3,14 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:path_provider/path_provider.dart';
 
 import 'data/activities/asset_activity_source.dart';
+import 'data/premium/google_play_premium_store.dart';
 import 'data/local/hive_persistence_config.dart';
 import 'data/local/hive_persistence_repository.dart';
 import 'data/platform/audioplayers_sound_effects.dart';
 import 'data/platform/platform_feedback_channel.dart';
 import 'domain/activities/activity.dart';
+import 'domain/premium/premium_store.dart';
+import 'domain/settings/access_policy.dart';
 import 'domain/feedback/feedback_email.dart';
 import 'domain/repositories/i_persistence_repository.dart';
 import 'l10n/app_localizations.dart';
@@ -15,6 +18,7 @@ import 'presentation/blocs/app_locale/app_locale_cubit.dart';
 import 'presentation/blocs/how_to_play/how_to_play_cubit.dart';
 import 'presentation/blocs/play_time/play_time_cubit.dart';
 import 'presentation/blocs/sound/sound_cubit.dart';
+import 'presentation/blocs/premium/premium_cubit.dart';
 import 'presentation/l10n/startup_locale.dart';
 import 'presentation/screens/main_menu_screen.dart';
 import 'presentation/theme/app_theme.dart';
@@ -51,7 +55,13 @@ void main() async {
   );
 
   runApp(
-    ToddlerLogicApp(repository: repository, locale: locale),
+    ToddlerLogicApp(
+      repository: repository,
+      locale: locale,
+      // Google Play Billing solo existe con el pago publicado (HU-006): mientras
+      // todo es gratis (D-040), la app ni se conecta a la tienda.
+      premiumStore: AccessPolicy.everythingFree ? null : GooglePlayPremiumStore(),
+    ),
   );
 }
 
@@ -65,11 +75,15 @@ class ToddlerLogicApp extends StatefulWidget {
   /// Reloj del tiempo de juego diario; inyectable para tests (HU-009).
   final DateTime Function()? now;
 
+  /// La tienda de Premium (HU-006), o `null` mientras todo es gratis (D-040).
+  final IPremiumStore? premiumStore;
+
   const ToddlerLogicApp({
     super.key,
     required this.repository,
     required this.locale,
     this.now,
+    this.premiumStore,
   });
 
   @override
@@ -107,6 +121,12 @@ class _ToddlerLogicAppState extends State<ToddlerLogicApp> {
           BlocProvider<SoundCubit>(
             create: (_) => SoundCubit(repository: repository, effects: AudioplayersSoundEffects())..load(),
           ),
+          // Premium (HU-006): lo guardado y, al arrancar, lo que diga la tienda.
+          if (widget.premiumStore case final IPremiumStore store)
+            BlocProvider<PremiumCubit>(
+              lazy: false,
+              create: (_) => PremiumCubit(repository: repository, store: store)..start(),
+            ),
         ],
         child: BlocBuilder<AppLocaleCubit, Locale>(
           builder: (context, locale) => MaterialApp(

@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Estado** | **En curso (2026-12-01)**: entrega 1 en `feature/hu-006-1-premium-domain` (dominio, tienda falsa, `PremiumCubit` y fundadores). Decidido el 2026-12-01: **fundadores** (P13) y **salida a 2,99 USD** (P1). Antes: «Lista» el 2026-11-11 |
+| **Estado** | **En curso (2026-12-02)**: entregas 1 y 2 hechas (dominio con tienda falsa; Google Play con `in_app_purchase`). Decidido el 2026-12-01: **fundadores** (P13) y **salida a 2,99 USD** (P1). Antes: «Lista» el 2026-11-11 |
 | **Épica** | E3 · Premium y monetización |
 | **Prioridad** | P2: sin ella, todo lo Premium queda bloqueado en la versión publicada |
 | **Tamaño** | L (estimación: 1–1,5 semanas, sin contar la espera de Google para probar compras) |
@@ -214,3 +214,13 @@ Mientras dure la prueba cerrada y hasta desarrollar esta historia, **todo lo Pre
 - **«Todo gratis» (D-040) sigue encendido** hasta la versión que publique el pago.
 - **Siguen:** entrega 2 (Google Play con `in_app_purchase`, confirmación de compras, permiso `BILLING`), entrega 3 (sección «Premium» en la Zona de Padres, 9 idiomas, política, ficha, formulario de datos y el interruptor de depuración) y entrega 4 (prueba real con probadores de licencias).
 - **Pendiente del dueño en Play Console** (sección 10.2): el **perfil de pagos** (lo más lento), el producto `premium` a 2,99 USD y los probadores de licencias.
+
+### 15.2 Entrega 2, hecha el 2026-12-02 (`feature/hu-006-2-google-play`)
+
+- **`GooglePlayPremiumStore`** (`lib/data/premium/`), sobre `in_app_purchase` 3.3 (`in_app_purchase_android` 0.5): el precio de Google Play en la moneda del teléfono; la compra como pago único no consumible; cada compra se confirma al recibirla (`completePurchase`, R9); «¿tiene la compra?» con `queryPastPurchases` (restaurar en otro teléfono, R5, y notar un reembolso, R7); sin Google Play o sin el producto creado, sin precio y la compra cuenta como fallo, nunca como cierre de la app.
+- **En la app:** `ToddlerLogicApp` recibe la tienda; el `PremiumCubit` arranca con ella. **Mientras todo es gratis (D-040), `main.dart` no crea la tienda**: las versiones gratis ni se conectan a Google Play Billing.
+- **Permisos (medido el 2026-12-02):** la biblioteca de Google Play Billing añade `com.android.vending.BILLING` **y también `android.permission.INTERNET` y `android.permission.ACCESS_NETWORK_STATE`**. Son permisos normales (Android no los pide al usuario). `tool/check_release_permissions.dart` admite esos tres y nada más. Quitarlos a la fuerza podría romper las compras.
+  - **Consecuencia para la entrega 3:** la política de privacidad, la ficha y el formulario de seguridad de los datos dejan de poder decir «sin internet»: la app solo se conecta a Google Play para la compra.
+  - **Consecuencia para la `1.0.0`:** debe salir del contenido de la `rc.9` (`main` y la etiqueta `v1.0.0-rc.9`), no de `develop` con esta entrega, para no publicar estos permisos antes de explicarlos.
+- **Tests:** la tienda con un `InAppPurchase` simulado (precio, sin producto, compra, confirmación de cada compra, pendiente, cancelación, error, «¿tiene la compra?» con y sin conexión), la conexión en la raíz de la app y los permisos.
+- **Sigue:** la entrega 3 (sección «Premium» en la Zona de Padres, 9 idiomas, política, ficha, formulario de datos e interruptor de depuración) y la 4 (prueba real con probadores de licencias, cuando exista el producto `premium` en Play Console).
