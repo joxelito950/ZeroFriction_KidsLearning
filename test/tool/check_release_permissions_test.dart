@@ -33,15 +33,26 @@ void main() {
       expect(forbiddenPermissions(manifest), isEmpty);
     });
 
+    test('the Google Play Billing permissions are allowed (HU-006, D-017)', () {
+      final String manifest = _manifest([
+        _androidxPermission,
+        for (final String permission in billingLibraryPermissions) '    <uses-permission android:name="$permission" />',
+      ].join('\n'));
+
+      expect(declaredPermissions(manifest), containsAll(billingLibraryPermissions));
+      expect(forbiddenPermissions(manifest), isEmpty);
+    });
+
     test('any other permission fails, once per name', () {
       final String manifest = _manifest('''
 $_androidxPermission
-    <uses-permission android:name="android.permission.INTERNET" />
-    <uses-permission-sdk-23 android:name="android.permission.CAMERA" />
-    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission-sdk-23 android:name="android.permission.RECORD_AUDIO" />
+    <uses-permission android:name="android.permission.CAMERA" />
 ''');
 
-      expect(forbiddenPermissions(manifest), unorderedEquals(['android.permission.INTERNET', 'android.permission.CAMERA']));
+      expect(forbiddenPermissions(manifest),
+          unorderedEquals(['android.permission.CAMERA', 'android.permission.RECORD_AUDIO']));
     });
 
     test('the AndroidX permission of another package is not allowed', () {
