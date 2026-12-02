@@ -1,5 +1,6 @@
-// Comprueba que el manifiesto fusionado del release no declara ningún permiso
-// (HU-014 R3; README: «cero permisos»).
+// Comprueba que el manifiesto fusionado del release no declara más permisos que
+// los de Google Play Billing (HU-014 R3; HU-006 y D-017: la única excepción a
+// «cero permisos»).
 //
 // Uso:
 //   flutter build appbundle --release
@@ -17,13 +18,29 @@ List<String> declaredPermissions(String manifest) {
       .toList();
 }
 
-/// Los permisos que no están permitidos. Solo se admite el permiso interno que
-/// añade AndroidX (`<paquete>.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION`): es de
-/// firma, lo define la propia app y el usuario no lo ve ni lo concede.
+/// El permiso de Google Play Billing (HU-006, D-017): lo añade `in_app_purchase`
+/// para el pago único. No se le pide al usuario ni da acceso a nada del
+/// teléfono.
+const String billingPermission = 'com.android.vending.BILLING';
+
+/// Los que la biblioteca de Google Play Billing añade además (medido el
+/// 2026-12-02 en el manifiesto fusionado): son «normales», Android no los
+/// pide al usuario. La app solo se conecta a Google Play para la compra; la
+/// política de privacidad y la ficha lo dicen (HU-006 entrega 3).
+const List<String> billingLibraryPermissions = [
+  billingPermission,
+  'android.permission.INTERNET',
+  'android.permission.ACCESS_NETWORK_STATE',
+];
+
+/// Los permisos que no están permitidos. Se admiten los de Google Play Billing
+/// y el permiso interno que añade AndroidX
+/// (`<paquete>.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION`): es de firma, lo
+/// define la propia app y el usuario no lo ve ni lo concede.
 List<String> forbiddenPermissions(String manifest) {
   final String? package = RegExp(r'<manifest\b[^>]*\bpackage="([^"]+)"').firstMatch(manifest)?.group(1);
-  final String allowed = '$package.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION';
-  return declaredPermissions(manifest).where((permission) => permission != allowed).toSet().toList();
+  final Set<String> allowed = {'$package.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION', ...billingLibraryPermissions};
+  return declaredPermissions(manifest).where((permission) => !allowed.contains(permission)).toSet().toList();
 }
 
 void main(List<String> args) {
@@ -36,7 +53,7 @@ void main(List<String> args) {
 
   final List<String> forbidden = forbiddenPermissions(file.readAsStringSync());
   if (forbidden.isEmpty) {
-    stdout.writeln('OK: el release no declara permisos.');
+    stdout.writeln('OK: el release no declara más permisos que los de Google Play Billing.');
     return;
   }
   stderr.writeln('ERROR: el release declara permisos (HU-014 R3):');

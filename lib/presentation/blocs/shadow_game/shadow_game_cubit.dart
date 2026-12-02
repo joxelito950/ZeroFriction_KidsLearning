@@ -101,7 +101,7 @@ class ShadowGameCubit extends Cubit<ShadowGameState> {
     try {
       final ParentalSettings settings = await _repository.readParentalSettings();
       final bool premium =
-          AccessPolicy.hasPremium(purchased: (await _repository.readUserProfile())?.isPremium ?? false);
+          AccessPolicy.hasPremium(purchased: (await _repository.readUserProfile())?.hasPremium ?? false);
       if (settings.timerDisabled && !premium) {
         await _repository.updateParentalSettings((current) => current.withTimerDisabled(false));
       }

@@ -2,6 +2,7 @@ import 'dart:io';
 
 import 'package:hive_ce/hive.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:toddler_logic/domain/settings/access_policy.dart';
 import 'package:toddler_logic/data/local/models/level_state_hive_model.dart';
 import 'package:toddler_logic/data/local/models/user_profile_hive_model.dart';
 import 'package:toddler_logic/domain/entities/level_state.dart';
@@ -9,6 +10,14 @@ import 'package:toddler_logic/domain/entities/user_profile.dart';
 import 'package:toddler_logic/domain/news/discovery.dart';
 
 void main() {
+  // Guardar y leer sin pérdida, como en la versión con pago (HU-006): mientras
+  // todo es gratis, un perfil guardado vuelve como fundador a propósito.
+  late bool wasFree;
+  setUpAll(() {
+    wasFree = AccessPolicy.everythingFree;
+    AccessPolicy.everythingFree = false;
+  });
+  tearDownAll(() => AccessPolicy.everythingFree = wasFree);
   group('LevelStateHiveModel', () {
     test('round-trips entity -> model -> entity without loss', () {
       final entity = LevelState(levelId: 'farm_easy', isCompleted: true, stars: 2);

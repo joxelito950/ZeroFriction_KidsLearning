@@ -79,7 +79,7 @@ class OppositesGameCubit extends Cubit<OppositesGameState> {
     try {
       final ParentalSettings settings = await _repository.readParentalSettings();
       final bool premium =
-          AccessPolicy.hasPremium(purchased: (await _repository.readUserProfile())?.isPremium ?? false);
+          AccessPolicy.hasPremium(purchased: (await _repository.readUserProfile())?.hasPremium ?? false);
       _premium = premium;
       return settings.timerDisabled && premium;
     } catch (error, stackTrace) {
