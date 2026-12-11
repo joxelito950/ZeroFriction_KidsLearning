@@ -61,6 +61,19 @@ Requisitos: la clave de subida y `android/key.properties` en tu equipo ([TD-003]
 
 Checklist y respuestas para pedirlo al terminar la prueba cerrada: [produccion.md](produccion.md).
 
+## Crear el producto `premium` (HU-006)
+
+Comprobado con la documentación de Google el 2026-12-11.
+
+1. **Antes:** el perfil de pagos (Configuración → Perfil de pagos) y una versión con la biblioteca de pagos subida a algún canal: la `1.0.0-rc.10` en la **prueba interna**. Sin esa versión, Play Console no deja crear productos.
+2. Monetizar con Play → Productos → **Productos únicos** → **Crear producto único**.
+3. **ID del producto: `premium`** (en minúsculas; no se puede cambiar ni reutilizar, y la app lo busca así). Nombre: `Premium`. Descripción (200 caracteres como máximo): «Un único pago. Desbloquea las rondas avanzadas de los juegos, «Jugar sin tiempo» y los juegos Premium que lleguen después.» En inglés: «One-time payment. Unlocks the advanced rounds of the games, «Play without time» and the Premium games still to come.»
+4. Impuestos y cumplimiento: **contenido digital**.
+5. **Opción de compra:** ID `compra-unica` (también permanente), tipo **Comprar**, una unidad por compra. Si aparece «compatible con versiones anteriores», dejarla marcada (la app usa Play Billing 9.1, no la necesita).
+6. **Precio:** Definir precios → Edición masiva → todos los países → **2,99 USD** → Aplicar. Disponible en todos los países.
+7. **Activar.** En borrador la app no lo ve; puede tardar unas horas en servirse.
+8. **Probadores de licencias:** Configuración de la cuenta → Configuración de apps de Play → Configuración de monetización → **Prueba de licencias**: lista de correos (la cuenta del moto g55 y quien pruebe). Compran sin cobro real; quien no esté en la lista **paga de verdad**, aunque esté en un canal de prueba.
+
 ## Versiones subidas
 
 | Fecha | Versión | `versionCode` | Pista | Notas |
@@ -73,3 +86,4 @@ Checklist y respuestas para pedirlo al terminar la prueba cerrada: [produccion.m
 | 2026-11-23 | `1.0.0-rc.7` | 8 | Prueba cerrada (subida el 2026-11-24, etiqueta `v1.0.0-rc.7`) | Actividades sin pantallas (HU-047): 24 ideas en español e inglés, buscador e idea del día; hora de dormir y siestas con media hora de preparación (HU-038); «Cómo juega»: tocar o arrastrar y mano izquierda (HU-039, HU-031); movimientos en los cuatro juegos. **No hace falta borrar los datos.** Notas de la versión en [ficha.md](ficha.md) |
 | 2026-11-27 | `1.0.0-rc.8` | 9 | Prueba cerrada (publicada, confirmado el 2026-11-29; etiqueta `v1.0.0-rc.8`) | Quinto juego «Clasificar» (HU-027): por color, por tamaño y por los dos, con cestas de mimbre ilustradas; en Sombras, desde la ronda esmeralda, una sombra en espejo por tablero (HU-040 entrega 1); motor de parejas para Opuestos (HU-036 entrega 1, sin cambios visibles); la bandeja de «Clasificar» y de Sombras ya no se sale de su sitio en horizontal. **No hace falta borrar los datos.** Notas de la versión en [ficha.md](ficha.md) |
 | 2026-11-30 | `1.0.0-rc.9` | 10 | Prueba cerrada (preparada, por subir) | Sexto juego «Opuestos» (HU-036) y séptimo «¿Cuántos hay?» (HU-026), sobre el mismo motor de parejas a la vista; las 24 actividades sin pantallas en los 9 idiomas (HU-047); el menú hace sitio a siete juegos (logo menor, tarjetas desde 84 dp, nombres que no se parten); textos de Brasil en portugués. **No hace falta borrar los datos.** Notas de la versión en [ficha.md](ficha.md) |
+| 2026-12-11 | `1.0.0-rc.10` | 11 | **Prueba interna** (preparada, por subir) | Incluye la biblioteca de Google Play Billing (HU-006 entregas 1 y 2) para que Play Console deje crear el producto `premium`. **Todo sigue gratis** (D-040): la app ni se conecta a la tienda. Declara `BILLING`, `INTERNET` y `ACCESS_NETWORK_STATE` (los añade la biblioteca), por eso va solo a la prueba interna y no a la cerrada ni a producción hasta que la política lo explique. Notas en [ficha.md](ficha.md) |
