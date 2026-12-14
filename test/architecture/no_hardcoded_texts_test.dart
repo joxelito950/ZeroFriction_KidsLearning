@@ -7,7 +7,7 @@ import 'package:flutter_test/flutter_test.dart';
 ///
 /// Detecta cadenas que parecen texto para el usuario: con espacios, mayúsculas,
 /// letras acentuadas o signos de puntuación. Las claves técnicas (`farm_easy`,
-/// `memory-card-$index`) y los emojis del contenido de los juegos no cuentan.
+/// `memory-card-$index`), los nombres de --dart-define y los emojis del contenido de los juegos no cuentan.
 void main() {
   final files = [
     File('lib/main.dart'),
@@ -26,7 +26,9 @@ void main() {
     return trimmed.startsWith('import ') ||
         trimmed.startsWith('export ') ||
         trimmed.startsWith('part ') ||
-        trimmed.startsWith('//');
+        trimmed.startsWith('//') ||
+        // El nombre de un --dart-define es técnico (HU-006 R11).
+        trimmed.contains('.fromEnvironment(');
   }
 
   for (final file in files) {
