@@ -4,6 +4,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import '../../domain/entities/app_language.dart';
 import '../../domain/repositories/i_persistence_repository.dart';
 import '../../l10n/app_localizations.dart';
+import '../blocs/premium/premium_cubit.dart';
 import '../blocs/app_locale/app_locale_cubit.dart';
 import '../blocs/game_settings/game_settings_cubit.dart';
 import '../blocs/how_to_play/how_to_play_cubit.dart';
@@ -17,6 +18,7 @@ import '../widgets/parents_how_to_play_page.dart';
 import '../widgets/parents_language_section.dart';
 import '../widgets/parents_play_time_section.dart';
 import '../widgets/parents_progress_page.dart';
+import '../widgets/parents_premium_section.dart';
 import '../widgets/parents_privacy_section.dart';
 import '../widgets/parents_setting_page.dart';
 import '../widgets/parents_sound_section.dart';
@@ -57,6 +59,8 @@ class _ParentsZoneList extends StatelessWidget {
     final ParentsProgressCubit? progress = context.read<ParentsProgressCubit?>();
     final PlayTimeCubit? playTime = context.read<PlayTimeCubit?>();
     final HowToPlayCubit? howToPlay = context.read<HowToPlayCubit?>();
+    // Solo con el pago publicado (HU-006); mientras todo es gratis, no existe.
+    final PremiumCubit? premium = context.read<PremiumCubit?>();
     final String language = context.watch<AppLocaleCubit>().state.languageCode;
 
     return Scaffold(
@@ -127,6 +131,21 @@ class _ParentsZoneList extends StatelessWidget {
                     context,
                     BlocProvider<GameSettingsCubit>.value(value: games, child: const ParentsGamesPage()),
                   ).then((_) => progress?.load()),
+                ),
+              ),
+            // Premium (HU-006 R3): debajo de «Juegos», que es lo que desbloquea.
+            if (premium != null)
+              BlocBuilder<PremiumCubit, PremiumState>(
+                bloc: premium,
+                builder: (context, state) => ParentsSettingRow(
+                  key: const ValueKey<String>('parents-row-premium'),
+                  icon: Icons.workspace_premium_outlined,
+                  title: l10n.premiumTitle,
+                  summary: ParentsPremiumTexts.summary(l10n, state),
+                  onTap: () => ParentsSettingPage.open(
+                    context,
+                    BlocProvider<PremiumCubit>.value(value: premium, child: const ParentsPremiumPage()),
+                  ),
                 ),
               ),
             // Cómo juega (HU-039, HU-031): debajo de «Juegos».
