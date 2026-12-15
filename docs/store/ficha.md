@@ -107,6 +107,14 @@ In 9 languages: English, Spanish, Portuguese, German, French, Italian, Japanese,
 
 > ToddlerLogic arrives on Google Play: seven logic and attention games for children aged 2 to 5, screen-free activities to play at home, daily play time and bedtime. No ads and no data collected.
 
+**`1.0.0-rc.10` · es-419** (prueba interna):
+
+> Preparación técnica para las compras. Para los niños no cambia nada: todo sigue gratis.
+
+**`1.0.0-rc.10` · en-US** (prueba interna):
+
+> Technical groundwork for purchases. Nothing changes for the children: everything is still free.
+
 **`1.0.0-rc.9` · es-419:**
 
 > Dos juegos nuevos: Opuestos (junta cada dibujo con su contrario) y ¿Cuántos hay? (junta las cartas con la misma cantidad).
