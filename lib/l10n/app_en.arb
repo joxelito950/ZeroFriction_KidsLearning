@@ -1487,5 +1487,140 @@
         "type": "String"
       }
     }
+  },
+  "premiumTitle": "Premium",
+  "@premiumTitle": {
+    "description": "Title of the Premium row and page in the Parents' Zone (HU-006)."
+  },
+  "premiumSummaryFree": "One-time payment · {price}",
+  "@premiumSummaryFree": {
+    "description": "Summary of the Premium row without Premium. {price} is the price Google Play gives, in the phone currency.",
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "premiumSummaryFreeNoPrice": "One-time payment",
+  "@premiumSummaryFreeNoPrice": {
+    "description": "Summary of the Premium row without Premium when Google Play gives no price."
+  },
+  "premiumSummaryOwned": "Active",
+  "@premiumSummaryOwned": {
+    "description": "Summary of the Premium row when Premium was bought."
+  },
+  "premiumSummaryFounder": "Active on this phone · founder",
+  "@premiumSummaryFounder": {
+    "description": "Summary of the Premium row for a founder: someone who used the app before payments existed and keeps Premium on this phone."
+  },
+  "premiumSummaryPending": "Purchase pending",
+  "@premiumSummaryPending": {
+    "description": "Summary of the Premium row while a purchase waits for Google Play."
+  },
+  "premiumIntro": "A single payment. It includes the Premium games still to come.",
+  "@premiumIntro": {
+    "description": "First line of the Premium page: a single payment, without naming future games or saying the price will rise."
+  },
+  "premiumIncludesTitle": "It includes",
+  "@premiumIncludesTitle": {
+    "description": "Heading of the list of what Premium includes."
+  },
+  "premiumIncludesRounds": "The {from} to {to} rounds of {games}",
+  "@premiumIncludesRounds": {
+    "description": "Item: rounds {from} to {to} (round names) of the games {games} (a list of game names).",
+    "placeholders": {
+      "from": {
+        "type": "String"
+      },
+      "to": {
+        "type": "String"
+      },
+      "games": {
+        "type": "String"
+      }
+    }
+  },
+  "premiumIncludesLevel": "The hardest level of each round of {game}",
+  "@premiumIncludesLevel": {
+    "description": "Item: the hardest level of each round of the game {game}.",
+    "placeholders": {
+      "game": {
+        "type": "String"
+      }
+    }
+  },
+  "premiumIncludesFromRound": "{game} from the {round} round",
+  "@premiumIncludesFromRound": {
+    "description": "Item: the game {game} from the round {round} on.",
+    "placeholders": {
+      "game": {
+        "type": "String"
+      },
+      "round": {
+        "type": "String"
+      }
+    }
+  },
+  "premiumIncludesSetting": "«{setting}» in every game",
+  "@premiumIncludesSetting": {
+    "description": "Item: the parents' setting {setting} (its name) in every game.",
+    "placeholders": {
+      "setting": {
+        "type": "String"
+      }
+    }
+  },
+  "premiumKeepsProgress": "What your child has already won is kept: medals, stars and progress.",
+  "@premiumKeepsProgress": {
+    "description": "Calm note: what the child already won is kept when payments arrive."
+  },
+  "premiumBuy": "Unlock Premium · {price}",
+  "@premiumBuy": {
+    "description": "Button to buy Premium with its price {price}.",
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "premiumBuyNoPrice": "Unlock Premium",
+  "@premiumBuyNoPrice": {
+    "description": "Button to buy Premium when there is no price."
+  },
+  "premiumRestore": "Restore purchase",
+  "@premiumRestore": {
+    "description": "Button to restore the purchase from Google Play."
+  },
+  "premiumActive": "Premium is active. Thank you for supporting ToddlerLogic.",
+  "@premiumActive": {
+    "description": "Text when Premium was bought."
+  },
+  "premiumFounder": "You are a founder: you were using ToddlerLogic before Premium existed, so you have it free on this phone. It is lost if you delete the app's data or change phones.",
+  "@premiumFounder": {
+    "description": "Text for a founder: they used the app before payments, have Premium free on this phone, and lose it if they delete the data or change phones."
+  },
+  "premiumPending": "Purchase pending: Premium will turn on when Google Play confirms the payment.",
+  "@premiumPending": {
+    "description": "Text while a purchase waits for Google Play to confirm the payment."
+  },
+  "premiumPaymentNote": "Google Play handles the payment. The app never sees or stores your payment details.",
+  "@premiumPaymentNote": {
+    "description": "Small note: Google Play handles the payment, the app never sees payment details."
+  },
+  "premiumNoticeUnavailable": "We couldn't reach Google Play. Please try again later.",
+  "@premiumNoticeUnavailable": {
+    "description": "Friendly notice: Google Play could not be reached."
+  },
+  "premiumNoticeFailed": "The purchase didn't go through. You can try again.",
+  "@premiumNoticeFailed": {
+    "description": "Friendly notice: the purchase did not go through (not for a cancellation)."
+  },
+  "premiumNoticeRestored": "Premium restored.",
+  "@premiumNoticeRestored": {
+    "description": "Notice after «Restore purchase» found Premium."
+  },
+  "premiumNoticeNothing": "This Google account doesn't have Premium.",
+  "@premiumNoticeNothing": {
+    "description": "Notice after «Restore purchase» found nothing."
   }
 }

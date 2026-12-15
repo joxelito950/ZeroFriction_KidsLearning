@@ -20,12 +20,16 @@ Límites de Google Play: nombre ≤ 30 caracteres, descripción breve ≤ 80, de
 
 **Descripción completa:**
 
-ToddlerLogic reúne juegos de memoria y lógica pensados para los más pequeños, con animales, frutas, vehículos y mucho más.
+ToddlerLogic reúne juegos de lógica y atención pensados para los más pequeños, con animales, frutas, vehículos y mucho más.
 
-Tres juegos
+Siete juegos
 • Memoria: encontrar las parejas de cartas, de 4 a 16 cartas.
 • Sombras: llevar cada dibujo hasta la sombra con su misma forma.
 • ¿Cuál es diferente?: tocar el que no es como los demás, de formas y colores a grupos como selva o granja.
+• A su sitio: llevar cada vehículo a donde va o a lo que hace.
+• Clasificar: llevar cada cosa a su cesta, por color, por tamaño o por los dos.
+• Opuestos: juntar cada dibujo con su contrario, como el sol y la luna.
+• ¿Cuántos hay?: juntar las cartas que tienen la misma cantidad de cosas.
 
 Hecho para niños de 2 a 5 años
 • Se entiende mirando: sin textos que leer y una mano animada que enseña a jugar.
@@ -36,7 +40,9 @@ Tranquilidad para la familia
 • Sin anuncios.
 • Sin recoger datos: todo se queda en el teléfono y funciona sin internet.
 • Zona de padres protegida con un desafío para adultos.
-• Tiempo de juego diario: elige un límite y, al llegar, una pantalla de descanso tranquila.
+• Tiempo de juego diario y hora de dormir: al llegar, una pantalla de descanso tranquila.
+• Actividades sin pantallas: ideas para jugar en casa con cosas cotidianas, con una idea para cada día.
+• Su progreso: un resumen para los padres de lo que juega y cómo avanza.
 • Recomendaciones para usar los controles parentales del teléfono.
 • Desde la Zona de padres, escríbenos con un correo ya preparado: la app no envía nada por su cuenta.
 
@@ -50,12 +56,16 @@ En 9 idiomas: español, inglés, portugués, alemán, francés, italiano, japon�
 
 **Full description:**
 
-ToddlerLogic brings together memory and logic games made for little ones, with animals, fruit, vehicles and much more.
+ToddlerLogic brings together logic and attention games made for little ones, with animals, fruit, vehicles and much more.
 
-Three games
+Seven games
 • Memory: find the matching pairs of cards, from 4 to 16 cards.
 • Shadows: drag each picture onto the shadow with the same shape.
 • Odd one out: tap the one that is not like the others, from shapes and colours to groups like jungle or farm.
+• To its place: take each vehicle where it goes or to what it does.
+• Sorting: put each thing in its basket, by colour, by size or by both.
+• Opposites: match each picture with its opposite, like the sun and the moon.
+• How many?: match the cards with the same number of things.
 
 Made for children aged 2 to 5
 • Easy to understand just by looking: no text to read, and an animated hand shows how to play.
@@ -66,7 +76,9 @@ Peace of mind for families
 • No ads.
 • No data collected: everything stays on the phone and works offline.
 • Parents' Zone protected by a grown-ups-only challenge.
-• Daily play time: choose a limit and, when it is reached, a calm rest screen appears.
+• Daily play time and bedtime: when they arrive, a calm rest screen appears.
+• Screen-free activities: ideas to play at home with everyday things, with an idea for each day.
+• Their progress: a summary for parents of what the child plays and how they are doing.
 • Tips for using the phone's own parental controls.
 • From the Parents' Zone, write to us with a ready-made email: the app sends nothing by itself.
 
@@ -86,6 +98,14 @@ In 9 languages: English, Spanish, Portuguese, German, French, Italian, Japanese,
 - Capturas de Sombras y de «¿Cuál es diferente?»: faltan (hacerlas en el moto g55 con la versión `1.0.0-rc.5`, que trae las medallas nuevas y el niño en las celebraciones).
 
 ## Novedades de la versión (campo «Notas de la versión» de Play Console, máx. 500 caracteres)
+
+**`1.0.0` · es-419** (producción):
+
+> ToddlerLogic llega a Google Play: siete juegos de lógica y atención para niños de 2 a 5 años, actividades sin pantallas para jugar en casa, tiempo de juego diario y hora de dormir. Sin anuncios y sin recoger datos.
+
+**`1.0.0` · en-US** (production):
+
+> ToddlerLogic arrives on Google Play: seven logic and attention games for children aged 2 to 5, screen-free activities to play at home, daily play time and bedtime. No ads and no data collected.
 
 **`1.0.0-rc.10` · es-419** (prueba interna):
 
