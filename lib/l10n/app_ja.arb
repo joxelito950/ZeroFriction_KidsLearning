@@ -271,7 +271,7 @@
   "premiumBuyNoPrice": "プレミアムを解除",
   "premiumRestore": "購入を復元",
   "premiumActive": "プレミアムが有効です。ToddlerLogic を応援していただき、ありがとうございます。",
-  "premiumFounder": "あなたはファウンダーです。プレミアムができる前から ToddlerLogic を使っていたので、この端末では無料で使えます。アプリのデータを消したり端末を変えたりすると、なくなります。",
+  "premiumFounder": "あなたはファウンダーです。プレミアムができる前から ToddlerLogic を使っていたので、この端末では無料で使えます。この端末だけで有効です。アプリのデータを消したり、アンインストールしたり、端末を変えたりすると、なくなります。",
   "premiumPending": "購入手続き中です。Google Play が支払いを確認すると、プレミアムが有効になります。",
   "premiumPaymentNote": "お支払いは Google Play が行います。アプリがお支払い情報を見たり保存したりすることはありません。",
   "premiumNoticeUnavailable": "Google Play に接続できませんでした。あとでもう一度お試しください。",

@@ -271,7 +271,7 @@
   "premiumBuyNoPrice": "Débloquer Premium",
   "premiumRestore": "Restaurer l'achat",
   "premiumActive": "Premium est actif. Merci de soutenir ToddlerLogic.",
-  "premiumFounder": "Vous êtes fondateur : vous utilisiez ToddlerLogic avant l'arrivée de Premium, et vous l'avez gratuitement sur ce téléphone. Il se perd si vous effacez les données de l'app ou changez de téléphone.",
+  "premiumFounder": "Vous êtes fondateur : vous utilisiez ToddlerLogic avant l'arrivée de Premium, et vous l'avez gratuitement sur ce téléphone. Il ne vaut que pour ce téléphone : il se perd si vous effacez les données de l'app, la désinstallez ou changez de téléphone.",
   "premiumPending": "Achat en attente : Premium sera activé quand Google Play confirmera le paiement.",
   "premiumPaymentNote": "Le paiement est géré par Google Play. L'app ne voit ni n'enregistre vos données de paiement.",
   "premiumNoticeUnavailable": "Impossible de joindre Google Play. Réessayez plus tard.",

@@ -1595,7 +1595,7 @@
   "@premiumActive": {
     "description": "Text when Premium was bought."
   },
-  "premiumFounder": "You are a founder: you were using ToddlerLogic before Premium existed, so you have it free on this phone. It is lost if you delete the app's data or change phones.",
+  "premiumFounder": "You are a founder: you were using ToddlerLogic before Premium existed, so you have it free on this phone. It only applies to this phone: it is lost if you delete the app's data, uninstall it or change phones.",
   "@premiumFounder": {
     "description": "Text for a founder: they used the app before payments, have Premium free on this phone, and lose it if they delete the data or change phones."
   },
