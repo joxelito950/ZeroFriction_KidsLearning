@@ -1,8 +1,10 @@
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:path_provider/path_provider.dart';
 
 import 'data/activities/asset_activity_source.dart';
+import 'data/premium/fake_premium_store.dart';
 import 'data/premium/google_play_premium_store.dart';
 import 'data/local/hive_persistence_config.dart';
 import 'data/local/hive_persistence_repository.dart';
@@ -38,6 +40,9 @@ Future<HivePersistenceRepository> createRepository({required String hivePath}) a
   );
 }
 
+/// `flutter run --dart-define=PREMIUM_DEBUG=true` (HU-006 R11).
+const bool _premiumDebug = bool.fromEnvironment('PREMIUM_DEBUG');
+
 void main() async {
   // Asegura que los bindings de Flutter estén listos antes de inicializar Hive
   WidgetsFlutterBinding.ensureInitialized();
@@ -54,14 +59,18 @@ void main() async {
     systemLocales: WidgetsBinding.instance.platformDispatcher.locales,
   );
 
+  // Solo en depuración y pedido a mano (HU-006 R11): la versión con pago y una
+  // tienda falsa, para probar todo lo Premium sin pagar. `kDebugMode` es
+  // constante: en el release esto ni se compila (test de arquitectura).
+  if (kDebugMode && _premiumDebug) AccessPolicy.everythingFree = false;
+  final IPremiumStore? premiumStore = kDebugMode && _premiumDebug
+      ? FakePremiumStore()
+      // Google Play Billing solo existe con el pago publicado: mientras todo es
+      // gratis (D-040), la app ni se conecta a la tienda.
+      : (AccessPolicy.everythingFree ? null : GooglePlayPremiumStore());
+
   runApp(
-    ToddlerLogicApp(
-      repository: repository,
-      locale: locale,
-      // Google Play Billing solo existe con el pago publicado (HU-006): mientras
-      // todo es gratis (D-040), la app ni se conecta a la tienda.
-      premiumStore: AccessPolicy.everythingFree ? null : GooglePlayPremiumStore(),
-    ),
+    ToddlerLogicApp(repository: repository, locale: locale, premiumStore: premiumStore),
   );
 }
 
