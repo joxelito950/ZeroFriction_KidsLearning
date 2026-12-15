@@ -41,8 +41,12 @@ void main() {
     expect(emails, {'toddler.logic.app@outlook.com'});
   });
 
+  test('the policy exists in the 9 languages of the app', () {
+    expect(privacyPolicyLanguages, unorderedEquals(['es', 'en', 'pt', 'de', 'fr', 'it', 'ja', 'ko', 'ar']));
+  });
+
   test('a language without its own policy falls back to English', () {
-    expect(privacyPolicyAsset('fr'), privacyPolicyAsset('en'));
+    expect(privacyPolicyAsset('nl'), privacyPolicyAsset('en'));
   });
 
   test('GitHub Pages publishes only the privacy policy (P4)', () {

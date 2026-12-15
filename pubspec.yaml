@@ -2,7 +2,7 @@ name: toddler_logic
 description: Local-first cognitive development app for toddlers.
 publish_to: 'none'
 
-version: 1.0.0-rc.10+11
+version: 1.0.0+12
 
 environment:
   sdk: '>=3.3.0 <4.0.0'
@@ -52,3 +52,10 @@ flutter:
     - assets/activities/
     - docs/privacy/es.md
     - docs/privacy/en.md
+    - docs/privacy/pt.md
+    - docs/privacy/de.md
+    - docs/privacy/fr.md
+    - docs/privacy/it.md
+    - docs/privacy/ja.md
+    - docs/privacy/ko.md
+    - docs/privacy/ar.md
