@@ -3,6 +3,7 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mocktail/mocktail.dart';
 import 'package:toddler_logic/data/premium/fake_premium_store.dart';
+import 'package:toddler_logic/data/premium/offline_premium_store.dart';
 import 'package:toddler_logic/domain/entities/user_profile.dart';
 import 'package:toddler_logic/domain/premium/premium_store.dart';
 import 'package:toddler_logic/l10n/app_localizations.dart';
@@ -109,6 +110,22 @@ void main() {
     expect(find.text(l10n.premiumFounder), findsOneWidget);
     expect(find.byKey(const ValueKey<String>('premium-buy')), findsNothing);
     expect(find.byKey(const ValueKey<String>('premium-restore')), findsNothing);
+    expect(find.text(l10n.premiumPaymentNote), findsNothing);
+  });
+
+  testWidgets('with Premium, the page still says what it includes (its legend)', (tester) async {
+    profile = const UserProfile(isPremium: false, isSoundEnabled: true, founder: true);
+    await pumpPage(tester);
+    expect(find.text(l10n.premiumIncludesTitle), findsOneWidget);
+    for (final String item in ParentsPremiumTexts.includes(l10n)) {
+      expect(find.text(item), findsOneWidget);
+    }
+    expect(find.text(l10n.premiumIntro), findsNothing, reason: 'no invitation to buy');
+  });
+
+  testWidgets('the founder legend says it only applies to this phone (es)', (tester) async {
+    final AppLocalizations es = lookupAppLocalizations(const Locale('es'));
+    expect(es.premiumFounder, allOf(contains('este teléfono'), contains('desinstalas'), contains('cambias de teléfono')));
   });
 
   test('row summary: price, active, founder and pending', () {
@@ -129,7 +146,27 @@ void main() {
   });
 
   group('the row in the Parents\' Zone', () {
-    testWidgets('while everything is free there is no Premium row', (tester) async {
+    testWidgets('while everything is free, a founder sees the row and the page, without Google Play', (tester) async {
+      profile = const UserProfile(isPremium: false, isSoundEnabled: true, founder: true);
+      final PremiumCubit cubit = PremiumCubit(repository: repository, store: const OfflinePremiumStore());
+      addTearDown(cubit.close);
+      await cubit.start();
+      await pumpSettingPage(
+        tester,
+        BlocProvider<PremiumCubit>.value(value: cubit, child: const ParentsZoneScreen()),
+        repository: repository,
+      );
+      final Finder row = find.byKey(const ValueKey<String>('parents-row-premium'));
+      await tester.scrollUntilVisible(row, 200);
+      expect(find.descendant(of: row, matching: find.text(l10n.premiumSummaryFounder)), findsOneWidget);
+      await tester.tap(row);
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 400));
+      expect(find.byKey(const ValueKey<String>('premium-founder')), findsOneWidget);
+      expect(find.byKey(const ValueKey<String>('premium-buy')), findsNothing);
+    });
+
+    testWidgets('without a Premium cubit (tests only) there is no Premium row', (tester) async {
       await pumpSettingPage(tester, const ParentsZoneScreen(), repository: repository);
       expect(find.byKey(const ValueKey<String>('parents-row-premium')), findsNothing);
     });

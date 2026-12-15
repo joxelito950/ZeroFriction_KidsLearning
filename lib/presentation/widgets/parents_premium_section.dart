@@ -83,6 +83,7 @@ class _PremiumBody extends StatelessWidget {
       PremiumNotice.nothingToRestore => l10n.premiumNoticeNothing,
     };
     final bool founder = state.source == PremiumSource.founder;
+    final bool owned = state.status == PremiumStatus.owned;
 
     return Card(
       key: const ValueKey<String>('parents-premium'),
@@ -91,31 +92,45 @@ class _PremiumBody extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            if (state.status == PremiumStatus.owned)
-              Text(
-                founder ? l10n.premiumFounder : l10n.premiumActive,
-                key: ValueKey<String>(founder ? 'premium-founder' : 'premium-active'),
-                style: theme.textTheme.bodyLarge,
-              )
-            else ...[
-              Text(l10n.premiumIntro, style: theme.textTheme.bodyLarge),
-              const SizedBox(height: 12),
-              Text(l10n.premiumIncludesTitle, style: theme.textTheme.titleSmall?.copyWith(fontWeight: FontWeight.bold)),
-              const SizedBox(height: 4),
-              for (final String item in ParentsPremiumTexts.includes(l10n))
-                Padding(
-                  padding: const EdgeInsets.symmetric(vertical: 2),
-                  child: Row(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      const Padding(
-                        padding: EdgeInsetsDirectional.only(end: 8, top: 2),
-                        child: Icon(Icons.check_rounded, size: 18, color: AppPalette.petrolBlue),
-                      ),
-                      Expanded(child: Text(item, style: theme.textTheme.bodyMedium)),
-                    ],
+            // Con Premium, qué es y por qué se tiene; sin él, la invitación.
+            if (owned)
+              Row(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  const Padding(
+                    padding: EdgeInsetsDirectional.only(end: 8),
+                    child: Icon(Icons.workspace_premium_rounded, color: AppPalette.petrolBlue),
                   ),
+                  Expanded(
+                    child: Text(
+                      founder ? l10n.premiumFounder : l10n.premiumActive,
+                      key: ValueKey<String>(founder ? 'premium-founder' : 'premium-active'),
+                      style: theme.textTheme.bodyLarge,
+                    ),
+                  ),
+                ],
+              )
+            else
+              Text(l10n.premiumIntro, style: theme.textTheme.bodyLarge),
+            // Lo que incluye, también para quien ya lo tiene (su leyenda).
+            const SizedBox(height: 12),
+            Text(l10n.premiumIncludesTitle, style: theme.textTheme.titleSmall?.copyWith(fontWeight: FontWeight.bold)),
+            const SizedBox(height: 4),
+            for (final String item in ParentsPremiumTexts.includes(l10n))
+              Padding(
+                padding: const EdgeInsets.symmetric(vertical: 2),
+                child: Row(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    const Padding(
+                      padding: EdgeInsetsDirectional.only(end: 8, top: 2),
+                      child: Icon(Icons.check_rounded, size: 18, color: AppPalette.petrolBlue),
+                    ),
+                    Expanded(child: Text(item, style: theme.textTheme.bodyMedium)),
+                  ],
                 ),
+              ),
+            if (!owned) ...[
               const SizedBox(height: 8),
               Text(l10n.premiumKeepsProgress, style: theme.textTheme.bodyMedium),
               const SizedBox(height: 16),

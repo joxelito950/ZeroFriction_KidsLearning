@@ -233,3 +233,12 @@ Mientras dure la prueba cerrada y hasta desarrollar esta historia, **todo lo Pre
 - **Interruptor de depuración (R11):** `flutter run --dart-define=PREMIUM_DEBUG=true` apaga «todo gratis» y usa la tienda falsa, solo en *debug* (`kDebugMode`). Un test de arquitectura exige que la tienda falsa solo aparezca en `main.dart` junto a `kDebugMode`. La regla de textos fijos admite los nombres de `--dart-define`.
 - **Borradores** de la política de privacidad (es y en), la ficha, la nota para el revisor, el formulario de seguridad de los datos y el IARC en [docs/store/pago.md](../store/pago.md). **No se publican** hasta la versión que apague «todo gratis»: la política de la app y de GitHub Pages sigue diciendo «sin internet», que es verdad en las versiones gratis.
 - **Sigue:** la entrega 4, la prueba real con probadores de licencias cuando exista el producto `premium` en Play Console (subir la `rc.10` a la prueba interna, crear el producto, añadir probadores) y, después, la versión que publique el pago (orden en [pago.md §4](../store/pago.md)).
+
+### 15.4 La sección «Premium» se ve ya, con todo gratis (2026-12-15, `feature/hu-006-3b-founder-section`)
+
+Pedido del dueño: que la sección exista desde ahora y diga a cada adulto si es fundador.
+
+- **Mientras todo es gratis (D-040), `main.dart` usa `OfflinePremiumStore`:** no se conecta a Google Play ni a nada (sin precio, «¿tiene la compra?» = sin respuesta, nada que comprar). Así el `PremiumCubit` existe y la fila «Premium» aparece en la Zona de Padres sin tocar Google Play Billing.
+- **Todos son fundadores** mientras todo es gratis (§15): la fila dice «Activo en este teléfono · fundador» y la página, el agradecimiento con su leyenda: **solo vale en este teléfono; se pierde al borrar los datos de la app, desinstalarla o cambiar de teléfono** (texto ampliado en los 9 idiomas). Sin botones de comprar ni de restaurar.
+- **La página muestra qué incluye Premium también a quien ya lo tiene** (antes solo a quien no lo tenía), sin la invitación a comprar.
+- Con el pago publicado no cambia nada: `GooglePlayPremiumStore`, botón con el precio y «Restaurar compra» para quien no es fundador.
