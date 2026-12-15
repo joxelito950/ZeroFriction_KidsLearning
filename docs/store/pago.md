@@ -6,6 +6,8 @@ Por qué cambian: la biblioteca de Google Play Billing añade `BILLING`, `INTERN
 
 ## 1. Política de privacidad
 
+> **2026-12-15:** la `1.0.0` ya publica una versión intermedia de la política (en los 9 idiomas): explica los tres permisos, que la app aún no los usa y quiénes son los fundadores. Al publicar el pago, partir de esa versión y aplicar los cambios de abajo (resumen, compras), traducidos a los 9 idiomas.
+
 Fecha nueva en «Última actualización». Cambios sección por sección (lo que no aparece queda igual).
 
 ### Español
