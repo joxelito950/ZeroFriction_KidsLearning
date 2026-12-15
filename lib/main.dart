@@ -6,6 +6,7 @@ import 'package:path_provider/path_provider.dart';
 import 'data/activities/asset_activity_source.dart';
 import 'data/premium/fake_premium_store.dart';
 import 'data/premium/google_play_premium_store.dart';
+import 'data/premium/offline_premium_store.dart';
 import 'data/local/hive_persistence_config.dart';
 import 'data/local/hive_persistence_repository.dart';
 import 'data/platform/audioplayers_sound_effects.dart';
@@ -63,11 +64,12 @@ void main() async {
   // tienda falsa, para probar todo lo Premium sin pagar. `kDebugMode` es
   // constante: en el release esto ni se compila (test de arquitectura).
   if (kDebugMode && _premiumDebug) AccessPolicy.everythingFree = false;
-  final IPremiumStore? premiumStore = kDebugMode && _premiumDebug
+  final IPremiumStore premiumStore = kDebugMode && _premiumDebug
       ? FakePremiumStore()
       // Google Play Billing solo existe con el pago publicado: mientras todo es
-      // gratis (D-040), la app ni se conecta a la tienda.
-      : (AccessPolicy.everythingFree ? null : GooglePlayPremiumStore());
+      // gratis (D-040), la app ni se conecta a la tienda, pero la Zona de
+      // Padres ya muestra «Premium» a los fundadores.
+      : (AccessPolicy.everythingFree ? const OfflinePremiumStore() : GooglePlayPremiumStore());
 
   runApp(
     ToddlerLogicApp(repository: repository, locale: locale, premiumStore: premiumStore),
@@ -84,7 +86,8 @@ class ToddlerLogicApp extends StatefulWidget {
   /// Reloj del tiempo de juego diario; inyectable para tests (HU-009).
   final DateTime Function()? now;
 
-  /// La tienda de Premium (HU-006), o `null` mientras todo es gratis (D-040).
+  /// La tienda de Premium (HU-006): sin conexión mientras todo es gratis (D-040).
+  /// `null` solo en tests que no tratan de Premium.
   final IPremiumStore? premiumStore;
 
   const ToddlerLogicApp({

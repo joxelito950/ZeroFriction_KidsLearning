@@ -253,11 +253,13 @@ void main() {
           findsOneWidget);
     });
 
-    testWidgets('falls back to the English policy for a language without its own (P7)', (tester) async {
+    testWidgets('shows the policy in each language of the app, e.g. French (P7, 1.0.0)', (tester) async {
       final Finder policy = await openPrivacy(tester, locale: const Locale('fr'));
 
       expect(find.text('Confidentialité'), findsOneWidget);
-      expect(find.descendant(of: policy, matching: find.text('ToddlerLogic Privacy Policy', skipOffstage: false)),
+      expect(
+          find.descendant(
+              of: policy, matching: find.text('Politique de confidentialité de ToddlerLogic', skipOffstage: false)),
           findsOneWidget);
     });
   });

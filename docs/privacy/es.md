@@ -1,13 +1,13 @@
 # Política de privacidad de ToddlerLogic
 
-Última actualización: 10 de noviembre de 2026
+Última actualización: 15 de diciembre de 2026
 
-ToddlerLogic es una app de juegos para niños pequeños. Está pensada para que la use un niño acompañado de un adulto, sin cuentas, sin anuncios y sin conexión a internet.
+ToddlerLogic es una app de juegos para niños pequeños. Está pensada para que la use un niño acompañado de un adulto, sin cuentas y sin anuncios. Los juegos funcionan sin conexión a internet.
 
 ## Resumen
 
 - ToddlerLogic **no recoge, no envía y no comparte ningún dato**, ni del niño ni del adulto.
-- La app no se conecta a internet: no tiene permiso para hacerlo.
+- La app no se conecta a internet. Incluye la biblioteca de pagos de Google Play, preparada para un futuro pago único, pero mientras la app sea gratuita no la usa.
 - No hay anuncios, analítica, registro de errores remoto ni servicios de terceros.
 - Lo poco que la app recuerda se guarda solo en este teléfono.
 
@@ -17,7 +17,7 @@ Para que el juego continúe donde se dejó, la app guarda en el almacenamiento p
 
 - El nivel alcanzado en cada juego, las estrellas, las medallas y la fecha de la última partida.
 - Los ajustes de la Zona de Padres: el idioma y el sonido.
-- Si la versión Premium está desbloqueada (para cuando exista el pago).
+- Si Premium está activo en este teléfono, y si lo está por ser fundador (haber usado la app antes de que exista el pago).
 
 No se guardan nombres, fotos, voz, ubicación, contactos ni identificadores del dispositivo o publicitarios.
 
@@ -29,7 +29,9 @@ No se guardan nombres, fotos, voz, ubicación, contactos ni identificadores del 
 
 ## Permisos
 
-La app no pide ningún permiso: no accede a la cámara, el micrófono, la ubicación, los contactos, los archivos ni a internet.
+La app no pide ningún permiso al usuario: no accede a la cámara, el micrófono, la ubicación, los contactos ni los archivos.
+
+Incluye tres permisos que Android concede sin preguntar y que añade la biblioteca de pagos de Google Play: el de facturación de Google Play, el de acceso a internet y el de consultar si hay conexión. Hoy la app no los usa: solo servirán para el futuro pago único de Premium.
 
 ## Niños
 
@@ -39,7 +41,11 @@ Los ajustes de la app están en la Zona de Padres, protegida por un desafío par
 
 ## Compras
 
-Por ahora la app es gratuita y no tiene compras. Si en el futuro se añade un pago único a través de Google Play, el pago lo gestionará Google Play y esta política se actualizará antes de publicarlo.
+Por ahora todo es gratis y no hay compras.
+
+Quien usa la app antes de que llegue el pago es **fundador**: conserva Premium en este teléfono sin pagar. Es solo para este teléfono: se pierde al borrar los datos de la app, desinstalarla o cambiar de teléfono, porque la app no hace copias de seguridad.
+
+Cuando se añada el pago único de Premium, lo gestionará Google Play y esta política se actualizará antes de publicarlo.
 
 ## Comentarios
 

@@ -1,13 +1,13 @@
 # ToddlerLogic Privacy Policy
 
-Last updated: November 10, 2026
+Last updated: December 15, 2026
 
-ToddlerLogic is a game app for young children. It is designed to be used by a child together with an adult, with no accounts, no ads and no internet connection.
+ToddlerLogic is a game app for young children. It is designed to be used by a child together with an adult, with no accounts and no ads. The games work without an internet connection.
 
 ## Summary
 
 - ToddlerLogic **does not collect, send or share any data**, neither the child's nor the adult's.
-- The app does not connect to the internet: it has no permission to do so.
+- The app does not connect to the internet. It includes the Google Play payments library, ready for a future one-time payment, but while the app is free it does not use it.
 - There are no ads, analytics, remote crash reporting or third-party services.
 - The little the app remembers is stored only on this phone.
 
@@ -17,7 +17,7 @@ So that the game continues where it was left, the app stores in the phone's priv
 
 - The level reached in each game, the stars, the badges and the date of the last game.
 - The Parents' Zone settings: language and sound.
-- Whether the Premium version is unlocked (for when payment exists).
+- Whether Premium is active on this phone, and whether that is because you are a founder (you used the app before the payment existed).
 
 No names, photos, voice, location, contacts or device or advertising identifiers are stored.
 
@@ -29,7 +29,9 @@ No names, photos, voice, location, contacts or device or advertising identifiers
 
 ## Permissions
 
-The app does not ask for any permission: it does not access the camera, microphone, location, contacts, files or the internet.
+The app does not ask the user for any permission: it does not access the camera, microphone, location, contacts or files.
+
+It includes three permissions that Android grants without asking and that the Google Play payments library adds: Google Play billing, internet access and checking whether there is a connection. Today the app does not use them: they are only for the future one-time Premium payment.
 
 ## Children
 
@@ -39,7 +41,11 @@ The app settings are in the Parents' Zone, protected by an adult challenge.
 
 ## Purchases
 
-For now the app is free and has no purchases. If a one-time payment through Google Play is added in the future, Google Play will handle the payment and this policy will be updated before it is released.
+For now everything is free and there are no purchases.
+
+Anyone who uses the app before the payment arrives is a **founder**: they keep Premium on this phone without paying. It only applies to this phone: it is lost when you clear the app's data, uninstall it or change phones, because the app makes no backups.
+
+When the one-time Premium payment is added, Google Play will handle it and this policy will be updated before it is released.
 
 ## Feedback
 
