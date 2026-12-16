@@ -317,3 +317,15 @@ Decidido por el dueño: llegar a **1000 actividades** con materiales y tiempos v
   - palabras de material por región: «scotch» y «doudou» (francés), «nastro di carta» (italiano), «Malerkrepp» (alemán), «fita crepe» y «canetinha» (portugués de Brasil), «マスキングテープ» (japonés), «شريط لاصق ورقي» (árabe);
   - el título de «¿Cuál no es igual?» se cambió en italiano, portugués y árabe para no repetir el nombre del juego;
   - en italiano y árabe el niño va en masculino genérico; en portugués, «a criança».
+
+### 13.6 Entrega 4 (2026-12-16, rama `feature/hu-047-4-batch-100`): 100 actividades
+
+- **76 actividades nuevas, 100 en total**, en los 9 idiomas: 17 de buscar, clasificar, movimiento y arte, y 16 de lenguaje y rutina. Cada una lleva su advertencia y tres recomendadas elegidas a mano.
+- **Más variedad** (`tool/activities_report.dart`): por edad mínima, 43 desde los 2 años, 28 desde los 3, 17 desde los 4 y 12 desde los 5 (antes ninguna desde los 4); por tiempo, 16 de 20 a 30 minutos (antes ninguna de más de 15). Por espacios: cocina, baño, dormitorio, balcón y patio.
+- **Sin repetir:** dos actividades nuevas eran casi iguales a otras de la tanda (emparejar tapas y guardar la compra) y se sustituyeron por «Recoger después del baño» y «La lista de la compra dibujada».
+- **Seguridad, revisada a mano en las de más cuidado:** la linterna la sostiene siempre el adulto, el agua es poca y vigilada, la máscara se sostiene con un mango (nada al cuello), las tizas son gruesas y con el adulto al lado, y para patinar con platos de cartón solo se usa la alfombra. El cepillado de dientes cita la cantidad de pasta «del tamaño de un grano de arroz» solo en su advertencia, como permite el test.
+- **Tres sugerencias de búsqueda nuevas** en cada idioma: «papel», «en la cocina» y «por la mañana». Cada sugerencia encuentra al menos 9 actividades.
+- **Variante «Otra forma:»:** aparece por primera vez (lanzar calcetines a la cesta) y cada idioma tiene su versión.
+- **Juegos de palabras adaptados, no traducidos:** las rimas y los primeros sonidos usan ejemplos propios de cada idioma (gato/pato, Maus/Haus, ねこ/たこ, 강아지/송아지, باب/كتاب).
+- **Carga de los textos:** cada idioma pesa ya más de 50 KB y `loadString` decodificaba los archivos en otro isolate. Ahora se leen los bytes y se decodifican directamente; son unos 900 KB más de texto en la app (TD-012).
+- **Para la revisión nativa (TD-011):** «Himmel und Hölle» (alemán; en algunas regiones «Hüpfekästchen»), «guanciali» frente a «cuscini» (italiano), «vendinha» y «quintal» (portugués), «marchande» (francés), «洗面所で» para el baño (japonés), «베란다» para el balcón (coreano) y el masculino genérico en árabe.
