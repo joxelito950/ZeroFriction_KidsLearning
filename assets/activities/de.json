@@ -68,6 +68,228 @@
       "safety": "Nehmen Sie nur Dinge aus Plastik, Holz oder Stoff, die nicht zerbrechen und größer als der Mund Ihres Kindes sind.",
       "tags": ["aufmerksamkeit", "küche", "löffel", "becher", "leise", "am tisch"]
     },
+    "search-pot-shuffle": {
+      "title": "Unter welchem Topf?",
+      "goal": "Einem Gegenstand mit den Augen folgen und sich merken, wo er hingekommen ist.",
+      "materials": ["3 kleine Töpfe oder Plastikdosen, durch die man nicht hindurchsehen kann", "Ein Spielzeug, das größer als der Mund Ihres Kindes ist und darunter passt (ein Spielzeugauto, ein kleines Kuscheltier)"],
+      "steps": [
+        "Stellen Sie die drei Töpfe umgedreht nebeneinander auf den Boden.",
+        "Zeigen Sie Ihrem Kind das Spielzeug und verstecken Sie es vor seinen Augen unter einem Topf.",
+        "Fragen Sie: „Wo ist es?“ und lassen Sie es den Topf anheben.",
+        "Wenn es das Spielzeug findet, verstecken Sie es unter einem anderen Topf und spielen Sie noch einmal."
+      ],
+      "variants": [
+        "Leichter: Fangen Sie mit nur zwei Töpfen an.",
+        "Schwerer: Tauschen Sie die Töpfe langsam aus, bevor es nachschaut."
+      ],
+      "safety": "Nehmen Sie leichte Töpfe ohne Glasdeckel und ein Spielzeug, das größer als der Mund Ihres Kindes ist.",
+      "tags": ["töpfe", "küche", "in der küche", "verstecken", "autos", "gedächtnis", "schnell"]
+    },
+    "search-peekaboo-curtain": {
+      "title": "Kuckuck, wo bin ich?",
+      "goal": "Eine vertraute Person suchen, indem es der Stimme folgt, und sich über das Wiederfinden freuen.",
+      "materials": ["Ein langer Vorhang, eine offene Tür oder die Rückseite des Sofas"],
+      "steps": [
+        "Sagen Sie: „Ich verstecke mich jetzt“ und stellen Sie sich hinter einen Vorhang, sodass Ihre Füße herausschauen.",
+        "Rufen Sie leise seinen Namen, damit es Ihrer Stimme folgen kann.",
+        "Wenn es Sie findet, kommen Sie mit einem ruhigen „Kuckuck“ und einer Umarmung heraus.",
+        "Tauschen Sie die Rollen: Jetzt versteckt es sich, und Sie suchen es und sprechen dabei laut."
+      ],
+      "variants": [
+        "Leichter: Halten Sie sich vor seinen Augen nur ein Handtuch vor das Gesicht.",
+        "Schwerer: Verstecken Sie sich leise, sodass es Sie sucht, ohne Ihre Stimme zu hören."
+      ],
+      "safety": "Verstecken Sie sich nur im selben Zimmer und bringen Sie vorher die Schnüre von Vorhängen und Jalousien außer Reichweite.",
+      "tags": ["verstecken", "ohne material", "handtuch", "mit geschwistern", "schnell", "am morgen"]
+    },
+    "search-paper-stars": {
+      "title": "Versteckte Sterne",
+      "goal": "Ein Zimmer aufmerksam erkunden und einsammeln, was es findet.",
+      "materials": ["5 oder 6 Sterne oder Kreise aus Karton, so groß wie Ihre Hand", "Malerkrepp", "Ein Karton oder ein Korb"],
+      "steps": [
+        "Schneiden Sie die Formen selbst aus und kleben Sie sie an niedrige Stellen: an ein Stuhlbein, die Tür, das Sofa.",
+        "Zeigen Sie Ihrem Kind eine und sagen Sie: „Es sind noch mehr versteckt, komm, wir suchen sie.“",
+        "Wenn es eine findet, helfen Sie ihm, sie abzulösen und in den Karton zu legen.",
+        "Zählen Sie am Ende gemeinsam die gefundenen Sterne."
+      ],
+      "variants": [
+        "Leichter: Kleben Sie alle auf Augenhöhe Ihres Kindes an die Wand.",
+        "Schwerer: Nehmen Sie zwei Farben und bitten Sie nur um die Sterne einer Farbe."
+      ],
+      "safety": "Schneiden Sie die Formen außerhalb seiner Reichweite aus und lassen Sie es weder Papier noch Klebebandstücke in den Mund nehmen.",
+      "tags": ["papier", "klebeband", "kartons", "formen", "zählen", "regentag"]
+    },
+    "search-torch-pictures": {
+      "title": "Bilder im Dunkeln",
+      "goal": "Mit den Augen suchen und benennen, was auftaucht, in einem ruhigen Moment vor dem Schlafen.",
+      "materials": ["Eine Taschenlampe (hält der Erwachsene)", "4 oder 5 Blätter mit großen, einfachen Bildern (eine Sonne, eine Katze, ein Haus)", "Malerkrepp"],
+      "steps": [
+        "Kleben Sie die Bilder in verschiedenen Höhen an die Wände des Kinderzimmers.",
+        "Dimmen Sie das Licht und setzen Sie sich gemeinsam aufs Bett oder auf den Boden.",
+        "Bewegen Sie das Licht langsam über die Wand und halten Sie an, wenn ein Bild auftaucht: „Was ist das?“",
+        "Lassen Sie Ihr Kind sagen, wohin Sie das Licht bewegen sollen, um das nächste zu finden."
+      ],
+      "variants": [
+        "Leichter: Lassen Sie ein schwaches Licht an und nehmen Sie nur zwei Bilder.",
+        "Schwerer: Nennen Sie ein Bild und lassen Sie sich von ihm mit Worten dorthin führen („nach oben“, „zur Tür“)."
+      ],
+      "safety": "Die Taschenlampe halten immer Sie und räumen sie danach weg: Lassen Sie Ihr Kind nicht damit oder mit dem Batteriefach spielen.",
+      "tags": ["taschenlampe", "papier", "tiere", "dunkel", "vor dem schlafen", "leise", "ruhig"]
+    },
+    "search-patio-spy": {
+      "title": "Was siehst du vom Balkon aus?",
+      "goal": "In Ruhe beobachten, was draußen passiert, und es benennen.",
+      "materials": ["Ein Balkon, eine Terrasse oder ein Fenster zur Straße", "Ein Kissen zum Sitzen"],
+      "steps": [
+        "Setzen Sie sich gemeinsam auf den Balkon, auf die Terrasse oder ans Fenster.",
+        "Sagen Sie ihm, wonach es suchen soll, immer nur eine Sache: „Siehst du einen Vogel? Und eine Blume?“",
+        "Wenn es darauf zeigt, benennen Sie es gemeinsam und sagen Sie, wie es ist: groß, rot, es bewegt sich.",
+        "Tauschen Sie die Rollen: Lassen Sie es Ihnen sagen, wonach Sie suchen sollen."
+      ],
+      "variants": [
+        "Leichter: Suchen Sie nur Dinge, die sich bewegen, wie Autos, Hunde oder Vögel.",
+        "Schwerer: Suchen Sie nach Farben oder Formen: „etwas Rundes“, „etwas Grünes“."
+      ],
+      "safety": "Bleiben Sie die ganze Zeit neben Ihrem Kind und achten Sie darauf, dass es nicht auf das Geländer klettern oder Pflanzen abreißen und in den Mund stecken kann.",
+      "tags": ["draußen", "tiere", "autos", "farben", "wörter", "am morgen", "ruhig"]
+    },
+    "search-shape-hunt": {
+      "title": "Formenjagd zu Hause",
+      "goal": "Kreise, Quadrate und Dreiecke in Alltagsdingen erkennen.",
+      "materials": ["Ein Blatt mit einem großen Kreis, Quadrat und Dreieck, mit Filzstift gemalt", "Dinge aus der Wohnung (Plastikteller, Topfdeckel, Kartons, Kissen)"],
+      "steps": [
+        "Malen Sie die drei Formen auf das Blatt und benennen Sie sie mit Ihrem Kind.",
+        "Zeigen Sie auf den Kreis und fragen Sie: „Was in der Wohnung ist rund wie das hier?“",
+        "Suchen Sie es gemeinsam und legen Sie es neben das Blatt: einen Teller, einen Deckel, eine Uhr.",
+        "Machen Sie mit dem Quadrat und danach mit dem Dreieck weiter."
+      ],
+      "variants": [
+        "Leichter: Suchen Sie nur runde Dinge.",
+        "Schwerer: Suchen Sie Formen in großen Dingen, wie dem Fenster, der Tür oder den Bodenfliesen."
+      ],
+      "safety": "Suchen Sie nur auf seiner Höhe und stellen Sie Teller aus Glas oder Porzellan vorher außer Reichweite.",
+      "tags": ["formen", "papier", "teller", "kartons", "kissen", "zu hause"]
+    },
+    "search-lost-sock": {
+      "title": "Die verlorene Socke",
+      "goal": "Gezielt nach einer bestimmten Sache suchen und sie an Farbe oder Muster erkennen.",
+      "materials": ["4 oder 5 Paar saubere Socken in verschiedenen Farben oder Mustern", "Ein Korb"],
+      "steps": [
+        "Trennen Sie die Paare und legen Sie von jedem eine Socke in den Korb.",
+        "Verstecken Sie die anderen im Zimmer an niedrigen Stellen, sodass ein Stück herausschaut.",
+        "Geben Sie Ihrem Kind eine Socke aus dem Korb und sagen Sie: „Ihre Partnerin ist verloren gegangen, suchen wir sie?“",
+        "Wenn es sie findet, legen Sie beide zusammen und falten Sie das Paar, bevor Sie die nächste suchen."
+      ],
+      "variants": [
+        "Leichter: Lassen Sie die versteckten Socken gut sichtbar liegen, ohne sie zuzudecken.",
+        "Schwerer: Nehmen Sie ähnliche Socken, die sich nur in einem Detail unterscheiden."
+      ],
+      "safety": "Verstecken Sie die Socken nur an niedrigen, offenen Stellen, nie in Schubladen oder hinter Möbeln, die umkippen könnten.",
+      "tags": ["socken", "kleidung", "paare", "verstecken", "körbe", "leise"]
+    },
+    "search-hide-and-seek": {
+      "title": "Verstecken zu Hause",
+      "goal": "Abwarten, zählen und mit Plan suchen, während Sie gemeinsam Verstecken spielen.",
+      "materials": ["Nichts, nur zwei oder drei aufgeräumte Zimmer"],
+      "steps": [
+        "Legen Sie vorher fest, in welchen Zimmern man sich verstecken darf und in welchen nicht.",
+        "Halten Sie sich die Augen zu und zählen Sie langsam und laut bis zehn, während es sich versteckt.",
+        "Suchen Sie es und sagen Sie laut, wo Sie nachschauen: „Ist es vielleicht hinter dem Vorhang?“",
+        "Tauschen Sie die Rollen: Verstecken Sie sich an einer leichten Stelle und lassen Sie sich finden."
+      ],
+      "variants": [
+        "Leichter: Spielen Sie nur in einem Zimmer und lassen Sie einen Ärmel oder einen Fuß herausschauen.",
+        "Schwerer: Verstecken Sie zusätzlich ein Kuscheltier, das danach gefunden werden muss."
+      ],
+      "safety": "Schließen Sie vorher gefährliche Verstecke aus: Kleiderschränke, Waschmaschinen, Truhen, Kisten, die zufallen, und alles, was hoch liegt.",
+      "tags": ["verstecken", "ohne material", "mit geschwistern", "bewegung", "zählen", "regentag"]
+    },
+    "search-what-changed": {
+      "title": "Was fehlt?",
+      "goal": "Gedächtnis und Aufmerksamkeit üben, indem es bemerkt, was nicht mehr da ist.",
+      "materials": ["5 oder 6 Haushaltsgegenstände auf einem Geschirrtuch (ein Plastikbecher, ein Holzlöffel, eine Socke, ein Kuscheltier)"],
+      "steps": [
+        "Legen Sie die Gegenstände auf das Geschirrtuch und benennen Sie sie gemeinsam einen nach dem anderen.",
+        "Bitten Sie Ihr Kind, sich die Augen zuzuhalten, und nehmen Sie einen weg.",
+        "Lassen Sie es schauen und sagen, welcher fehlt; wenn es schwer ist, geben Sie einen Hinweis: „Er war aus Holz.“",
+        "Legen Sie ihn zurück und spielen Sie mit einem anderen Gegenstand noch einmal."
+      ],
+      "variants": [
+        "Leichter: Fangen Sie mit nur drei Gegenständen an.",
+        "Schwerer: Nehmen Sie keinen weg, sondern vertauschen Sie zwei, und lassen Sie es herausfinden, welche."
+      ],
+      "safety": "Nehmen Sie große Gegenstände ohne lose Teile und lassen Sie alles aus Glas weg.",
+      "tags": ["gedächtnis", "aufmerksamkeit", "löffel", "becher", "kuscheltiere", "am tisch", "leise"]
+    },
+    "search-count-and-bring": {
+      "title": "Bring mir drei Löffel",
+      "goal": "Echte Dinge zählen, während es Gegenstände in der Wohnung sucht und herbeiträgt.",
+      "materials": ["Ein Korb oder ein Karton", "Dinge, die Sie mehrfach zu Hause haben (Holzlöffel, Socken, Kissen, Plastikbecher)"],
+      "steps": [
+        "Setzen Sie sich mit dem leeren Korb hin und nennen Sie eine Zahl und eine Sache: „Bring mir zwei Socken.“",
+        "Wenn es zurückkommt, zählen Sie gemeinsam, was es gebracht hat, und berühren Sie dabei jedes Ding.",
+        "Wenn es mehr oder weniger gebracht hat, zählen Sie noch einmal langsam, ohne es eilig zu verbessern.",
+        "Machen Sie mit anderen Zahlen und Gegenständen weiter, bis der Korb voll ist."
+      ],
+      "variants": [
+        "Leichter: Nehmen Sie nur die Zahlen 1 und 2.",
+        "Schwerer: Bitten Sie um zwei Dinge auf einmal: „drei Löffel und ein Kissen“."
+      ],
+      "safety": "Bitten Sie nur um Dinge auf seiner Höhe und lassen Sie alles aus Glas oder Schwere weg.",
+      "tags": ["zählen", "körbe", "löffel", "socken", "kissen", "bewegung"]
+    },
+    "search-drawn-map": {
+      "title": "Schatzkarte",
+      "goal": "Eine einfache Zeichnung der Wohnung verstehen und damit etwas finden.",
+      "materials": ["Ein großes Blatt Papier und ein Filzstift (für den Erwachsenen)", "Ein Kuscheltier oder großes Spielzeug zum Verstecken"],
+      "steps": [
+        "Zeichnen Sie mit Ihrem Kind einen einfachen Plan des Wohnzimmers: ein Rechteck für das Sofa, einen Kreis für den Tisch.",
+        "Verstecken Sie das Kuscheltier, während es nicht hinschaut, und markieren Sie die Stelle auf der Zeichnung mit einem Kreuz.",
+        "Schauen Sie sich die Karte gemeinsam an: „Was ist das? Und wo ist das Kreuz?“",
+        "Lassen Sie es suchen; danach versteckt es das Kuscheltier und malt Ihnen das Kreuz."
+      ],
+      "variants": [
+        "Leichter: Lassen Sie das Spielzeug halb herausschauen und zeigen Sie selbst auf das Kreuz.",
+        "Schwerer: Zeichnen Sie eine Karte von zwei Zimmern."
+      ],
+      "safety": "Verstecken Sie das Spielzeug nur an niedrigen, offenen Stellen und räumen Sie den Filzstift danach selbst weg.",
+      "tags": ["papier", "kuscheltiere", "verstecken", "formen", "fantasie", "regentag"]
+    },
+    "search-picture-trail": {
+      "title": "Bilderschnitzeljagd",
+      "goal": "Einer Reihe von Hinweisen der Reihe nach folgen und jedes Bild einem Ort in der Wohnung zuordnen.",
+      "materials": ["5 kleine Blätter Papier und ein Filzstift (für den Erwachsenen)", "Malerkrepp", "Ein Bilderbuch, das Sie am Ende gemeinsam lesen"],
+      "steps": [
+        "Malen Sie auf jedes Blatt einen Ort in der Wohnung: das Bett, das Sofa, den Tisch, die Haustür.",
+        "Kleben Sie jeden Hinweis an den Ort, der auf dem vorigen Blatt gemalt ist, sodass eine Spur entsteht, und legen Sie das Buch zum letzten.",
+        "Geben Sie Ihrem Kind das erste Blatt und fragen Sie: „Welcher Ort ist das?“",
+        "An jeder Stelle findet es den nächsten Hinweis: Schauen Sie ihn gemeinsam an und gehen Sie weiter.",
+        "Wenn Sie am Ziel sind, setzen Sie sich hin und lesen Sie in Ruhe die Geschichte."
+      ],
+      "variants": [
+        "Leichter: Nehmen Sie nur drei Hinweise in einem Zimmer.",
+        "Schwerer: Malen Sie auf jeden Hinweis einen Pfeil oder eine Anzahl Schritte, die zeigt, wohin es geht."
+      ],
+      "safety": "Kleben Sie die Hinweise nur an niedrige, sichere Stellen, nie in die Nähe von Herd oder Backofen und nicht an Möbel, auf die es klettern müsste.",
+      "tags": ["papier", "klebeband", "geschichten", "verstecken", "bewegung", "mit geschwistern", "regentag"]
+    },
+    "search-first-sound": {
+      "title": "Dinge, die mit „M“ anfangen",
+      "goal": "Auf den ersten Laut von Wörtern hören und Dinge finden, die genauso anfangen.",
+      "materials": ["Nichts, nur die Dinge im Zimmer"],
+      "steps": [
+        "Sagen Sie langsam einen Laut und ziehen Sie ihn in die Länge, zum Beispiel „mmm“, und ein Wort, das damit anfängt: „mmm-Mütze“.",
+        "Bitten Sie Ihr Kind, im Zimmer noch etwas zu finden, das genauso anfängt.",
+        "Wenn es darauf zeigt oder es bringt, sagen Sie das Wort gemeinsam und ziehen Sie den ersten Laut in die Länge.",
+        "Wechseln Sie den Laut: „sss“ wie Socke, „t“ wie Teller."
+      ],
+      "variants": [
+        "Leichter: Zeigen Sie ihm zwei Gegenstände und lassen Sie es wählen, welcher mit diesem Laut anfängt.",
+        "Schwerer: Suchen Sie Dinge, die gleich enden, wie „Maus“ und „Haus“."
+      ],
+      "safety": "Bleiben Sie in der Nähe, während es sucht, und lassen Sie es nicht auf Möbel klettern, um an etwas heranzukommen.",
+      "tags": ["wörter", "geräusche", "ohne material", "aufmerksamkeit", "zu hause", "leise"]
+    },
     "sort-socks": {
       "title": "Sockenpaare",
       "goal": "Passende Paare finden und sich merken, wo jedes liegt, genau wie im Memo-Spiel.",
@@ -135,6 +357,229 @@
       ],
       "safety": "Die Taschenlampe halten immer Sie: Lassen Sie Ihr Kind nicht damit oder mit dem Batteriefach spielen.",
       "tags": ["taschenlampe", "schatten", "tiere", "dunkel", "vor dem schlafen", "regentag"]
+    },
+    "sort-spoons-cups": {
+      "title": "Löffel hierhin, Becher dorthin",
+      "goal": "Zwei Arten von Dingen trennen und mit dem Sortieren beginnen.",
+      "materials": ["3 oder 4 Holzlöffel", "3 oder 4 Plastikbecher", "2 Töpfe oder große Behälter"],
+      "steps": [
+        "Mischen Sie die Löffel und Becher auf dem Küchenboden.",
+        "Legen Sie einen Löffel in den einen Topf und einen Becher in den anderen und benennen Sie sie.",
+        "Geben Sie Ihrem Kind immer ein Ding und fragen Sie: „Wo gehört das hin?“",
+        "Wenn es fertig ist, leeren Sie die Töpfe aus und fangen Sie von vorn an, wenn es möchte."
+      ],
+      "variants": [
+        "Leichter: Machen Sie es zuerst selbst vor und lassen Sie es nachmachen.",
+        "Schwerer: Nehmen Sie eine dritte Art dazu, zum Beispiel Geschirrtücher, und einen dritten Topf."
+      ],
+      "safety": "Nehmen Sie nur Holzlöffel und Plastikbecher und halten Sie Messer und Gabeln außer Reichweite.",
+      "tags": ["löffel", "becher", "töpfe", "in der küche", "küche", "aufräumen", "schnell"]
+    },
+    "sort-shape-post-box": {
+      "title": "Formen-Briefkasten",
+      "goal": "Jedes Ding dem Loch zuordnen, durch das es passt, wie bei einem Steckspiel.",
+      "materials": ["Ein Karton mit Deckel", "4 oder 5 zu Bällen gerollte Socken", "4 oder 5 Rechtecke aus Karton, so groß wie seine Hand"],
+      "steps": [
+        "Schneiden Sie selbst ein rundes Loch und einen langen Schlitz in den Deckel des Kartons.",
+        "Rollen Sie die Socken zu Bällen und schneiden Sie den Karton in Rechtecke.",
+        "Zeigen Sie Ihrem Kind, dass die Bälle durch das runde Loch passen und die Karten durch den Schlitz.",
+        "Lassen Sie es die Dinge einzeln einwerfen und ausprobieren, wo jedes hineinpasst.",
+        "Öffnen Sie den Karton gemeinsam, nehmen Sie alles heraus und fangen Sie von vorn an."
+      ],
+      "variants": [
+        "Leichter: Fangen Sie mit einem Loch und einer Art von Dingen an.",
+        "Schwerer: Schneiden Sie ein eckiges Loch für kleine Pappschachteln dazu."
+      ],
+      "safety": "Schneiden Sie die Löcher selbst mit der Schere, außerhalb seiner Reichweite, und prüfen Sie, dass die Kanten nicht scharf sind.",
+      "tags": ["kartons", "socken", "formen", "papier", "basteln", "regentag"]
+    },
+    "sort-container-lids": {
+      "title": "Ein Deckel für jede Dose",
+      "goal": "Größen und Formen vergleichen, um das passende Paar zu finden.",
+      "materials": ["3 oder 4 Frischhaltedosen aus Plastik mit Deckel, in verschiedenen Größen"],
+      "steps": [
+        "Holen Sie die Dosen und ihre Deckel heraus und mischen Sie sie auf dem Küchenboden.",
+        "Nehmen Sie einen Deckel und probieren Sie ihn auf der falschen Dose: „Hm, der passt nicht.“",
+        "Geben Sie Ihrem Kind einen Deckel und lassen Sie es die passende Dose finden.",
+        "Helfen Sie ihm, den Deckel festzudrücken, bis er zu ist, und machen Sie mit der nächsten weiter."
+      ],
+      "variants": [
+        "Leichter: Fangen Sie mit zwei Dosen in sehr verschiedenen Größen an.",
+        "Schwerer: Nehmen Sie Dosen mit gleicher Form und ähnlicher Größe."
+      ],
+      "safety": "Nehmen Sie nur heile Plastikdosen ohne kleine lose Teile und lassen Sie Glasbehälter weg.",
+      "tags": ["behälter", "größen", "paare", "in der küche", "küche", "leise"]
+    },
+    "sort-heavy-light": {
+      "title": "Schwer oder leicht",
+      "goal": "Mit den Händen spüren, wie schwer Dinge sind, und die Wörter schwer und leicht lernen.",
+      "materials": ["2 Körbe", "Schwere, sichere Dinge (ein dickes Buch, ein kleiner Topf, ein Schuh)", "Leichte Dinge (eine Socke, ein Blatt Papier, ein Kuscheltier)"],
+      "steps": [
+        "Lassen Sie Ihr Kind ein Buch in die eine Hand nehmen und eine Socke in die andere.",
+        "Sagen Sie langsam: „Das ist schwer, das ist leicht.“",
+        "Legen Sie jedes in seinen Korb: die schweren Dinge in den einen, die leichten in den anderen.",
+        "Machen Sie mit den übrigen weiter und fühlen Sie jedes Ding mit beiden Händen."
+      ],
+      "variants": [
+        "Leichter: Vergleichen Sie nur zwei sehr verschiedene Dinge.",
+        "Schwerer: Lassen Sie es drei Dinge vom leichtesten zum schwersten ordnen."
+      ],
+      "safety": "Wählen Sie Dinge, die nicht wehtun, wenn sie auf die Füße fallen, und nichts aus Glas.",
+      "tags": ["körbe", "schuhe", "töpfe", "kuscheltiere", "papier", "ruhig"]
+    },
+    "sort-go-together": {
+      "title": "Was gehört zusammen?",
+      "goal": "Dinge verbinden, die zusammen benutzt werden, und erklären, warum.",
+      "materials": ["4 oder 5 Paare von Dingen, die zusammengehören: ein Schuh und eine Socke, ein Plastikbecher und ein Holzlöffel, ein Kopfkissen und eine Decke, eine Haarbürste und ein Handtuch"],
+      "steps": [
+        "Legen Sie alle Gegenstände durcheinander auf den Boden.",
+        "Nehmen Sie einen, zum Beispiel den Schuh, und fragen Sie: „Was gehört dazu?“",
+        "Wenn Ihr Kind gewählt hat, bitten Sie es zu erzählen, warum die beiden zusammengehören.",
+        "Wenn sein Paar anders ist als Ihres, aber Sinn ergibt, geben Sie ihm recht."
+      ],
+      "variants": [
+        "Leichter: Fangen Sie mit nur zwei Paaren an.",
+        "Schwerer: Legen Sie einen Gegenstand ohne Partner dazu und lassen Sie es herausfinden, welcher es ist."
+      ],
+      "safety": "Wählen Sie große Gegenstände ohne Spitzen und lassen Sie Scheren, Messer und alles aus Glas weg.",
+      "tags": ["paare", "schuhe", "socken", "becher", "löffel", "wörter"]
+    },
+    "sort-outline-match": {
+      "title": "Küchenumrisse",
+      "goal": "Jeden Gegenstand seinem gemalten Umriss zuordnen und auf Formen achten.",
+      "materials": ["Ein großes Blatt Papier oder ein Stück Karton", "Ein Filzstift (für den Erwachsenen)", "4 oder 5 sichere Küchendinge mit verschiedenen Formen (ein Plastikteller, ein Holzlöffel, ein Plastikbecher, eine Dose)"],
+      "steps": [
+        "Legen Sie die Dinge auf das Papier und umfahren Sie jedes selbst mit dem Filzstift.",
+        "Nehmen Sie sie weg und schauen Sie sich die leeren Umrisse gemeinsam an.",
+        "Geben Sie Ihrem Kind einen Gegenstand und fragen Sie: „Wo ist sein Schatten?“",
+        "Lassen Sie es ihn auf seinen Umriss legen und prüfen, ob er passt.",
+        "Wenn Sie fertig sind, mischen Sie die Gegenstände und spielen Sie noch einmal."
+      ],
+      "variants": [
+        "Leichter: Malen Sie nur zwei sehr verschiedene Umrisse.",
+        "Schwerer: Malen Sie die Umrisse ähnlicher Dinge, zum Beispiel von zwei Löffeln in verschiedenen Größen."
+      ],
+      "safety": "Den Filzstift benutzen Sie und räumen ihn danach weg; lassen Sie Messer und alles aus Glas weg.",
+      "tags": ["papier", "formen", "löffel", "teller", "schatten", "in der küche", "regentag"]
+    },
+    "sort-patio-leaves": {
+      "title": "Große Blätter, kleine Blätter",
+      "goal": "Echte Blätter an der frischen Luft nach Größe und Farbe vergleichen.",
+      "materials": ["8 bis 10 große, trockene Blätter aus dem Garten oder Park, gemeinsam mit dem Erwachsenen gesammelt", "2 Kartons oder Körbe"],
+      "steps": [
+        "Sammeln Sie gemeinsam 8 oder 10 große Blätter im Garten, auf dem Balkon oder im Park.",
+        "Setzen Sie sich hin und schauen Sie sich jedes an: seine Farbe, seine Größe, ob es beim Anfassen raschelt.",
+        "Legen Sie die großen in den einen Korb und die kleinen in den anderen.",
+        "Mischen Sie sie dann und sortieren Sie sie nach Farbe: grün, gelb, braun."
+      ],
+      "variants": [
+        "Leichter: Sortieren Sie nur nach Größe, mit sehr verschiedenen Blättern.",
+        "Schwerer: Lassen Sie es die Blätter vom kleinsten zum größten aufreihen."
+      ],
+      "safety": "Sammeln Sie die Blätter selbst, ohne Zweige, Samen oder Beeren, lassen Sie sie nicht in den Mund kommen und waschen Sie ihm danach die Hände.",
+      "tags": ["draußen", "blätter", "farben", "größen", "körbe", "fühlen", "am morgen"]
+    },
+    "sort-float-sink": {
+      "title": "Schwimmt es oder sinkt es?",
+      "goal": "Eine Vermutung äußern, sie ausprobieren und Dinge danach ordnen, was im Wasser passiert.",
+      "materials": ["Ein großer Plastikbehälter mit etwas Wasser", "Ein Handtuch", "Dinge, die nass werden dürfen (ein Holzlöffel, ein Metalllöffel, ein Plastikbecher, ein Schwamm, eine Socke)"],
+      "steps": [
+        "Stellen Sie den Behälter auf das Handtuch auf dem Küchen- oder Badezimmerboden.",
+        "Nehmen Sie ein Ding und fragen Sie: „Was meinst du, schwimmt es oder sinkt es?“",
+        "Lassen Sie Ihr Kind es vorsichtig ins Wasser legen und schauen Sie gemeinsam, was passiert.",
+        "Ordnen Sie die Dinge auf dem Handtuch in zwei Gruppen: die, die schwimmen, und die, die sinken."
+      ],
+      "variants": [
+        "Leichter: Nehmen Sie nur zwei sehr verschiedene Dinge, den Holzlöffel und den Metalllöffel.",
+        "Schwerer: Füllen Sie einen schwimmenden Plastikbecher langsam und schauen Sie, wann er sinkt."
+      ],
+      "safety": "Nehmen Sie nur wenig Wasser, bleiben Sie die ganze Zeit neben Ihrem Kind und wischen Sie den Boden danach trocken, damit niemand ausrutscht.",
+      "tags": ["wasser", "behälter", "löffel", "becher", "handtücher", "in der küche", "regentag"]
+    },
+    "sort-patterns": {
+      "title": "Löffel, Becher, Löffel …",
+      "goal": "Ein sich wiederholendes Muster erkennen und fortsetzen.",
+      "materials": ["4 oder 5 Holzlöffel", "4 oder 5 Plastikbecher"],
+      "steps": [
+        "Legen Sie eine Reihe auf den Boden: Löffel, Becher, Löffel, Becher.",
+        "Lesen Sie sie laut und im Rhythmus vor und berühren Sie dabei jeden Gegenstand.",
+        "Fragen Sie: „Was kommt als Nächstes?“ und lassen Sie Ihr Kind das nächste Ding anlegen.",
+        "Wenn es leicht wird, lassen Sie es ein Muster erfinden, das Sie fortsetzen."
+      ],
+      "variants": [
+        "Leichter: Legen Sie ein Muster mit Socken in zwei Farben.",
+        "Schwerer: Nehmen Sie Dreiermuster: Löffel, Becher, Becher."
+      ],
+      "safety": "Nehmen Sie nur Holzlöffel und Plastikbecher, kein spitzes Besteck.",
+      "tags": ["löffel", "becher", "musik", "aufmerksamkeit", "in der küche", "leise"]
+    },
+    "sort-morning-night": {
+      "title": "Tag oder Nacht?",
+      "goal": "Dinge danach sortieren, wann am Tag man sie benutzt, und über den eigenen Tagesablauf sprechen.",
+      "materials": ["Dinge für Tag und Nacht aus der Wohnung (Schlafanzug, Schuhe, eine Mütze, ein Kuscheltier, eine große Zahnbürste, ein Plastikbecher)", "Ein Kopfkissen und ein Korb"],
+      "steps": [
+        "Legen Sie das Kopfkissen auf eine Seite als „Nacht“ und den Korb auf die andere als „Tag“.",
+        "Nehmen Sie den Schlafanzug und fragen Sie: „Ziehen wir den am Tag oder in der Nacht an?“",
+        "Lassen Sie Ihr Kind jedes Ding auf seine Seite legen und erzählen, wann es das benutzt.",
+        "Wenn etwas für beides ist, wie die Zahnbürste, legen Sie es in die Mitte."
+      ],
+      "variants": [
+        "Leichter: Fangen Sie nur mit dem Schlafanzug und den Schuhen an.",
+        "Schwerer: Lassen Sie es die Dinge für die Nacht in die Reihenfolge legen, in der es sie vor dem Schlafen benutzt."
+      ],
+      "safety": "Nehmen Sie eine große, saubere Zahnbürste und lassen Sie Zahnpasta und alle Medikamente weg.",
+      "tags": ["vor dem schlafen", "kleidung", "schuhe", "kuscheltiere", "wörter", "ruhig"]
+    },
+    "sort-shopping": {
+      "title": "Einkäufe einräumen",
+      "goal": "Die Einkäufe in Gruppen sortieren und sich als Teil der Hausarbeit fühlen.",
+      "materials": ["Der Einkauf, den Sie gerade gemacht haben: großes Obst, Müslipackungen, Küchenrolle, geschlossene Plastikpackungen", "3 Körbe oder Kartons"],
+      "steps": [
+        "Legen Sie die Einkäufe auf den Küchenboden und nehmen Sie Kühles, Schweres, Dosen und Glas selbst zur Seite.",
+        "Stellen Sie drei Körbe hin: einen für Obst, einen für Packungen und einen für Dinge aus Papier.",
+        "Geben Sie Ihrem Kind immer ein Ding und fragen Sie, in welchen Korb es gehört.",
+        "Wenn Sie fertig sind, tragen Sie jeden Korb gemeinsam an seinen Platz und räumen Sie die Dinge mit ihm ein."
+      ],
+      "variants": [
+        "Leichter: Trennen Sie nur das Obst vom Rest.",
+        "Schwerer: Lassen Sie es zählen, wie viele Dinge in jedem Korb sind, bevor Sie sie einräumen."
+      ],
+      "safety": "Räumen Sie Putzmittel, Glas und Dosen selbst weg und lassen Sie nur großes Obst und geschlossene Packungen übrig.",
+      "tags": ["in der küche", "körbe", "kartons", "helfen", "zählen", "aufräumen"]
+    },
+    "sort-memory-cards": {
+      "title": "Memo-Spiel aus Papier",
+      "goal": "Gemeinsam ein Paarspiel basteln und sich merken, wo jedes Bild liegt.",
+      "materials": ["8 bis 12 gleiche Kärtchen aus Karton", "Abwaschbare Filzstifte"],
+      "steps": [
+        "Malen Sie gemeinsam Paare einfacher Bilder auf die Kärtchen: zwei Sonnen, zwei Katzen, zwei Häuser.",
+        "Legen Sie die Kärtchen verdeckt in Reihen auf den Tisch.",
+        "Lassen Sie Ihr Kind zwei umdrehen: Wenn sie gleich sind, legt es sie zur Seite, wenn nicht, dreht es sie wieder um.",
+        "Wechseln Sie sich in Ruhe ab und benennen Sie jedes Bild beim Umdrehen."
+      ],
+      "variants": [
+        "Leichter: Fangen Sie mit 3 offenen Paaren an und drehen Sie sie dann um.",
+        "Schwerer: Nehmen Sie 8 Paare oder ähnliche Bilder, die sich in einem Detail unterscheiden."
+      ],
+      "safety": "Nehmen Sie abwaschbare Filzstifte mit großen Kappen und räumen Sie sie danach selbst weg.",
+      "tags": ["papier", "gedächtnis", "paare", "tiere", "basteln", "am tisch", "regentag"]
+    },
+    "sort-count-groups": {
+      "title": "Punkteteller",
+      "goal": "Eine gemalte Menge der gleichen Anzahl von Gegenständen zuordnen.",
+      "materials": ["4 Papp- oder Plastikteller", "Ein Filzstift (für den Erwachsenen)", "10 große, gleiche Dinge (zusammengerollte Socken oder Holzlöffel)"],
+      "steps": [
+        "Malen Sie auf jeden Teller 1 bis 4 große Punkte.",
+        "Zählen Sie gemeinsam die Punkte auf einem Teller und tippen Sie sie dabei mit dem Finger an.",
+        "Lassen Sie Ihr Kind so viele Dinge auf diesen Teller legen, wie er Punkte hat.",
+        "Prüfen Sie jeden Teller gemeinsam und zählen Sie laut."
+      ],
+      "variants": [
+        "Leichter: Nehmen Sie nur die Teller mit 1 und 2 Punkten.",
+        "Schwerer: Schreiben Sie statt der Punkte die Zahl, bis 5 oder 6."
+      ],
+      "safety": "Nehmen Sie große Dinge, nie kleine Teile zum Zählen, und räumen Sie den Filzstift selbst weg.",
+      "tags": ["zählen", "teller", "socken", "löffel", "am tisch", "ruhig"]
     },
     "move-tape-line": {
       "title": "Klebebandweg",
@@ -204,6 +649,228 @@
       "safety": "Räumen Sie Spielsachen vom Boden und bleiben Sie weg von Möbelecken und Treppen.",
       "tags": ["tiere", "bewegung", "musik", "ohne material", "mit geschwistern", "schnell"]
     },
+    "move-towel-ride": {
+      "title": "Handtuchfahrt",
+      "goal": "Im Sitzen das Gleichgewicht spüren und sich bei langsamer Bewegung gut festhalten.",
+      "materials": ["Ein großes Handtuch", "Ein glatter, freier Boden"],
+      "steps": [
+        "Breiten Sie das Handtuch auf dem Boden aus und lassen Sie Ihr Kind sich in die Mitte setzen.",
+        "Zeigen Sie ihm, wie es die Ränder mit beiden Händen festhält.",
+        "Ziehen Sie das Handtuch sehr langsam geradeaus und gehen Sie dabei rückwärts.",
+        "Halten Sie ab und zu an und warten Sie, bis es „noch mal“ sagt, um weiterzumachen."
+      ],
+      "variants": [
+        "Leichter: Ziehen Sie das Handtuch nur wenige Schritte und bleiben Sie ihm zugewandt, damit es Sie sieht.",
+        "Schwerer: Fahren Sie sanfte Kurven und lassen Sie es sich in jede Kurve lehnen."
+      ],
+      "safety": "Ziehen Sie immer langsam, mit sitzendem Kind, auf glattem Boden und weit weg von Treppen, Türen und Möbelecken.",
+      "tags": ["handtuch", "gleichgewicht", "bewegung", "regentag", "mit geschwistern", "schnell"]
+    },
+    "move-freeze-dance": {
+      "title": "Tanzen und erstarren",
+      "goal": "Genau hinhören und den Körper beherrschen, um anzuhalten und wieder loszulegen.",
+      "materials": ["Nichts, nur Ihre Stimme zum Singen", "Etwas freier Platz"],
+      "steps": [
+        "Singen Sie ein Lied, das Ihr Kind kennt, und tanzen Sie gemeinsam.",
+        "Hören Sie plötzlich auf zu singen, und beide erstarren wie Statuen.",
+        "Zählen Sie bis drei, ohne sich zu bewegen, und singen Sie dann weiter.",
+        "Ändern Sie die Art zu tanzen: mit den Armen, mit den Beinen, langsam drehend."
+      ],
+      "variants": [
+        "Leichter: Kündigen Sie das Anhalten mit einem Wort an, zum Beispiel „und … stopp!“.",
+        "Schwerer: Nennen Sie beim Anhalten eine Statue: auf einem Bein, Hände hoch, wie eine Katze."
+      ],
+      "safety": "Räumen Sie Spielsachen vom Boden und tanzen Sie weit weg von Möbelecken, damit es beim Drehen nicht stolpert.",
+      "tags": ["musik", "lieder", "bewegung", "ohne material", "aufmerksamkeit", "regentag"]
+    },
+    "move-sock-basket-throw": {
+      "title": "Socken in den Korb",
+      "goal": "Gezielt werfen und Augen und Hände aufeinander abstimmen.",
+      "materials": ["5 oder 6 Paar saubere Socken, zu Bällen gerollt", "Ein Wäschekorb oder ein großer Karton"],
+      "steps": [
+        "Rollen Sie jedes Sockenpaar zu einem Ball.",
+        "Stellen Sie den Korb einen Schritt entfernt hin und probieren Sie es zuerst selbst.",
+        "Lassen Sie Ihr Kind die Bälle einzeln in den Korb werfen.",
+        "Wenn alle drin sind, leeren Sie den Korb und versuchen Sie es noch einmal von etwas weiter weg."
+      ],
+      "variants": [
+        "Leichter: Lassen Sie es die Bälle direkt neben dem Korb stehend von oben hineinfallen lassen.",
+        "Andere Möglichkeit: Werfen Sie die Bälle auf dem Balkon oder im Garten hoch und fangen Sie sie mit dem Korb auf."
+      ],
+      "safety": "Nehmen Sie nur weiche, zusammengerollte Socken und werfen Sie in Richtung Korb, nie jemandem ins Gesicht.",
+      "tags": ["socken", "kleidung", "körbe", "werfen", "regentag", "mit geschwistern"]
+    },
+    "move-cup-bowling": {
+      "title": "Becher-Kegeln",
+      "goal": "Einen Ball mit Kraft und Richtung rollen und danach alles wieder aufbauen.",
+      "materials": ["6 unzerbrechliche Plastikbecher", "Ein zum Ball gerolltes Sockenpaar oder ein großer weicher Ball"],
+      "steps": [
+        "Stellen Sie die Becher umgedreht als Dreieck oder niedrigen Turm auf den Boden.",
+        "Markieren Sie zwei Schritte entfernt die Wurfstelle mit einem Kissen oder etwas Klebeband.",
+        "Lassen Sie Ihr Kind den Ball über den Boden zu den Bechern rollen.",
+        "Zählen Sie gemeinsam die umgefallenen Becher und lassen Sie es sie wieder aufstellen."
+      ],
+      "variants": [
+        "Leichter: Stellen Sie die Becher näher und in eine Reihe, damit sie leicht umfallen.",
+        "Schwerer: Rollen Sie den Ball mit der anderen Hand oder von weiter weg."
+      ],
+      "safety": "Nehmen Sie nur Plastikbecher, die nicht zerbrechen, und einen weichen Ball; spielen Sie auf dem Boden, weit weg von Möbeln, auf denen etwas steht.",
+      "tags": ["becher", "socken", "zählen", "küche", "regentag", "mit geschwistern"]
+    },
+    "move-obstacle-course": {
+      "title": "Hindernisparcours zu Hause",
+      "goal": "Verschiedene Bewegungen verbinden (krabbeln, springen, balancieren) und sich eine Reihenfolge merken.",
+      "materials": ["3 oder 4 Kissen", "Ein großer Karton, an beiden Enden offen", "Malerkrepp", "Ein Bettlaken und zwei stabile Stühle"],
+      "steps": [
+        "Bauen Sie gemeinsam einen Parcours: eine Linie aus Klebeband, einen Kissenweg, den Karton als Tunnel und das Laken über den Stühlen.",
+        "Gehen Sie ihn zuerst selbst langsam ab und benennen Sie jeden Teil laut.",
+        "Lassen Sie Ihr Kind ihn in seinem Tempo machen, während Sie nebenhergehen.",
+        "Ändern Sie die Reihenfolge der Teile oder lassen Sie es eine neue erfinden.",
+        "Lassen Sie es Ihnen am Ende den Parcours erklären, damit Sie ihn ausprobieren können."
+      ],
+      "variants": [
+        "Leichter: Nehmen Sie nur zwei Teile, zum Beispiel die Kissen und den Tunnel.",
+        "Schwerer: Machen Sie den Parcours mit einem Kuscheltier in der Hand, ohne es fallen zu lassen."
+      ],
+      "safety": "Bauen Sie den Parcours weit weg von Ecken und Treppen auf, prüfen Sie, dass die Stühle nicht umkippen können, und lassen Sie den Karton an beiden Enden offen.",
+      "tags": ["kartons", "kissen", "klebeband", "bettlaken", "tunnel", "gleichgewicht", "regentag", "bewegung"]
+    },
+    "move-spoon-sock-carry": {
+      "title": "Socke auf dem Löffel",
+      "goal": "Vorsichtig gehen und die Hand ruhig halten, damit nichts herunterfällt.",
+      "materials": ["Ein großer Holzlöffel", "Ein zum Ball gerolltes Sockenpaar", "Ein Korb oder ein Karton"],
+      "steps": [
+        "Stellen Sie den Korb auf die andere Seite des Zimmers.",
+        "Legen Sie den Sockenball auf den Löffel und zeigen Sie Ihrem Kind, wie man ihn langsam trägt.",
+        "Lassen Sie es zum Korb gehen und den Ball hineinfallen lassen.",
+        "Wenn er unterwegs herunterfällt, lassen Sie es ihn in Ruhe aufheben und weitergehen."
+      ],
+      "variants": [
+        "Leichter: Lassen Sie es den Löffel mit beiden Händen halten und machen Sie den Weg kurz.",
+        "Schwerer: Über ein Kissen steigen oder um einen Stuhl herumgehen, ohne dass der Ball fällt."
+      ],
+      "safety": "Gehen, nicht rennen, den Löffel vom Gesicht fernhalten und einen freien Weg nehmen.",
+      "tags": ["löffel", "socken", "gleichgewicht", "küche", "leise", "bewegung"]
+    },
+    "move-mirror-copy": {
+      "title": "Ich bin dein Spiegel",
+      "goal": "Bewegungen beobachten und nachmachen und die Körperteile lernen.",
+      "materials": ["Nichts, nur Platz, um sich gegenüberzustehen"],
+      "steps": [
+        "Stellen Sie sich einander gegenüber.",
+        "Machen Sie eine langsame Bewegung, zum Beispiel einen Arm heben, und lassen Sie Ihr Kind sie wie ein Spiegel nachmachen.",
+        "Nennen Sie den Körperteil, den Sie bewegen: „Hand“, „Knie“, „Kopf“.",
+        "Tauschen Sie die Rollen: Jetzt machen Sie nach, was es macht."
+      ],
+      "variants": [
+        "Leichter: Machen Sie nur große, sehr langsame Armbewegungen.",
+        "Schwerer: Machen Sie zwei Bewegungen hintereinander und lassen Sie es sie in derselben Reihenfolge wiederholen."
+      ],
+      "safety": "Bleiben Sie bei sanften Bewegungen, ohne schnelles Drehen, an einem Ort ohne Möbelecken.",
+      "tags": ["körper", "aufmerksamkeit", "ohne material", "leise", "ruhig", "mit geschwistern"]
+    },
+    "move-morning-stretch": {
+      "title": "Strecken wie die Tiere",
+      "goal": "Den Körper am Morgen mit sanften Dehnübungen aufwecken.",
+      "materials": ["Ein Handtuch oder eine Decke, auf dem Boden ausgebreitet"],
+      "steps": [
+        "Breiten Sie das Handtuch aus und setzen Sie sich gemeinsam darauf, gern noch im Schlafanzug.",
+        "Strecken Sie sich ganz lang wie eine Giraffe, die nach Blättern greift.",
+        "Gehen Sie in den Vierfüßlerstand und machen Sie einen Katzenbuckel.",
+        "Rollen Sie sich zum Schluss wie ein Igel zusammen und atmen Sie dreimal langsam."
+      ],
+      "variants": [
+        "Leichter: Machen Sie nur die Giraffe und die Katze, und Sie zeigen jede Haltung neben ihm.",
+        "Schwerer: Lassen Sie es ein Tier aussuchen und eine eigene Dehnung dafür erfinden."
+      ],
+      "safety": "Dehnen Sie nur sanft und nie mit Druck; wenn etwas wehtut, hören Sie auf und wechseln Sie die Haltung.",
+      "tags": ["tiere", "handtuch", "decke", "am morgen", "ruhig", "bewegung"]
+    },
+    "move-tiptoe-teddy": {
+      "title": "Der Teddy schläft",
+      "goal": "Sich langsam und leise bewegen und dabei Körper und Schritte beherrschen.",
+      "materials": ["Ein Kuscheltier", "Eine kleine Decke"],
+      "steps": [
+        "Legen Sie das Kuscheltier in eine Ecke und decken Sie es zu: „Der Teddy schläft.“",
+        "Schleichen Sie gemeinsam auf Zehenspitzen hin, ohne ein Geräusch zu machen.",
+        "Lassen Sie Ihr Kind ihm einen Kuss geben oder es zudecken und genauso langsam zurückkommen.",
+        "Probieren Sie andere leise Arten, sich zu bewegen: wie eine Maus, wie eine Feder."
+      ],
+      "variants": [
+        "Leichter: Halten Sie es an der Hand und gehen Sie den ganzen Weg zusammen.",
+        "Schwerer: Wenn jemand ein Geräusch macht, „wacht“ der Teddy auf, und Sie bleiben beide still stehen, bis er wieder einschläft."
+      ],
+      "safety": "Räumen Sie Spielsachen aus dem Weg und bleiben Sie weit weg von Treppen und Möbelecken.",
+      "tags": ["kuscheltiere", "decke", "leise", "vor dem schlafen", "ruhig", "gleichgewicht"]
+    },
+    "move-basket-push": {
+      "title": "Der Korb fährt los",
+      "goal": "Mit Kraft schieben und etwas Großes einen Weg entlang lenken.",
+      "materials": ["Ein leerer Wäschekorb oder ein stabiler Karton", "3 oder 4 Kuscheltiere"],
+      "steps": [
+        "Lassen Sie Ihr Kind die Kuscheltiere in den Korb laden: „Sie machen einen Ausflug.“",
+        "Zeigen Sie ihm, wie es den Korb mit beiden Händen über den Boden schiebt.",
+        "Wählen Sie ein Ziel, zum Beispiel die Küchentür, und fahren Sie gemeinsam hin.",
+        "Wenn Sie ankommen, laden Sie die Kuscheltiere aus und fahren Sie auf einem anderen Weg zurück."
+      ],
+      "variants": [
+        "Leichter: Schieben Sie den Korb mit ihm, Ihre Hände neben seinen.",
+        "Schwerer: Kleben Sie mit Klebeband einen Weg auf den Boden, dem es folgen soll, ohne abzukommen."
+      ],
+      "safety": "Schieben Sie nur den Korb, nie mit einem Kind darin, auf glattem Boden und weit weg von Treppen und Möbelecken.",
+      "tags": ["körbe", "kartons", "kuscheltiere", "autos", "regentag", "bewegung"]
+    },
+    "move-tape-hopscotch": {
+      "title": "Himmel und Hölle aus Klebeband",
+      "goal": "Auf einem und auf zwei Beinen hüpfen und die Zahlen 1 bis 6 erkennen.",
+      "materials": ["Malerkrepp", "Ein Blatt Papier und ein Filzstift (für den Erwachsenen)"],
+      "steps": [
+        "Kleben Sie sechs große Kästchen hintereinander auf den Boden.",
+        "Schreiben Sie die Zahlen 1 bis 6 auf Papierstücke und kleben Sie eines in jedes Kästchen.",
+        "Hüpfen Sie zuerst selbst mit beiden Füßen hindurch und sagen Sie jede Zahl laut.",
+        "Lassen Sie Ihr Kind zählend von Kästchen zu Kästchen springen und auf dem Rückweg auf einem Bein probieren."
+      ],
+      "variants": [
+        "Leichter: Lassen Sie es von Kästchen zu Kästchen gehen und die Zahlen sagen.",
+        "Schwerer: Rufen Sie eine Zahl und lassen Sie es direkt in dieses Kästchen springen."
+      ],
+      "safety": "Kleben Sie das Spielfeld auf rutschfesten Boden, weit weg von Ecken und Möbeln, und entfernen Sie das Klebeband danach selbst.",
+      "tags": ["klebeband", "springen", "zahlen", "zählen", "papier", "regentag", "bewegung"]
+    },
+    "move-pot-drum-march": {
+      "title": "Trommelparade",
+      "goal": "Im Takt marschieren, schnell und langsam, und auf Veränderungen in der Musik hören.",
+      "materials": ["Ein großer Topf und ein Holzlöffel", "Etwas freier Platz zum Marschieren"],
+      "steps": [
+        "Drehen Sie den Topf um und schlagen Sie mit dem Löffel einen langsamen Takt.",
+        "Lassen Sie Ihr Kind im Takt durchs Zimmer marschieren und die Knie hoch heben.",
+        "Trommeln Sie schneller, und es marschiert schneller; trommeln Sie langsam, und es wird langsamer.",
+        "Tauschen Sie: Es trommelt, und Sie marschieren."
+      ],
+      "variants": [
+        "Leichter: Marschieren Sie Hand in Hand und singen Sie, statt zu trommeln.",
+        "Schwerer: Wenn Sie aufhören zu trommeln, erstarrt es, und bei einem lauten Schlag springt es auf der Stelle."
+      ],
+      "safety": "Trommeln Sie sanft, um seine Ohren zu schonen, und marschieren Sie weit weg von Möbelecken und Treppen.",
+      "tags": ["töpfe", "löffel", "musik", "küche", "bewegung", "mit geschwistern"]
+    },
+    "move-paper-plate-skate": {
+      "title": "Eislaufen mit Papptellern",
+      "goal": "Die Füße kontrolliert gleiten lassen und Arme und Beine gleichzeitig bewegen.",
+      "materials": ["Zwei Pappteller", "Ein Teppich oder Teppichboden"],
+      "steps": [
+        "Ziehen Sie Ihrem Kind die Schuhe aus und legen Sie ihm auf dem Teppich einen Pappteller unter jeden Fuß.",
+        "Halten Sie es an beiden Händen und schieben Sie gemeinsam die Füße, erst den einen, dann den anderen, ohne sie anzuheben.",
+        "Wenn es sich sicher fühlt, lassen Sie eine Hand los und lassen Sie es die Arme schwingen wie beim Eislaufen.",
+        "Fahren Sie gemeinsam einen großen, langsamen Kreis über den Teppich."
+      ],
+      "variants": [
+        "Leichter: Nehmen Sie nur einen Teller und lassen Sie den anderen Fuß auf dem Boden.",
+        "Schwerer: Langsam rückwärts gleiten oder eine Kurve um ein Kissen fahren."
+      ],
+      "safety": "Nur auf einem Teppich oder Teppichboden, nie auf glattem, rutschigem Boden, mit einem Erwachsenen daneben und weit weg von Möbelecken.",
+      "tags": ["teller", "papier", "gleichgewicht", "musik", "regentag", "bewegung"]
+    },
     "art-tape-shapes": {
       "title": "Formen aus Klebeband",
       "goal": "Einfache Formen wie Kreis, Quadrat und Dreieck kennenlernen.",
@@ -271,6 +938,231 @@
       ],
       "safety": "Kleben Sie keine Wackelaugen, Perlen oder Verzierungen auf: Malen Sie das Gesicht, damit sich keine Teile lösen können.",
       "tags": ["socken", "puppen", "tiere", "geschichten", "rollenspiel", "mit geschwistern"]
+    },
+    "art-sponge-stamp": {
+      "title": "Schwammstempel",
+      "goal": "Entdecken, dass Farbe Abdrücke hinterlässt, und ausprobieren, wie fest die Hand drückt.",
+      "materials": ["Ein großer, neuer Küchenschwamm", "Abwaschbare, kindgerechte Farbe auf einem Plastikteller", "Ein großes Blatt Papier"],
+      "steps": [
+        "Geben Sie etwas Farbe auf den Teller und verstreichen Sie sie dünn.",
+        "Zeigen Sie Ihrem Kind, wie es den Schwamm in die Farbe und dann auf das Papier drückt.",
+        "Heben Sie den Schwamm gemeinsam ab und schauen Sie sich den Abdruck an.",
+        "Lassen Sie es das Blatt mit Abdrücken füllen, nah beieinander und weit auseinander, und seinem Bild einen Namen geben."
+      ],
+      "variants": [
+        "Leichter: Halten Sie den Schwamm mit ihm zusammen und stempeln Sie gemeinsam.",
+        "Schwerer: Bieten Sie zwei Farben an und lassen Sie es eine Reihe machen, abwechselnd die eine und die andere."
+      ],
+      "safety": "Nehmen Sie einen ganzen, großen Schwamm, von dem sich keine Stücke abreißen lassen, und abwaschbare, kindgerechte Farbe, immer unter Aufsicht.",
+      "tags": ["malen", "farben", "papier", "küche", "basteln", "am tisch"]
+    },
+    "art-tube-circles": {
+      "title": "Kreise mit Papprollen",
+      "goal": "Kreise drucken und anfangen, Formen und Größen zu erkennen.",
+      "materials": ["2 oder 3 Papprollen (von Küchenrolle oder Toilettenpapier)", "Abwaschbare, kindgerechte Farbe auf einem Plastikteller", "Ein großes Blatt Papier"],
+      "steps": [
+        "Tauchen Sie den Rand einer Rolle in die Farbe und drucken Sie einen Kreis aufs Papier.",
+        "Geben Sie Ihrem Kind die Rolle und lassen Sie es eigene Kreise drucken.",
+        "Suchen Sie gemeinsam Kreise, die sich berühren oder ineinander liegen.",
+        "Lassen Sie es mit einem nassen Finger Augen oder Punkte in einige Kreise malen."
+      ],
+      "variants": [
+        "Leichter: Lassen Sie es frei drucken, ohne eine bestimmte Form zu suchen.",
+        "Schwerer: Drücken Sie eine Rolle zu einem Oval zusammen und vergleichen Sie die beiden Formen."
+      ],
+      "safety": "Nehmen Sie abwaschbare, kindgerechte Farbe und bleiben Sie neben ihm, damit weder Finger noch Rolle in den Mund kommen.",
+      "tags": ["papprollen", "malen", "formen", "farben", "basteln", "regentag"]
+    },
+    "art-box-car": {
+      "title": "Ein Auto aus einem Karton",
+      "goal": "Sich etwas ausdenken, es verzieren und dann mit dem selbst Gebastelten spielen.",
+      "materials": ["Ein großer Karton, in den es sich setzen kann", "Dicke Wachsmalstifte oder abwaschbare Filzstifte", "4 Pappteller", "Breites Klebeband"],
+      "steps": [
+        "Öffnen Sie den Karton selbst oben und unten und entfernen Sie alle Heftklammern.",
+        "Lassen Sie Ihr Kind entscheiden, was für ein Auto es wird: ein Taxi, ein Feuerwehrauto, ein Bus.",
+        "Malen Sie gemeinsam die Türen, die Lichter und das Lenkrad.",
+        "Kleben Sie die Pappteller als Räder an die Seiten.",
+        "Lassen Sie es einsteigen und durch die Wohnung „fahren“, indem es im Karton läuft."
+      ],
+      "variants": [
+        "Leichter: Verzieren Sie nur die Seiten und machen Sie daraus ein geparktes Auto zum Hineinsetzen.",
+        "Schwerer: Malen Sie ein Nummernschild und bauen Sie aus einem anderen Karton eine Tankstelle."
+      ],
+      "safety": "Prüfen Sie, dass der Karton keine Heftklammern oder harten Kanten hat, oben und unten offen ist und Ihr Kind darin geht, ohne zu rennen.",
+      "tags": ["kartons", "autos", "teller", "basteln", "fantasie", "regentag", "mit geschwistern"]
+    },
+    "art-floor-mural": {
+      "title": "Wandbild auf dem Boden",
+      "goal": "Mit dem ganzen Arm malen und eine große kreative Fläche teilen.",
+      "materials": ["Ein großes Stück Packpapier oder mehrere zusammengeklebte Blätter", "Malerkrepp", "Dicke Wachsmalstifte"],
+      "steps": [
+        "Kleben Sie das Papier an allen vier Ecken auf dem Boden fest.",
+        "Legen oder knien Sie sich gemeinsam um das Papier.",
+        "Malen Sie lange Linien und Kurven und lassen Sie Ihr Kind Ihren folgen oder eigene malen.",
+        "Fragen Sie, was es in dem Bild sieht, und schreiben Sie daneben, was es sagt."
+      ],
+      "variants": [
+        "Leichter: Geben Sie ihm einen einzigen dicken Wachsmalstift und lassen Sie es frei kritzeln.",
+        "Schwerer: Malen Sie eine lange Straße und lassen Sie es Häuser, Bäume und Menschen daneben malen."
+      ],
+      "safety": "Nehmen Sie dicke Wachsmalstifte, die nicht in kleine Stücke brechen, und sammeln Sie danach alle Reste auf.",
+      "tags": ["papier", "wachsmalstifte", "klebeband", "straße", "farben", "regentag", "mit geschwistern"]
+    },
+    "art-shadow-tracing": {
+      "title": "Schatten nachmalen",
+      "goal": "Die Form von Dingen an ihren Schatten erkennen und einen Umriss nachfahren.",
+      "materials": ["3 große Spielsachen mit klarer Form (ein Dinosaurier, ein Auto, eine Puppe)", "Ein großes Blatt Papier", "Dicke Wachsmalstifte", "Ein sonniges Fenster"],
+      "steps": [
+        "Legen Sie das Papier auf den Boden oder einen Tisch, wo morgens oder nachmittags die Sonne hinscheint.",
+        "Stellen Sie ein Spielzeug an den Rand des Papiers, sodass sein Schatten darauf fällt.",
+        "Lassen Sie Ihr Kind den Rand des Schattens mit einem Wachsmalstift nachfahren.",
+        "Nehmen Sie das Spielzeug weg, schauen Sie sich die Form an und lassen Sie es sie ausmalen oder ihr ein Gesicht malen."
+      ],
+      "variants": [
+        "Leichter: Fahren Sie den Schatten selbst nach und lassen Sie es ihn ausmalen.",
+        "Schwerer: Kommen Sie eine Stunde später zurück und vergleichen Sie, wo der Schatten jetzt ist."
+      ],
+      "safety": "Achten Sie darauf, dass es nie direkt in die Sonne schaut, und nehmen Sie dicke Wachsmalstifte, die nicht in kleine Stücke brechen.",
+      "tags": ["schatten", "spielsachen", "papier", "wachsmalstifte", "tiere", "am morgen", "leise"]
+    },
+    "art-leaf-collage": {
+      "title": "Blättercollage",
+      "goal": "Die Natur anschauen und anfassen und ein Bild aus Blättern verschiedener Formen gestalten.",
+      "materials": ["5 bis 8 große Baumblätter aus dem Garten oder Park", "Breites Klebeband", "Ein Blatt Karton"],
+      "steps": [
+        "Gehen Sie in den Garten oder auf den Balkon und sammeln Sie gemeinsam große, trockene Blätter.",
+        "Fassen Sie jedes Blatt an und vergleichen Sie: groß oder klein, glatt oder rau.",
+        "Kleben Sie einen Streifen Klebeband mit der klebrigen Seite nach oben auf den Karton.",
+        "Lassen Sie Ihr Kind die Blätter aufkleben, wo es möchte, und waschen Sie sich danach die Hände."
+      ],
+      "variants": [
+        "Leichter: Lassen Sie es die Blätter nur auf den Karton legen, und Sie kleben sie fest.",
+        "Schwerer: Reihen Sie sie vor dem Aufkleben vom größten zum kleinsten auf."
+      ],
+      "safety": "Wählen Sie nur große Blätter von Bäumen, die Sie kennen, achten Sie darauf, dass sie nicht in den Mund kommen, und waschen Sie danach die Hände.",
+      "tags": ["blätter", "natur", "klebeband", "größen", "draußen", "basteln"]
+    },
+    "art-handprint-tree": {
+      "title": "Handabdruck-Baum",
+      "goal": "Farbe auf der Haut spüren und die eigene Hand zu einem Teil eines Bildes machen.",
+      "materials": ["Abwaschbare, kindgerechte Farbe in zwei Farbtönen auf Plastiktellern", "Ein großes Blatt Papier", "Ein feuchter Lappen"],
+      "steps": [
+        "Malen Sie selbst einen braunen Stamm in die Mitte des Blattes.",
+        "Lassen Sie Ihr Kind eine offene Hand in die grüne Farbe drücken.",
+        "Lassen Sie es die Hand mehrmals rund um den Stamm abdrucken, wie Blätter.",
+        "Wischen Sie die Hand mit dem Lappen ab und tupfen Sie mit einem Finger rote Punkte als Früchte dazu."
+      ],
+      "variants": [
+        "Leichter: Bemalen Sie seine Hand selbst mit dem Pinsel und drucken Sie gemeinsam.",
+        "Schwerer: Lassen Sie es Farben zur Jahreszeit wählen: Grüntöne für den Frühling, Orangetöne für den Herbst."
+      ],
+      "safety": "Nehmen Sie nur abwaschbare, kindgerechte Farbe, halten Sie den Lappen bereit und lassen Sie es mit der Farbe nicht allein, damit sie nicht in den Mund kommt.",
+      "tags": ["malen", "hände", "farben", "papier", "natur", "am tisch"]
+    },
+    "art-paper-plate-mask": {
+      "title": "Maske aus einem Pappteller",
+      "goal": "Eine Figur erfinden, sie verzieren und so tun, als wäre es jemand anderes.",
+      "materials": ["Ein Pappteller", "Wachsmalstifte oder abwaschbare Filzstifte", "Eine Papprolle", "Breites Klebeband"],
+      "steps": [
+        "Lassen Sie Ihr Kind aussuchen, welches Tier oder welche Figur die Maske wird.",
+        "Schneiden Sie selbst zwei große Löcher für die Augen aus.",
+        "Lassen Sie es das Gesicht der Figur malen und ausmalen.",
+        "Kleben Sie die Papprolle unten als Griff an und lassen Sie es die Maske vors Gesicht halten.",
+        "Spielen Sie, dass die Figur spricht und sich bewegt, wie sie es tun würde."
+      ],
+      "variants": [
+        "Leichter: Malen Sie das Gesicht selbst und lassen Sie es nach Lust ausmalen.",
+        "Schwerer: Basteln Sie zwei Masken und spielen Sie ein kleines Theaterstück."
+      ],
+      "safety": "Schneiden Sie die Augenlöcher selbst mit einer Schere, die außer Reichweite bleibt, und nehmen Sie einen Griff zum Halten: kein Gummiband und keine Schnüre um den Hals.",
+      "tags": ["teller", "papprollen", "tiere", "rollenspiel", "basteln", "fantasie", "mit geschwistern"]
+    },
+    "art-portrait-of-you": {
+      "title": "Ein Bild von dir",
+      "goal": "Ein Gesicht genau anschauen und jeden Teil an seine Stelle malen.",
+      "materials": ["Ein Blatt Papier", "Wachsmalstifte oder abwaschbare Filzstifte"],
+      "steps": [
+        "Setzen Sie sich am Tisch einander gegenüber.",
+        "Lassen Sie Ihr Kind Sie anschauen und sagen, welche Form Ihr Gesicht hat: rund, lang.",
+        "Lassen Sie es zuerst den Umriss malen, dann die Augen, die Nase und den Mund.",
+        "Fragen Sie, welche Farbe Ihre Haare und Augen haben, und lassen Sie es sie dazumalen.",
+        "Tauschen Sie dann: Sie malen es und vergleichen die beiden Bilder."
+      ],
+      "variants": [
+        "Leichter: Malen Sie selbst einen großen Kreis und lassen Sie es Augen, Nase und Mund dazumalen.",
+        "Schwerer: Lassen Sie es die ganze Familie malen und zu jeder Person etwas sagen, das es an ihr mag."
+      ],
+      "safety": "Nehmen Sie abwaschbare Filzstifte und erinnern Sie es daran, dass nur auf Papier gemalt wird, nie auf Gesichter.",
+      "tags": ["zeichnen", "familie", "papier", "farben", "leise", "am tisch", "ruhig"]
+    },
+    "art-tube-binoculars": {
+      "title": "Fernglas aus Pappe",
+      "goal": "Ein einfaches Spielzeug bauen und damit die Umgebung erkunden.",
+      "materials": ["2 Toilettenpapierrollen", "Klebeband", "Wachsmalstifte oder abwaschbare Filzstifte"],
+      "steps": [
+        "Lassen Sie Ihr Kind beide Rollen mit Streifen, Punkten oder Farben verzieren.",
+        "Kleben Sie die Rollen selbst nebeneinander zusammen.",
+        "Schauen Sie gemeinsam durch das Fernglas und benennen Sie, was Sie sehen.",
+        "Gehen Sie auf den Balkon oder ans Fenster und suchen Sie einen Vogel, einen Baum oder etwas Rotes."
+      ],
+      "variants": [
+        "Leichter: Nehmen Sie nur eine Rolle als Fernrohr.",
+        "Schwerer: Nennen Sie etwas im Zimmer und lassen Sie es nur durch das Fernglas danach suchen."
+      ],
+      "safety": "Keine Schnur zum Umhängen; lassen Sie es im Stehen hindurchschauen, nicht beim Gehen, und nie in die Sonne.",
+      "tags": ["papprollen", "klebeband", "farben", "aufmerksamkeit", "draußen", "basteln"]
+    },
+    "art-draw-to-music": {
+      "title": "Musik malen",
+      "goal": "Das Gehörte in Striche verwandeln: schnell, langsam, sanft oder kräftig.",
+      "materials": ["Ein großes Blatt Papier", "2 oder 3 dicke Wachsmalstifte", "Ihre Stimme zum Singen oder Summen"],
+      "steps": [
+        "Kleben Sie das Blatt am Tisch fest, damit es nicht verrutscht.",
+        "Summen Sie ein langsames Lied und lassen Sie Ihr Kind den Stift langsam dazu bewegen.",
+        "Wechseln Sie zu einem schnellen Lied und lassen Sie es schnell malen, mit Zickzack und Punkten.",
+        "Schauen Sie sich am Ende das Papier an und suchen Sie die langsamen und die schnellen Stellen."
+      ],
+      "variants": [
+        "Leichter: Führen Sie die ersten Male seine Hand, erst langsam, dann schnell.",
+        "Schwerer: Lassen Sie es jedes Mal die Farbe wechseln, wenn das Lied wechselt."
+      ],
+      "safety": "Nehmen Sie dicke Wachsmalstifte, die nicht in kleine Stücke brechen, und räumen Sie sie danach weg.",
+      "tags": ["musik", "lieder", "wachsmalstifte", "papier", "am tisch", "vor dem schlafen"]
+    },
+    "art-patio-chalk": {
+      "title": "Kreide im Garten",
+      "goal": "Draußen groß malen und eine Welt zum Spielen erschaffen.",
+      "materials": ["Dicke bunte Kreide", "Der Boden im Garten, auf der Terrasse oder dem Balkon", "Ein großes Spielzeugauto"],
+      "steps": [
+        "Malen Sie gemeinsam eine lange, kurvige Straße auf den Boden.",
+        "Lassen Sie Ihr Kind Häuser, Bäume oder einen See an den Rand malen.",
+        "Lassen Sie es das Auto über die Straße fahren, die Sie gerade gemalt haben.",
+        "Lassen Sie es am Ende einen Teil mit einem feuchten Lappen wegwischen und etwas Neues malen."
+      ],
+      "variants": [
+        "Leichter: Lassen Sie es frei große Linien und Kreise malen.",
+        "Schwerer: Fahren Sie den Umriss seines Körpers nach, während es auf dem Boden liegt, und lassen Sie es Gesicht und Kleidung dazumalen."
+      ],
+      "safety": "Nehmen Sie dicke Kreide, bleiben Sie neben ihm, damit keine Stücke in den Mund kommen, und malen Sie weit weg von Stufen und der Balkonkante.",
+      "tags": ["kreide", "autos", "straße", "farben", "draußen", "am morgen", "mit geschwistern"]
+    },
+    "art-paper-chain": {
+      "title": "Papierkette",
+      "goal": "Einem Farbmuster folgen und Teile mit den Händen verbinden.",
+      "materials": ["Streifen aus buntem Papier, einen Finger breit, vom Erwachsenen geschnitten", "Klebeband oder ein kindgerechter Klebestift"],
+      "steps": [
+        "Schneiden Sie selbst lange, breite Papierstreifen in zwei oder drei Farben.",
+        "Zeigen Sie Ihrem Kind, wie man einen Streifen zu einem Ring schließt und mit Klebeband festklebt.",
+        "Lassen Sie es den nächsten Streifen durch den Ring fädeln und schließen.",
+        "Folgen Sie einem Farbmuster: rot, blau, rot, blau.",
+        "Hängen Sie die Kette in seinem Zimmer auf, außerhalb seiner Reichweite."
+      ],
+      "variants": [
+        "Leichter: Lassen Sie es für jeden Ring eine beliebige Farbe wählen, ohne Muster.",
+        "Schwerer: Lassen Sie es ein Muster aus drei Farben erfinden und allein fortsetzen."
+      ],
+      "safety": "Keine Schere für das Kind: Die Streifen schneiden Sie, und hängen Sie die Kette weit weg vom Bett und außer Reichweite auf.",
+      "tags": ["papier", "farben", "klebeband", "basteln", "zählen", "regentag", "am tisch"]
     },
     "language-spoon-story": {
       "title": "Löffelgeschichte",
@@ -340,6 +1232,213 @@
       "safety": "Nehmen Sie nur kalte Töpfe und Plastikdosen, nie Glas, und füllen Sie nichts Kleines hinein, um Rasseln zu basteln.",
       "tags": ["musik", "geräusche", "küche", "töpfe", "tiere", "mit geschwistern"]
     },
+    "language-towel-body-parts": {
+      "title": "Abtrocknen und benennen",
+      "goal": "Die Namen der Körperteile lernen, während Sie es nach dem Baden abtrocknen.",
+      "materials": ["Ein großes, weiches Handtuch"],
+      "steps": [
+        "Wickeln Sie Ihr Kind nach dem Baden in das Handtuch und setzen Sie sich an einen warmen Ort.",
+        "Trocknen Sie langsam einen Körperteil ab und benennen Sie ihn: „Jetzt deine Füße.“",
+        "Fragen Sie: „Was trocknen wir als Nächstes ab?“ und lassen Sie es auf einen Körperteil zeigen.",
+        "Enden Sie mit einer Kuschelumarmung im Handtuch."
+      ],
+      "variants": [
+        "Leichter: Benennen Sie nur vier große Teile: Hände, Füße, Bauch und Kopf.",
+        "Schwerer: Nehmen Sie kleinere Teile dazu, wie Ellbogen, Knie, Knöchel und Ohren."
+      ],
+      "safety": "Trocknen Sie es im Sitzen auf dem Boden oder auf einer rutschfesten Matte ab, nie stehend in der Badewanne oder auf nassem Boden.",
+      "tags": ["handtücher", "körper", "wörter", "im bad", "nach dem baden", "ruhig"]
+    },
+    "language-tube-phone": {
+      "title": "Telefon aus Pappe",
+      "goal": "Abwechselnd sprechen und zuhören in einem gespielten Gespräch üben.",
+      "materials": ["Eine Papprolle von der Küchenrolle oder zwei von Toilettenpapier"],
+      "steps": [
+        "Halten Sie ein Ende der Rolle an Ihren Mund und das andere in die Nähe seines Ohrs, ohne es zu berühren.",
+        "Begrüßen Sie es leise: „Hallo, wer ist da?“ und warten Sie auf seine Antwort.",
+        "Tauschen Sie: Jetzt spricht es, und Sie hören zu.",
+        "Stellen Sie einfache Fragen: was es gegessen hat, womit es spielt, wie es seinem Teddy geht."
+      ],
+      "variants": [
+        "Leichter: Sagen Sie abwechselnd nur „Hallo“ und „Tschüss“.",
+        "Schwerer: Rufen Sie eine erfundene Figur an, zum Beispiel Herrn Bär, und lassen Sie es für ihn antworten."
+      ],
+      "safety": "Sprechen Sie immer leise in die Rolle und drücken Sie sie nicht ans Ohr: Halten Sie ein paar Finger Abstand.",
+      "tags": ["papprollen", "gespräch", "wörter", "leise", "schnell", "kuscheltiere"]
+    },
+    "language-window-words": {
+      "title": "Was siehst du aus dem Fenster?",
+      "goal": "Mit neuen Wörtern beschreiben, was es sieht: das Wetter, die Farben und was sich bewegt.",
+      "materials": ["Ein geschlossenes Fenster mit etwas Aussicht", "Ein Kissen, um gemeinsam darauf zu sitzen"],
+      "steps": [
+        "Schauen Sie am Morgen gemeinsam aus dem Fenster.",
+        "Fragen Sie: „Scheint die Sonne oder ist es bewölkt? Regnet es?“",
+        "Suchen Sie Dinge, die sich bewegen: einen Vogel, ein Auto, die Blätter.",
+        "Benennen Sie jedes Ding mit einem Wort mehr: „ein rotes Auto“, „ein kleiner Vogel“."
+      ],
+      "variants": [
+        "Leichter: Zeigen Sie auf etwas und lassen Sie Ihr Kind es benennen.",
+        "Schwerer: Lassen Sie es erzählen, was es sieht, als wäre es eine Geschichte: „Es war einmal ein Hund, der …“"
+      ],
+      "safety": "Lassen Sie das Fenster geschlossen und nehmen Sie es auf den Arm, wenn es nicht hinaussehen kann; stellen Sie es nie auf Stühle oder Möbel in der Nähe des Fensters.",
+      "tags": ["fenster", "wetter", "farben", "autos", "am morgen", "wörter", "ruhig"]
+    },
+    "language-whisper-secrets": {
+      "title": "Geflüsterte Geheimnisse",
+      "goal": "Genau zuhören und Wörter leise wiederholen, um die Lautstärke der eigenen Stimme zu steuern.",
+      "materials": ["Ein Kissen, um gemeinsam in einer ruhigen Ecke zu sitzen"],
+      "steps": [
+        "Setzen Sie sich ganz nah zusammen, jeder auf ein Kissen oder beide auf dasselbe.",
+        "Flüstern Sie ihm ein Wort ins Ohr: „Katze“.",
+        "Lassen Sie es Ihnen das Wort ganz leise zurück ins Ohr flüstern.",
+        "Gehen Sie zu zwei Wörtern über, „müde Katze“, und lassen Sie es Ihnen dann ein Geheimnis erzählen."
+      ],
+      "variants": [
+        "Leichter: Nehmen Sie Wörter, die es gut kennt, wie Mama, Wasser oder Brot.",
+        "Schwerer: Geben Sie einen kurzen Satz über drei Personen weiter und vergleichen Sie, wie er am Ende ankommt."
+      ],
+      "safety": "Flüstern Sie mit sanfter Stimme, ohne zu pusten oder zu rufen, und halten Sie keinen Gegenstand an sein Ohr.",
+      "tags": ["leise", "wörter", "zuhören", "kissen", "vor dem schlafen", "mit geschwistern"]
+    },
+    "language-opposites-cushions": {
+      "title": "Oben und unten, groß und klein",
+      "goal": "Gegensätzliche Wörter verstehen, indem es sich mit Kissen bewegt.",
+      "materials": ["2 oder 3 Kissen oder Kopfkissen"],
+      "steps": [
+        "Legen Sie die Kissen auf den Boden, weit weg von Möbeln und Ecken.",
+        "Sagen Sie „oben“ und heben Sie ein Kissen über Ihre Köpfe; sagen Sie „unten“ und legen Sie es auf den Boden.",
+        "Machen Sie mit anderen Gegensätzen weiter: „groß“ ganz lang gestreckt, „klein“ zu einer Kugel zusammengerollt.",
+        "Probieren Sie „schnell“ und „langsam“, indem Sie um die Kissen herumgehen."
+      ],
+      "variants": [
+        "Leichter: Nehmen Sie nur ein Paar, oben und unten, mehrmals hintereinander.",
+        "Schwerer: Sagen Sie ein Wort und lassen Sie Ihr Kind das Gegenteil machen: Wenn Sie „oben“ sagen, geht es nach unten."
+      ],
+      "safety": "Spielen Sie auf dem Boden, auf einem Teppich und weit weg von Ecken, mit weichen Kissen ohne lose Reißverschlüsse.",
+      "tags": ["kissen", "kopfkissen", "gegensätze", "wörter", "bewegung", "regentag"]
+    },
+    "language-day-recap": {
+      "title": "Was haben wir heute gemacht?",
+      "goal": "Sich an den Tag erinnern und ihn der Reihe nach erzählen, mit Wörtern wie zuerst, dann und zum Schluss.",
+      "materials": ["Sein Kopfkissen und sein Lieblingskuscheltier"],
+      "steps": [
+        "Wenn Ihr Kind im Bett liegt, legen Sie sich daneben und sprechen Sie leiser.",
+        "Fragen Sie: „Was haben wir heute als Erstes gemacht?“",
+        "Machen Sie weiter mit „Und dann?“ und helfen Sie mit Hinweisen, wenn es nicht weiterweiß.",
+        "Enden Sie mit dem Letzten des Tages: „Und zum Schluss sind wir schlafen gegangen.“"
+      ],
+      "variants": [
+        "Leichter: Fragen Sie nur nach einer Sache: „Was hat dir heute am besten gefallen?“",
+        "Schwerer: Lassen Sie es den Tag der Reihe nach seinem Kuscheltier erzählen, während Sie nur zuhören."
+      ],
+      "safety": "Lassen Sie Kopfkissen und Kuscheltier neben seinem Kopf, nie auf dem Gesicht, und nehmen Sie zusätzliche Kissen aus dem Bett.",
+      "tags": ["vor dem schlafen", "kopfkissen", "kuscheltiere", "erinnerungen", "wörter", "ruhig"]
+    },
+    "language-question-cube": {
+      "title": "Der Fragewürfel",
+      "goal": "Einfache Fragen beantworten und mithilfe von Bildern über seine Welt sprechen.",
+      "materials": ["Eine kleine, würfelförmige Pappschachtel", "Papier, Klebeband und ein Filzstift"],
+      "steps": [
+        "Bekleben Sie die Schachtel mit Papier und Klebeband und malen Sie auf jede Seite etwas Vertrautes: eine Katze, das Haus, die Sonne, Essen, die Familie, ein Spielzeug.",
+        "Lassen Sie Ihr Kind den Würfel vorsichtig über den Boden rollen.",
+        "Schauen Sie auf die obere Seite und fragen Sie: „Was weißt du darüber? Magst du das?“",
+        "Hören Sie seine Antwort an, fügen Sie selbst einen Satz hinzu und lassen Sie es noch einmal würfeln."
+      ],
+      "variants": [
+        "Leichter: Benennen Sie nur das Bild, das oben liegt.",
+        "Schwerer: Lassen Sie es aus zwei Würfen hintereinander einen Satz bilden: „Die Katze frisst zu Hause.“"
+      ],
+      "safety": "Kleben Sie die Schachtel fest zu, damit sie nicht aufgeht, und lassen Sie es sie auf dem Teppich rollen, weit weg von Gesichtern und Fenstern.",
+      "tags": ["kartons", "pappe", "klebeband", "bilder", "fragen", "wörter", "regentag"]
+    },
+    "language-rhyme-pot": {
+      "title": "Der Reimtopf",
+      "goal": "Darauf hören, wie Wörter enden, und entdecken, welche sich reimen.",
+      "materials": ["Ein kalter, leerer Topf", "Ein Holzlöffel"],
+      "steps": [
+        "Erklären Sie: Wenn zwei Wörter am Ende gleich klingen, reimen sie sich: „Maus, Haus“.",
+        "Sagen Sie langsam zwei Wörter: „Hose, Rose“.",
+        "Wenn sie sich reimen, darf Ihr Kind mit dem Löffel sanft auf den Topf schlagen; wenn nicht, bleibt es still.",
+        "Mischen Sie Paare, die sich reimen, mit Paaren, die sich nicht reimen: „Bett, nett“, „Sonne, Haus“."
+      ],
+      "variants": [
+        "Leichter: Sagen Sie immer dasselbe erste Wort und ändern Sie nur das zweite: „Maus, Haus“, „Maus, Laus“, „Maus, Tisch“.",
+        "Schwerer: Sagen Sie ein Wort und lassen Sie es ein anderes finden, das sich darauf reimt."
+      ],
+      "safety": "Nehmen Sie einen kalten, leeren Topf weit weg vom heißen Herd und zeigen Sie ihm, wie man sanft schlägt.",
+      "tags": ["reime", "wörter", "töpfe", "löffel", "musik", "küche", "in der küche"]
+    },
+    "language-pretend-shop": {
+      "title": "Der Kaufladen in der Küche",
+      "goal": "Begrüßen, „bitte“ sagen und Lebensmittel benennen üben, während Sie Kaufladen spielen.",
+      "materials": ["Leere, saubere Packungen und Behälter (Müsli, Kekse, Joghurtbecher)", "Ein Korb oder ein Karton für den Einkauf", "Große Blätter Papier als Spielgeld"],
+      "steps": [
+        "Stellen Sie die Packungen wie in einem Laden auf einen niedrigen Tisch oder auf den Boden.",
+        "Seien Sie zuerst die Kundschaft: „Guten Morgen, ich hätte gern eine Packung Müsli, bitte.“",
+        "Lassen Sie Ihr Kind die Packung suchen, in den Korb legen und mit einem Blatt Papier kassieren.",
+        "Tauschen Sie die Rollen: Jetzt kauft es ein, und Sie bedienen.",
+        "Räumen Sie am Ende die Packungen gemeinsam in ihren Karton."
+      ],
+      "variants": [
+        "Leichter: Lassen Sie es Ihnen nur geben, worum Sie bitten, und „bitte schön“ sagen.",
+        "Schwerer: Lassen Sie es zwei oder drei Dinge aus dem Gedächtnis verlangen und zählen, wie viele im Korb sind."
+      ],
+      "safety": "Nehmen Sie nur große, leere, saubere Packungen aus Pappe oder Plastik, ohne Dosen, Glas, kleine Deckel oder Münzen.",
+      "tags": ["kartons", "behälter", "küche", "kaufladen", "wörter", "rollenspiel", "mit geschwistern", "regentag"]
+    },
+    "language-describe-drawing": {
+      "title": "Mal, was ich sage",
+      "goal": "Mit Worten erklären, was gemalt werden soll, und Anweisungen zuhören.",
+      "materials": ["Große Blätter Papier", "Dicke Wachsmalstifte oder abwaschbare Filzstifte"],
+      "steps": [
+        "Bitten Sie Ihr Kind, Ihnen zu sagen, was Sie malen sollen: „Mal ein Haus.“",
+        "Malen Sie nur, was es sagt, und fragen Sie nach Einzelheiten: „Hat es Fenster? Welche Farbe hat die Tür?“",
+        "Tauschen Sie: Jetzt bitten Sie um etwas Einfaches, zum Beispiel eine Sonne mit Gesicht, und es malt.",
+        "Lassen Sie es am Ende erzählen, was auf beiden Bildern passiert."
+      ],
+      "variants": [
+        "Leichter: Malen Sie gleichzeitig dasselbe, jeder auf seinem Blatt, während Sie es benennen.",
+        "Schwerer: Lassen Sie es Ihnen Anweisungen geben, mit dem Rücken zu Ihnen, ohne Ihr Bild zu sehen, und vergleichen Sie danach."
+      ],
+      "safety": "Nehmen Sie dicke Wachsmalstifte oder abwaschbare Filzstifte und behalten Sie die Kappen am Ende selbst, weil sie klein sind.",
+      "tags": ["papier", "filzstifte", "zeichnen", "wörter", "farben", "am tisch", "leise"]
+    },
+    "language-story-box": {
+      "title": "Die Geschichtenkiste",
+      "goal": "Mit Dingen aus der Wohnung eine Geschichte mit Anfang, Mitte und Ende erfinden.",
+      "materials": ["Ein Karton", "4 große, verschiedene Gegenstände (ein Schuh, ein Holzlöffel, ein Kuscheltier, ein kleines Handtuch)"],
+      "steps": [
+        "Legen Sie die Gegenstände in den Karton, ohne dass Ihr Kind es sieht.",
+        "Lassen Sie es den ersten herausnehmen und damit die Geschichte beginnen: „Es war einmal ein Schuh …“",
+        "Nehmen Sie selbst den nächsten heraus und fügen Sie einen Satz hinzu, der die Geschichte weiterführt.",
+        "Wechseln Sie sich ab, bis der Karton leer ist.",
+        "Fragen Sie, wie die Geschichte endet, und erzählen Sie sie gemeinsam noch einmal von vorn."
+      ],
+      "variants": [
+        "Leichter: Nehmen Sie alle Gegenstände auf einmal heraus und erzählen Sie die Geschichte selbst, während es darauf zeigt.",
+        "Schwerer: Lassen Sie es die ganze Geschichte ohne Hilfe erzählen und ihr einen Titel geben."
+      ],
+      "safety": "Wählen Sie große Gegenstände ohne lose Teile oder scharfe Kanten und einen Karton ohne Heftklammern.",
+      "tags": ["kartons", "geschichten", "fantasie", "schuhe", "kuscheltiere", "regentag", "mit geschwistern"]
+    },
+    "language-sheet-theatre": {
+      "title": "Theater hinter dem Laken",
+      "goal": "Einem Publikum laut eine Geschichte erzählen, mit einer eigenen Stimme für jede Figur.",
+      "materials": ["Ein altes Bettlaken", "Zwei stabile Stühle", "2 oder 3 Kuscheltiere oder Puppen als Figuren"],
+      "steps": [
+        "Hängen Sie das Laken zwischen die beiden Stühle, auf Brusthöhe Ihres knienden Kindes.",
+        "Wählen Sie gemeinsam die Figuren und eine einfache Geschichte: ein Bär, der seinen Freund sucht.",
+        "Lassen Sie es sich hinter dem Laken verstecken und die Figuren oben entlang bewegen, während es die Geschichte erzählt.",
+        "Helfen Sie mit Fragen aus dem Publikum: „Und wohin geht der Bär jetzt?“",
+        "Tauschen Sie am Ende: Sie spielen das Theater, und es schaut zu."
+      ],
+      "variants": [
+        "Leichter: Spielen Sie das Theater gemeinsam hinter dem Laken, mit einem anderen Kuscheltier als Publikum.",
+        "Schwerer: Lassen Sie es die Geschichte mit einem Anfang, einem Problem und einem Ende planen und jeder Figur eine eigene Stimme geben."
+      ],
+      "safety": "Befestigen Sie das Laken gut an stabilen Stühlen, die nicht umkippen, und lassen Sie es sich das Laken nicht um den Hals wickeln.",
+      "tags": ["bettlaken", "kuscheltiere", "rollenspiel", "geschichten", "stühle", "regentag", "mit geschwistern"]
+    },
     "routine-toy-home": {
       "title": "Jedes Spielzeug nach Hause",
       "goal": "Aufräumen lernen und dass alles seinen Platz hat, genau wie im Spiel „An seinen Platz“.",
@@ -407,8 +1506,213 @@
       ],
       "safety": "Nehmen Sie Schuhe ohne lange Schnürsenkel und legen Sie die mit Absätzen oder Schnallen beiseite.",
       "tags": ["schuhe", "paare", "größen", "aufräumen", "schnell", "mit geschwistern"]
+    },
+    "routine-hand-washing": {
+      "title": "Das Lied der sauberen Hände",
+      "goal": "Die Schritte zum Händewaschen vor dem Essen lernen.",
+      "materials": ["Ein Waschbecken mit einem stabilen, rutschfesten Tritt", "Milde Seife", "Ein kleines Handtuch"],
+      "steps": [
+        "Helfen Sie Ihrem Kind vor dem Essen auf den Tritt und drehen Sie selbst das warme Wasser auf.",
+        "Machen Sie sich die Hände nass und geben Sie ihm etwas Seife auf die Hände.",
+        "Reiben Sie gemeinsam Handflächen, Handrücken und die Stellen zwischen den Fingern, während Sie ein kurzes Lied singen.",
+        "Spülen Sie ab, drehen Sie den Wasserhahn zu und lassen Sie es die Hände an seinem Handtuch abtrocknen."
+      ],
+      "variants": [
+        "Leichter: Lassen Sie es nur die Handflächen reiben, während Sie singen.",
+        "Schwerer: Lassen Sie es Ihnen vorher die Schritte der Reihe nach sagen und mit Ihrer Hilfe den Wasserhahn auf- und zudrehen."
+      ],
+      "safety": "Prüfen Sie die Wassertemperatur selbst, bleiben Sie neben ihm, solange es auf dem Tritt steht, und bewahren Sie die Seife außer Reichweite auf.",
+      "tags": ["wasser", "handtücher", "lieder", "im bad", "vor dem essen", "schnell"]
+    },
+    "routine-tooth-brushing": {
+      "title": "Zähneputzen Schritt für Schritt",
+      "goal": "Das Zähneputzen zu einem ruhigen Abendritual machen, mit einer Reihenfolge, die sich jeden Abend wiederholt.",
+      "materials": ["Seine Zahnbürste", "Kinderzahnpasta", "Ein Spiegel"],
+      "steps": [
+        "Stellen Sie sich vor dem Schlafen gemeinsam vor den Spiegel, jeder mit seiner Zahnbürste.",
+        "Geben Sie selbst eine sehr kleine Menge Zahnpasta auf seine Bürste.",
+        "Putzen Sie gemeinsam der Reihe nach: obere Zähne, untere Zähne, vorne und innen, und zählen Sie für jeden Teil bis fünf.",
+        "Putzen Sie am Ende selbst nach und lassen Sie es die Zahnpasta ausspucken."
+      ],
+      "variants": [
+        "Leichter: Lassen Sie es Sie nur bei den vorderen Zähnen nachmachen, während Sie den Rest putzen.",
+        "Schwerer: Lassen Sie es laut sagen, welcher Teil als Nächstes kommt, und für jeden bis zehn zählen."
+      ],
+      "safety": "Nehmen Sie nur einen Hauch Zahnpasta in der Größe eines Reiskorns, bewahren Sie die Tube außer Reichweite auf und lassen Sie es nicht mit der Bürste im Mund herumlaufen.",
+      "tags": ["zahnbürste", "spiegel", "zählen", "im bad", "vor dem schlafen", "schnell"]
+    },
+    "routine-sock-dusting": {
+      "title": "Die Staubsocke",
+      "goal": "Im Haushalt helfen und die Hände kräftigen, indem es niedrige Möbel mit einer Socke abstaubt.",
+      "materials": ["Eine alte, saubere Socke für jeden von Ihnen"],
+      "steps": [
+        "Ziehen Sie sich jeder eine Socke über die Hand, wie eine Handpuppe.",
+        "Wählen Sie ein niedriges, stabiles Möbelstück, zum Beispiel einen Tisch oder ein Regal auf seiner Höhe.",
+        "Zeigen Sie Ihrem Kind, wie es die Hand hin und her bewegt, um den Staub wegzuwischen.",
+        "Schauen Sie sich die Socke gemeinsam an: „Schau, wie viel Staub wir aufgesammelt haben.“",
+        "Bringen Sie die Socken am Ende in den Wäschekorb."
+      ],
+      "variants": [
+        "Leichter: Lassen Sie es nur einen Stuhl oder die Tischkante abstauben.",
+        "Schwerer: Lassen Sie es die Stuhlbeine abstauben und sagen, welches Möbelstück als Nächstes kommt."
+      ],
+      "safety": "Nehmen Sie die Socke allein und trocken, ohne Sprays oder Putzmittel, und stauben Sie nur niedrige, stabile Möbel ab.",
+      "tags": ["socken", "putzen", "helfen", "möbel", "regentag", "zu hause"]
+    },
+    "routine-bed-making": {
+      "title": "Das Bett machen",
+      "goal": "Am Morgen beim Bettmachen helfen und den Tag ordentlich beginnen.",
+      "materials": ["Sein Bett mit Laken oder Bettdecke", "Sein Kopfkissen und seine Kuscheltiere"],
+      "steps": [
+        "Stellen Sie sich am Morgen jeder auf eine Seite des Bettes.",
+        "Fassen Sie gemeinsam den Rand der Bettdecke und ziehen Sie sie gleichzeitig hoch.",
+        "Lassen Sie Ihr Kind das Kopfkissen wieder oben an seinen Platz legen.",
+        "Zum Schluss setzt es seine Kuscheltiere auf das Kopfkissen."
+      ],
+      "variants": [
+        "Leichter: Lassen Sie es nur die Kuscheltiere an ihren Platz setzen.",
+        "Schwerer: Lassen Sie es die Falten mit den Händen glatt streichen und seinen Schlafanzug falten und unter das Kopfkissen legen."
+      ],
+      "safety": "Machen Sie das Bett im Stehen auf dem Boden, ohne darauf zu klettern oder zu springen, und nehmen Sie eine leichte Bettdecke.",
+      "tags": ["bett", "kopfkissen", "bettlaken", "kuscheltiere", "helfen", "am morgen"]
+    },
+    "routine-bath-tidy": {
+      "title": "Aufräumen nach dem Baden",
+      "goal": "Die Badezeit mit einem kleinen, vertrauten Ritual beenden und auf die eigenen Sachen achten.",
+      "materials": ["Seine Badespielsachen", "Ein Korb oder ein Eimer mit Löchern", "Sein Handtuch", "Der Wäschekorb"],
+      "steps": [
+        "Wenn das Baden vorbei ist und Ihr Kind trocken und angezogen ist, gehen Sie gemeinsam zurück ins Bad.",
+        "Lassen Sie es die Spielsachen einzeln aus dem Wasser holen und zum Trocknen in den Korb legen.",
+        "Hängen Sie das Handtuch an einen niedrigen Haken und lassen Sie es mit den Händen glatt streichen.",
+        "Lassen Sie es seine schmutzige Kleidung zum Wäschekorb bringen und sagen, was es wegräumt: „Socke, T-Shirt“."
+      ],
+      "variants": [
+        "Leichter: Lassen Sie es nur die Spielsachen in den Korb legen, während Sie den Rest machen.",
+        "Schwerer: Lassen Sie es die Spielsachen beim Wegräumen zählen und am nächsten Tag prüfen, ob alle da sind."
+      ],
+      "safety": "Lassen Sie das Wasser selbst ab, bevor Sie anfangen, und wischen Sie den Boden trocken, damit er nicht rutschig ist.",
+      "tags": ["im bad", "spielsachen", "handtuch", "kleidung", "aufräumen", "vor dem schlafen"]
+    },
+    "routine-plant-watering": {
+      "title": "Die Pflanzen gießen",
+      "goal": "Jeden Tag für etwas Lebendiges sorgen und lernen, dass Pflanzen Wasser brauchen.",
+      "materials": ["Ein kleiner Plastikbecher", "Ungiftige Zimmer- oder Balkonpflanzen"],
+      "steps": [
+        "Füllen Sie am Morgen selbst etwas Wasser in den Becher.",
+        "Fühlen Sie gemeinsam die Erde: Wenn sie trocken ist, hat die Pflanze Durst.",
+        "Lassen Sie Ihr Kind das Wasser langsam nah am Stängel eingießen.",
+        "Füllen Sie den Becher für die nächste Pflanze nach und sagen Sie jeder Guten Morgen."
+      ],
+      "variants": [
+        "Leichter: Gießen Sie nur eine Pflanze gemeinsam, Ihre Hand über seiner.",
+        "Schwerer: Lassen Sie es die Pflanzen zählen und sich merken, welche es schon gegossen hat."
+      ],
+      "safety": "Nehmen Sie nur wenig Wasser und bleiben Sie neben ihm; halten Sie es auf dem Balkon vom Geländer fern und lassen Sie es weder Erde noch Blätter in den Mund nehmen.",
+      "tags": ["pflanzen", "wasser", "becher", "pflegen", "auf dem balkon", "am morgen"]
+    },
+    "routine-morning-dressing": {
+      "title": "Anziehen der Reihe nach",
+      "goal": "Die Reihenfolge beim Anziehen lernen und jedes Mal etwas weniger Hilfe brauchen.",
+      "materials": ["Seine Kleidung für den Tag: Unterwäsche, T-Shirt, Hose und Socken"],
+      "steps": [
+        "Legen Sie die Kleidung am Morgen in Form eines kleinen Menschen auf den Boden: oben das T-Shirt, darunter die Hose und am Ende die Socken.",
+        "Lassen Sie Ihr Kind sich zum Anziehen auf den Boden setzen.",
+        "Gehen Sie Stück für Stück vor, in der Reihenfolge, in der es angezogen wird, und benennen Sie jedes.",
+        "Helfen Sie nur, wo es nötig ist, und schauen Sie am Ende gemeinsam in den Spiegel."
+      ],
+      "variants": [
+        "Leichter: Lassen Sie es nur die Socken und das T-Shirt anziehen, und Sie machen den Rest.",
+        "Schwerer: Lassen Sie es die Kleidung am Abend vorher aussuchen und in Form eines kleinen Menschen bereitlegen."
+      ],
+      "safety": "Lassen Sie es sich im Sitzen auf dem Boden anziehen, damit es nicht fällt, und vermeiden Sie Kleidung mit langen Kordeln oder Bändern am Hals.",
+      "tags": ["kleidung", "socken", "anziehen", "reihenfolge", "selbstständigkeit", "am morgen"]
+    },
+    "routine-fruit-washing": {
+      "title": "Kartoffeln und Äpfel waschen",
+      "goal": "In der Küche mithelfen und großes Obst und Gemüse in etwas Wasser waschen.",
+      "materials": ["Ein großer Plastikbehälter mit etwas Wasser", "Ganze Äpfel und Kartoffeln", "Ein Geschirrtuch"],
+      "steps": [
+        "Stellen Sie den Behälter mit etwas Wasser auf ein Geschirrtuch auf einem niedrigen Tisch oder auf dem Boden.",
+        "Zeigen Sie Ihrem Kind, wie es jeden Apfel und jede Kartoffel mit den Händen abreibt.",
+        "Lassen Sie es sie herausnehmen und zum Trocknen auf das Geschirrtuch legen.",
+        "Zählen Sie gemeinsam, wie viele Sie gewaschen haben, und räumen Sie sie weg."
+      ],
+      "variants": [
+        "Leichter: Lassen Sie es nur die Äpfel waschen, während Sie die Kartoffeln übernehmen.",
+        "Schwerer: Lassen Sie es sie in zwei Haufen sortieren, Obst und Gemüse, und jeden zählen."
+      ],
+      "safety": "Nehmen Sie nur wenig Wasser und bleiben Sie neben ihm, weit weg vom heißen Herd und von Messern, und lassen Sie es nicht in rohe Kartoffeln beißen.",
+      "tags": ["wasser", "obst", "behälter", "helfen", "zählen", "küche", "in der küche"]
+    },
+    "routine-drawn-list": {
+      "title": "Eine gemalte Einkaufsliste",
+      "goal": "Bemerken, was zu Hause zur Neige geht, und es sich mit Bildern merken, bevor es lesen kann.",
+      "materials": ["Ein großes Blatt Papier", "Dicke Wachsmalstifte oder abwaschbare Filzstifte", "Die Obstschale und der Küchenschrank"],
+      "steps": [
+        "Schauen Sie gemeinsam in die Obstschale und den Schrank und fragen Sie: „Was geht uns aus?“",
+        "Lassen Sie Ihr Kind jedes Ding, das fehlt, groß und einfach untereinander malen.",
+        "Schreiben Sie selbst den Namen neben jedes Bild.",
+        "Wenn der Einkauf da ist, lassen Sie es jedes Ding suchen und sein Bild mit einem Strich durchstreichen."
+      ],
+      "variants": [
+        "Leichter: Sie malen die Dinge, und es malt sie aus und streicht sie durch, wenn der Einkauf kommt.",
+        "Schwerer: Lassen Sie es auch malen, wie viele gebraucht werden, zum Beispiel drei Äpfel."
+      ],
+      "safety": "Lassen Sie es die Bilder am Tisch durchstreichen, weit weg von Einkaufstaschen, Glas und Dosen.",
+      "tags": ["papier", "wachsmalstifte", "zeichnen", "küche", "obst", "helfen", "regentag"]
+    },
+    "routine-picture-schedule": {
+      "title": "Mein Tag in Bildern",
+      "goal": "Den Ablauf seines Tages verstehen und mit einem Bilderplan wissen, was als Nächstes kommt.",
+      "materials": ["Ein langer Papierstreifen oder 5 Blätter", "Filzstifte oder dicke Wachsmalstifte", "Malerkrepp"],
+      "steps": [
+        "Sprechen Sie darüber, was es jeden Tag macht: aufwachen, frühstücken, spielen, baden und schlafen.",
+        "Malen Sie jeden Moment als einfaches Bild und lassen Sie es Ihr Kind ausmalen.",
+        "Kleben Sie die Bilder der Reihe nach auf seiner Augenhöhe an die Wand.",
+        "Schauen Sie sich den Plan im Lauf des Tages gemeinsam an und lassen Sie es zeigen, was jetzt dran ist."
+      ],
+      "variants": [
+        "Leichter: Machen Sie nur drei Bilder: Morgen, Nachmittag und Nacht.",
+        "Schwerer: Lassen Sie es die Bilder selbst malen und ohne Hilfe ordnen."
+      ],
+      "safety": "Kleben Sie das Klebeband selbst an die Wand und behalten Sie die Kappen der Filzstifte, weil sie klein sind.",
+      "tags": ["papier", "klebeband", "filzstifte", "zeichnen", "tagesablauf", "am morgen", "regentag"]
+    },
+    "routine-backpack-ready": {
+      "title": "Der Rucksack für morgen",
+      "goal": "An den nächsten Tag denken und seine Sachen selbst vorbereiten.",
+      "materials": ["Sein Rucksack", "Was es morgen braucht: Wechselkleidung, ein Stofftaschentuch, seine Trinkflasche, ein Buch"],
+      "steps": [
+        "Fragen Sie vor dem Schlafen: „Was machen wir morgen? Was musst du mitnehmen?“",
+        "Machen Sie gemeinsam eine Liste im Kopf und zählen Sie sie an den Fingern ab.",
+        "Lassen Sie Ihr Kind jedes Ding in der Wohnung suchen und in den Rucksack packen.",
+        "Gehen Sie die Liste gemeinsam durch und stellen Sie den Rucksack an die Haustür."
+      ],
+      "variants": [
+        "Leichter: Legen Sie die Dinge selbst aufs Bett und lassen Sie es sie nur einpacken.",
+        "Schwerer: Malen Sie die Liste auf Papier und lassen Sie es jedes Ding beim Einpacken durchstreichen."
+      ],
+      "safety": "Halten Sie den Rucksack leicht und lassen Sie es sich Träger oder Schnüre nicht um den Hals hängen.",
+      "tags": ["rucksack", "kleidung", "vorbereiten", "zählen", "selbstständigkeit", "vor dem schlafen"]
+    },
+    "routine-recycling-sort": {
+      "title": "Mülltrennung",
+      "goal": "Materialien sortieren und mit dem, was zu Hause weggeworfen wird, lernen, auf die Umwelt zu achten.",
+      "materials": ["2 oder 3 große Kartons", "Sauberer Abfall: Papier, Pappschachteln und leere Plastikflaschen ohne Deckel"],
+      "steps": [
+        "Legen Sie in jeden Karton ein Beispiel: ein Blatt Papier, eine Pappschachtel, eine Flasche.",
+        "Sammeln Sie den restlichen sauberen Abfall auf dem Boden.",
+        "Lassen Sie Ihr Kind jedes Teil aufheben, sagen, woraus es ist, und in seinen Karton bringen.",
+        "Lassen Sie es am Ende die Pappschachteln mit den Händen flach drücken und bringen Sie alles gemeinsam zur Mülltonne."
+      ],
+      "variants": [
+        "Leichter: Trennen Sie nur zwei Dinge: Papier und Plastik.",
+        "Schwerer: Lassen Sie es erklären, warum jedes Ding in seinen Karton gehört, und in der Wohnung nach mehr suchen."
+      ],
+      "safety": "Prüfen Sie den Abfall vorher selbst: kein Glas, keine Dosen mit scharfen Kanten, keine kleinen Deckel oder Plastiktüten, und alles gut ausgespült.",
+      "tags": ["kartons", "pappe", "papier", "mülltrennung", "aufräumen", "in der küche"]
     }
   },
-  "searchHints": ["socken", "kartons", "klebeband", "tiere", "autos", "musik", "regentag", "vor dem schlafen", "leise"],
+  "searchHints": ["socken", "kartons", "klebeband", "papier", "tiere", "autos", "musik", "in der küche", "am morgen", "regentag", "vor dem schlafen", "leise"],
   "noResults": "Zu diesem Wort haben wir keine Ideen gefunden. Probieren Sie ein anderes oder tippen Sie auf einen der Vorschläge."
 }
