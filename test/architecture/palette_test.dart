@@ -95,12 +95,17 @@ void main() {
     });
 
     // HU-051 (decisión del dueño, 2026-11-17): rubí y esmeralda son exclusivos
-    // de las medallas; nunca en textos, mensajes, botones ni secciones.
-    test('rubí y esmeralda solo se usan en la medalla', () {
-      const medalPath = 'lib/presentation/widgets/medal_badge.dart';
+    // de las medallas; nunca en textos, mensajes, botones ni secciones. D-044
+    // (HU-056 P2): también son las luces roja y verde del semáforo.
+    test('rubí y esmeralda solo se usan en la medalla y en las luces del semáforo', () {
+      const allowed = {
+        'lib/presentation/widgets/medal_badge.dart',
+        'lib/presentation/widgets/traffic_light_view.dart',
+      };
       final offenders = [
         for (final path in files)
-          if (path != medalPath && RegExp(r'\bmedal(Ruby|Emerald)\b').hasMatch(File(path).readAsStringSync())) path,
+          if (!allowed.contains(path) && RegExp(r'\bmedal(Ruby|Emerald)\b').hasMatch(File(path).readAsStringSync()))
+            path,
       ];
       expect(offenders, isEmpty);
     });

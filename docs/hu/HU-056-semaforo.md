@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Estado** | **Lista (2026-11-25)**: el dueño responde las preguntas el 2026-11-25 (sección 12). Es el juego B de HU-052 (sección 3), que pasa a tener su propia historia |
+| **Estado** | **En curso (2026-12-16)**: entrega 1 en `feature/hu-056-1-traffic-light` (sección 15). **Lista (2026-11-25)**: el dueño responde las preguntas el 2026-11-25 (sección 12). Es el juego B de HU-052 (sección 3), que pasa a tener su propia historia |
 | **Épica** | E4 · Juegos |
 | **Prioridad** | P2 |
 | **Tamaño** | L (5–6 días, 3 entregas) |
@@ -193,3 +193,32 @@ En el tutorial (nivel 1), la mano **espera quieta y abierta** junto a la fila mi
 - Accidentes, sirenas o cualquier escena de peligro.
 - Conducir el coche con el dedo (es HU-053, «Carreras tranquilas»).
 - Edición de Navidad propia (P10).
+
+## 15. Desarrollo
+
+### 15.1 Entrega 1 (2026-12-16, rama `feature/hu-056-1-traffic-light`): el ciclo y la calle
+
+Solo dominio, sin nada visible: `GameId.trafficLight`, el cubit y la pantalla llegan con la entrega 2. Si `GameId` entrara ahora, la Zona de Padres mostraría «Semáforo» antes de que exista el juego.
+
+- **`TrafficRules`** (`lib/domain/traffic/traffic_cycle.dart`): la tabla 4.2 por ronda (verde, rojo mínimo y máximo, ámbar desde oro, anillo hasta rubí, distracciones, carriles desde obsidiana, tiempo desde oro). Con el lector de pantalla (`slow`), todas las luces duran el doble.
+- **`TrafficSchedule`**: la secuencia de luces sorteada con la semilla, en pasos de 0,25 s, preguntando por un instante (sin reloj). Empieza en rojo. Con dos carriles **se turnan**: mientras uno está en verde o ámbar, el otro está en rojo, con una espera al azar entre turnos. Así nunca están los dos en verde (4.2 permitía hasta 1 s) y el rojo de cada carril queda dentro de su rango (en obsidiana, de 3,5 a 7 s; en diamante, de 3 a 8 s).
+- **`TrafficLadder`**: los coches de cada nivel (4.1), el acceso (bronce y plata sin Premium) y el **tiempo calculado con el ciclo**:
+  - se calculan los ciclos necesarios: en cada verde caben tantos coches como cruces de 1,2 s quepan en él, al menos uno, y con dos carriles cada uno lleva la mitad;
+  - se multiplican por el ciclo más largo y por un factor que baja de 1,5 en oro a 1,2 en diamante en pasos iguales;
+  - siempre sobra al menos un ciclo entero, y el resultado se redondea al segundo hacia arriba. Por ejemplo: 20 s en el nivel 2 de oro y 44 s en el nivel 8 de diamante. Con el lector, el doble.
+- **`TrafficStars`**: 3★ con N ÷ 2 prisas o menos (hacia arriba), 2★ hasta N, 1★ con más (P5).
+- **`TrafficStreet`** (`traffic_street.dart`), la partida sin reloj:
+  - los coches se reparten por turnos entre los carriles;
+  - un toque en verde hace salir al primero, y otro antes de 0,6 s espera sin contar como prisa;
+  - en rojo o ámbar el toque es una prisa, y desde el tercero en la misma espera no cuenta (el semáforo «respira», `isCalming`);
+  - un coche que salió termina de cruzar aunque cambie la luz;
+  - el anillo de espera indica cuánto falta;
+  - los patitos cruzan solo en rojo, cuando ha llegado el último coche, y terminan 0,3 s antes del verde (entre 1,5 y 3 s; si no da tiempo, esperan al rojo siguiente). Con los tiempos de la tabla siempre les da tiempo: en bronce, tras un coche que sale en el último instante, quedan justo 1,5 s.
+- **Coches de la fila:** los 10 de calle de `Vehicle` (HU-052). 🚙 no está en ese catálogo y se queda fuera.
+- **Colores (P2):** D-044 en la especificación, `PALETA.md` y `palette_test`, que permite el rubí y el esmeralda en `traffic_light_view.dart`.
+- **Icono (P7), recibido el 2026-12-16** (`docs/brand/fuentes/icono-semaforo.png`, 1254 × 1254, transparencia real). Cumple: semáforo teal con poste, mano en la luz roja, flecha en la verde, coche coral con ventanas crema y ruedas teal mirando hacia la derecha, sin texto ni calle, y a 48 px se lee «un coche esperando al semáforo». Dos diferencias:
+  - **La luz ámbar venía encendida:** se apagó retocando la imagen (más oscura y mate), porque solo la verde debe estar encendida.
+  - **El verde encendido es más luminoso que el esmeralda:** se deja así, porque es la luz encendida de una ilustración (D-044).
+
+  Ya está en `assets/brand/traffic_light_icon.png` (256 px, recortado a su contorno). La tarjeta del menú llega con la entrega 2.
+- **Tests:** 28 (ciclo, escalera y calle), con el 100 % de líneas. Una simulación de partidas al azar en las 8 rondas comprueba que todos los coches aparcan y que nunca hay un patito y un coche a la vez en el paso de cebra de un carril.

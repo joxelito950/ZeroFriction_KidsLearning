@@ -187,6 +187,8 @@ Si las luces salen en rojo y verde intensos, pedir: «La roja es rubí oscuro #8
 
 Entregar como `assets/brand/traffic_light_icon.png`, 1024 × 1024 px con transparencia real.
 
+**Recibida el 2026-12-16** (`docs/brand/fuentes/icono-semaforo.png`, 1254 × 1254, transparencia real). Cumple: semáforo teal con poste, mano en la roja y flecha en la verde, coche coral con ventanas crema y ruedas teal mirando a la derecha, sin texto ni calle, y a 48 px se lee «un coche esperando al semáforo». La ámbar venía encendida y se apagó con un retoque (más oscura y mate); el verde encendido es más luminoso que el esmeralda y se deja así. Integrada como `assets/brand/traffic_light_icon.png` (256 px, recortada a su contorno); la tarjeta del menú llega con HU-056 entrega 2.
+
 ## 21. La cesta de «Clasificar» (destino del juego, HU-027, 2026-11-26)
 
 Sustituye a la cesta dibujada con código, que «se nota forzada» (dueño, 2026-11-26). La app usa **una sola imagen dos veces**: entera detrás de los objetos y, recortada desde el borde delantero hacia abajo, delante de ellos. Por eso la rejilla de la pared delantera tiene que tener **huecos de verdad transparentes**: por ellos se ven los objetos que hay dentro. Va sobre fondo blanco, en 2 a 6 cestas por tablero.
