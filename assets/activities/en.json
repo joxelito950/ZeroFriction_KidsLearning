@@ -68,6 +68,228 @@
       "safety": "Use only plastic, wooden or fabric objects that won't break and are bigger than your child's mouth.",
       "tags": ["attention", "kitchen", "spoons", "cups", "quietly", "at the table"]
     },
+    "search-pot-shuffle": {
+      "title": "Under which pot?",
+      "goal": "Follow an object with their eyes and remember where it went.",
+      "materials": ["3 small pots or plastic containers you can't see through", "A toy bigger than their mouth that fits underneath (a toy car, a small cuddly toy)"],
+      "steps": [
+        "Put the three pots upside down on the floor, side by side.",
+        "Show them the toy and hide it under one pot while they watch.",
+        "Ask: “Where is it?” and let them lift the pot.",
+        "When they find it, hide it under another pot and play again."
+      ],
+      "variants": [
+        "Easier: start with just two pots.",
+        "Harder: slowly swap the pots around before they look."
+      ],
+      "safety": "Use light pots with no glass lids, and a toy bigger than their mouth.",
+      "tags": ["pots", "kitchen", "in the kitchen", "hide and seek", "cars", "memory", "quick"]
+    },
+    "search-peekaboo-curtain": {
+      "title": "Peekaboo, where am I?",
+      "goal": "Look for a familiar person by following their voice and enjoy finding each other again.",
+      "materials": ["A long curtain, an open door or the back of the sofa"],
+      "steps": [
+        "Say: “I'm going to hide” and stand behind a curtain, leaving your feet showing.",
+        "Call their name softly so they can follow your voice.",
+        "When they find you, come out with a calm “peekaboo” and a hug.",
+        "Swap places: now they hide and you look for them out loud."
+      ],
+      "variants": [
+        "Easier: just cover your face with a towel in front of them.",
+        "Harder: hide quietly so they look for you without hearing your voice."
+      ],
+      "safety": "Hide only in the same room, and first move curtain and blind cords out of their reach.",
+      "tags": ["hide and seek", "no materials", "towel", "with siblings", "quick", "in the morning"]
+    },
+    "search-paper-stars": {
+      "title": "Hidden stars",
+      "goal": "Explore a room carefully and collect what they find.",
+      "materials": ["5 or 6 card stars or circles the size of your hand", "Masking tape", "A box or a basket"],
+      "steps": [
+        "Cut out the shapes yourself and tape them in low places: a chair leg, the door, the sofa.",
+        "Show them one and say: “There are more hidden, let's go and find them.”",
+        "When they find one, help them peel it off and drop it in the box.",
+        "At the end, count together the ones they found."
+      ],
+      "variants": [
+        "Easier: stick them all on the wall at their eye level.",
+        "Harder: use two colours and ask only for the ones of one colour."
+      ],
+      "safety": "Cut the shapes out of their reach, and don't let them put the paper or bits of tape in their mouth.",
+      "tags": ["paper", "tape", "boxes", "shapes", "counting", "for a rainy day"]
+    },
+    "search-torch-pictures": {
+      "title": "Pictures in the dark",
+      "goal": "Search with their eyes and name what appears, in a calm moment before bed.",
+      "materials": ["A torch (held by the adult)", "4 or 5 sheets with big, simple drawings (a sun, a cat, a house)", "Masking tape"],
+      "steps": [
+        "Tape the drawings to the bedroom walls at different heights.",
+        "Dim the lights and sit together on the bed or the floor.",
+        "Move the light slowly along the wall and stop when a drawing appears: “What is it?”",
+        "Let them tell you where to move the light to find the next one."
+      ],
+      "variants": [
+        "Easier: leave a soft light on and use just two drawings.",
+        "Harder: name a drawing and let them guide you to it with words (“up”, “towards the door”)."
+      ],
+      "safety": "You always hold the torch and put it away afterwards: don't let them play with it or its battery cover.",
+      "tags": ["torch", "flashlight", "paper", "animals", "before bed", "quietly", "calm"]
+    },
+    "search-patio-spy": {
+      "title": "What can you see from the balcony?",
+      "goal": "Calmly watch what is happening outside and put names to it.",
+      "materials": ["A balcony, a patio or a window overlooking the street", "A cushion to sit on"],
+      "steps": [
+        "Sit together on the balcony, in the patio or by a window.",
+        "Tell them what to look for, one thing at a time: “Can you see a bird? And a flower?”",
+        "When they point to it, name it together and say what it is like: big, red, moving.",
+        "Swap roles: let them tell you what to look for."
+      ],
+      "variants": [
+        "Easier: look only for things that move, like cars, dogs or birds.",
+        "Harder: look for colours or shapes: “something round”, “something green”."
+      ],
+      "safety": "Stay beside them the whole time and make sure they can't climb the railing or pull off plants to put in their mouth.",
+      "tags": ["outdoors", "animals", "cars", "colours", "colors", "words", "in the morning", "calm"]
+    },
+    "search-shape-hunt": {
+      "title": "Shape hunt at home",
+      "goal": "Recognise circles, squares and triangles in everyday things.",
+      "materials": ["A sheet with a big circle, square and triangle drawn in marker", "Things from around the house (plastic plates, pot lids, boxes, cushions)"],
+      "steps": [
+        "Draw the three shapes on the sheet and name them with your child.",
+        "Point to the circle and ask: “What in the house is round like this?”",
+        "Go with them to find it and place it next to the sheet: a plate, a lid, a clock.",
+        "Carry on with the square and then the triangle."
+      ],
+      "variants": [
+        "Easier: look only for round things.",
+        "Harder: look for shapes in big things, like the window, the door or the floor tiles."
+      ],
+      "safety": "Search only at their height, and first move glass or china plates out of reach.",
+      "tags": ["shapes", "paper", "plates", "boxes", "cushions", "at home"]
+    },
+    "search-lost-sock": {
+      "title": "The lost sock",
+      "goal": "Look carefully for one particular thing and recognise it by its colour or pattern.",
+      "materials": ["4 or 5 pairs of clean socks in different colours or patterns", "A basket"],
+      "steps": [
+        "Split the pairs and put one sock from each in the basket.",
+        "Hide the others around the room, in low places with a tip showing.",
+        "Give them a sock from the basket and say: “Its partner is lost, shall we find it?”",
+        "When they find it, put the two together and fold the pair before looking for the next one."
+      ],
+      "variants": [
+        "Easier: leave the hidden socks in plain sight, not covered.",
+        "Harder: use similar socks that differ in just one detail."
+      ],
+      "safety": "Hide the socks only in low, open places, never in drawers or behind furniture that could tip over.",
+      "tags": ["socks", "clothes", "pairs", "hide and seek", "baskets", "quietly"]
+    },
+    "search-hide-and-seek": {
+      "title": "Hide and seek at home",
+      "goal": "Wait for a turn, count and search with a plan while playing hide and seek together.",
+      "materials": ["None, just two or three tidy rooms"],
+      "steps": [
+        "Agree beforehand which rooms are for hiding and which are not.",
+        "Cover your eyes and count slowly to ten out loud while they hide.",
+        "Look for them saying out loud where you are looking: “Could they be behind the curtain?”",
+        "Swap roles: hide somewhere easy and let them find you."
+      ],
+      "variants": [
+        "Easier: play in just one room and leave a sleeve or a foot showing.",
+        "Harder: also hide a cuddly toy that has to be found afterwards."
+      ],
+      "safety": "Rule out dangerous hiding places first: wardrobes, washing machines, chests, boxes that close and anywhere high.",
+      "tags": ["hide and seek", "no materials", "with siblings", "moving", "counting", "for a rainy day"]
+    },
+    "search-what-changed": {
+      "title": "What's missing?",
+      "goal": "Exercise memory and attention by noticing what is no longer there.",
+      "materials": ["5 or 6 household objects on a tea towel (a plastic cup, a wooden spoon, a sock, a cuddly toy)"],
+      "steps": [
+        "Put the objects on the tea towel and name them together one by one.",
+        "Ask them to cover their eyes and take one away.",
+        "Let them look and tell you which one is missing; if it's hard, give a clue: “It was made of wood.”",
+        "Put it back and play again with another object."
+      ],
+      "variants": [
+        "Easier: start with just three objects.",
+        "Harder: instead of taking one away, swap two around and let them spot which."
+      ],
+      "safety": "Use big objects with no loose parts, and leave anything made of glass out.",
+      "tags": ["memory", "attention", "spoons", "cups", "cuddly toys", "at the table", "quietly"]
+    },
+    "search-count-and-bring": {
+      "title": "Bring me three spoons",
+      "goal": "Count real things while finding and carrying objects around the house.",
+      "materials": ["A basket or a box", "Things you have several of at home (wooden spoons, socks, cushions, plastic cups)"],
+      "steps": [
+        "Sit down with the empty basket and say a number and a thing: “Bring me two socks.”",
+        "When they come back, count together what they brought, touching each one.",
+        "If they brought more or fewer, count again slowly, without rushing to correct them.",
+        "Carry on with other numbers and objects until the basket is full."
+      ],
+      "variants": [
+        "Easier: use only the numbers 1 and 2.",
+        "Harder: ask for two things at once: “three spoons and a cushion”."
+      ],
+      "safety": "Ask only for things at their height, and leave out anything glass or heavy.",
+      "tags": ["counting", "baskets", "spoons", "socks", "cushions", "moving"]
+    },
+    "search-drawn-map": {
+      "title": "Treasure map",
+      "goal": "Understand a simple drawing of the home and use it to find something.",
+      "materials": ["A large sheet of paper and a marker (used by the adult)", "A cuddly toy or big toy to hide"],
+      "steps": [
+        "Draw a simple plan of the living room with your child: a rectangle for the sofa, a circle for the table.",
+        "While they aren't looking, hide the cuddly toy and mark its place on the drawing with a cross.",
+        "Look at the map together: “What's this? And where is the cross?”",
+        "Let them go and find it, then let them hide it and draw the cross for you."
+      ],
+      "variants": [
+        "Easier: leave the toy half showing and point to the cross yourself.",
+        "Harder: make a map of two rooms."
+      ],
+      "safety": "Hide the toy only in low, open places, and put the marker away yourself afterwards.",
+      "tags": ["paper", "cuddly toys", "hide and seek", "shapes", "imagination", "for a rainy day"]
+    },
+    "search-picture-trail": {
+      "title": "Picture clue trail",
+      "goal": "Follow a series of clues in order and match each drawing to a place at home.",
+      "materials": ["5 small sheets of paper and a marker (used by the adult)", "Masking tape", "A storybook to read together at the end"],
+      "steps": [
+        "Draw a place at home on each sheet: the bed, the sofa, the table, the front door.",
+        "Tape each clue in the place drawn on the one before, making a trail, and leave the book at the last one.",
+        "Give them the first sheet and ask: “What place is this?”",
+        "At each spot they'll find the next clue: look at it together and carry on.",
+        "When you reach the end, sit down and read the story calmly."
+      ],
+      "variants": [
+        "Easier: use just three clues in one room.",
+        "Harder: add an arrow or a number of steps to each clue showing which way to go."
+      ],
+      "safety": "Put the clues only in low, safe places, never near the hob or oven, or on furniture they would have to climb.",
+      "tags": ["paper", "tape", "stories", "hide and seek", "moving", "with siblings", "for a rainy day"]
+    },
+    "search-first-sound": {
+      "title": "Things that start with “m”",
+      "goal": "Listen for the first sound of words and find things that start the same way.",
+      "materials": ["None, just the things in the room"],
+      "steps": [
+        "Say a sound slowly and stretch it out, for example “mmm”, and a word that starts with it: “mmm-mug”.",
+        "Ask them to find something else in the room that starts the same way.",
+        "When they point to it or bring it, say the word together, stretching out the first sound.",
+        "Change the sound: “sss” for sock, “p” for plate."
+      ],
+      "variants": [
+        "Easier: show them two objects and let them choose which starts with that sound.",
+        "Harder: look for things that end the same way, like “cat” and “hat”."
+      ],
+      "safety": "Stay close while they search and don't let them climb furniture to reach something.",
+      "tags": ["words", "sounds", "no materials", "attention", "at home", "quietly"]
+    },
     "sort-socks": {
       "title": "Sock pairs",
       "goal": "Find matching pairs and remember where each one is, just like the Memory game.",
@@ -135,6 +357,229 @@
       ],
       "safety": "You always hold the torch: don't let your child play with it or its battery cover.",
       "tags": ["torch", "flashlight", "shadows", "animals", "before bed", "for a rainy day"]
+    },
+    "sort-spoons-cups": {
+      "title": "Spoons here, cups there",
+      "goal": "Separate two kinds of things and start to sort.",
+      "materials": ["3 or 4 wooden spoons", "3 or 4 plastic cups", "2 pots or large containers"],
+      "steps": [
+        "Mix the spoons and cups on the kitchen floor.",
+        "Put a spoon in one pot and a cup in the other, and name them.",
+        "Give them one thing at a time and ask: “Where does it go?”",
+        "When they finish, empty the pots and start again if they want to."
+      ],
+      "variants": [
+        "Easier: do it first yourself and let them copy you.",
+        "Harder: add a third kind of thing, such as tea towels, and a third pot."
+      ],
+      "safety": "Use only wooden spoons and plastic cups, and keep knives and forks out of reach.",
+      "tags": ["spoons", "cups", "pots", "in the kitchen", "kitchen", "tidying up", "quick"]
+    },
+    "sort-shape-post-box": {
+      "title": "Shape post box",
+      "goal": "Match each thing to the hole it fits through, like a shape sorter.",
+      "materials": ["A cardboard box with a lid", "4 or 5 socks rolled into balls", "4 or 5 card rectangles the size of their hand"],
+      "steps": [
+        "Cut a round hole and a long slot in the box lid yourself.",
+        "Roll the socks into balls and cut the card into rectangles.",
+        "Show them that the balls go through the round hole and the cards through the slot.",
+        "Let them post them one at a time, trying which way each thing goes in.",
+        "Open the box together, take everything out and start again."
+      ],
+      "variants": [
+        "Easier: start with one hole and one kind of thing.",
+        "Harder: add a square hole for small cardboard boxes."
+      ],
+      "safety": "Cut the holes yourself with scissors, out of their reach, and check the edges aren't sharp.",
+      "tags": ["boxes", "socks", "shapes", "paper", "crafts", "for a rainy day"]
+    },
+    "sort-container-lids": {
+      "title": "A lid for every box",
+      "goal": "Compare sizes and shapes to find the pair that fits.",
+      "materials": ["3 or 4 plastic food containers with lids, in different sizes"],
+      "steps": [
+        "Take out the containers and their lids and mix them up on the kitchen floor.",
+        "Pick up a lid and try it on the wrong container: “Hmm, it doesn't fit.”",
+        "Give them a lid and let them find the container it fits.",
+        "Help them press the lid down until it closes, then move on to the next one."
+      ],
+      "variants": [
+        "Easier: start with two containers of very different sizes.",
+        "Harder: use containers of the same shape and similar sizes."
+      ],
+      "safety": "Use only whole plastic containers with no small loose parts, and leave glass ones out.",
+      "tags": ["containers", "sizes", "pairs", "in the kitchen", "kitchen", "quietly"]
+    },
+    "sort-heavy-light": {
+      "title": "Heavy or light",
+      "goal": "Feel how heavy things are with their hands and learn the words heavy and light.",
+      "materials": ["2 baskets", "Heavy, safe things (a big book, a small pot, a shoe)", "Light things (a sock, a sheet of paper, a cuddly toy)"],
+      "steps": [
+        "Let them hold a book in one hand and a sock in the other.",
+        "Say slowly: “This one is heavy, this one is light.”",
+        "Put each one in its basket: heavy things in one, light things in the other.",
+        "Carry on with the rest, feeling each thing with both hands."
+      ],
+      "variants": [
+        "Easier: compare just two very different things.",
+        "Harder: let them order three things from lightest to heaviest."
+      ],
+      "safety": "Choose things that won't hurt if they drop them on their feet, and nothing made of glass.",
+      "tags": ["baskets", "shoes", "pots", "cuddly toys", "paper", "calm"]
+    },
+    "sort-go-together": {
+      "title": "What goes with what?",
+      "goal": "Link things that are used together and explain why.",
+      "materials": ["4 or 5 pairs of things used together: a shoe and a sock, a plastic cup and a wooden spoon, a pillow and a blanket, a hairbrush and a towel"],
+      "steps": [
+        "Put all the objects on the floor, mixed up.",
+        "Pick one, for example the shoe, and ask: “What goes with this?”",
+        "When they choose, ask them to tell you why they go together.",
+        "If their pair is different from yours but makes sense, agree with them."
+      ],
+      "variants": [
+        "Easier: start with just two pairs.",
+        "Harder: add an object with no partner and let them work out which one it is."
+      ],
+      "safety": "Choose big objects without points, and leave out scissors, knives and anything glass.",
+      "tags": ["pairs", "shoes", "socks", "cups", "spoons", "words"]
+    },
+    "sort-outline-match": {
+      "title": "Kitchen outlines",
+      "goal": "Match each object to its drawn outline and pay attention to shapes.",
+      "materials": ["A large sheet of paper or a piece of cardboard", "A marker (used by the adult)", "4 or 5 safe kitchen things with different shapes (a plastic plate, a wooden spoon, a plastic cup, a container)"],
+      "steps": [
+        "Put the things on the paper and trace around each one with the marker yourself.",
+        "Take them away and look at the empty outlines together.",
+        "Give them an object and ask: “Where is its shadow?”",
+        "Let them place it on its outline and check whether it fits.",
+        "When you finish, mix the objects up and play again."
+      ],
+      "variants": [
+        "Easier: draw just two very different outlines.",
+        "Harder: draw outlines of similar things, such as two spoons of different sizes."
+      ],
+      "safety": "You use the marker and put it away afterwards, and leave out knives and anything glass.",
+      "tags": ["paper", "shapes", "spoons", "plates", "shadows", "in the kitchen", "for a rainy day"]
+    },
+    "sort-patio-leaves": {
+      "title": "Big leaves, small leaves",
+      "goal": "Compare real leaves by size and colour in the fresh air.",
+      "materials": ["8 to 10 big dry leaves from the garden or park, gathered with the adult", "2 boxes or baskets"],
+      "steps": [
+        "Gather 8 or 10 big leaves together in the garden, on the balcony or at the park.",
+        "Sit down and look at each one: its colour, its size, whether it crunches when touched.",
+        "Put the big ones in one basket and the small ones in the other.",
+        "Then mix them up and sort them by colour: green, yellow, brown."
+      ],
+      "variants": [
+        "Easier: sort only by size, with very different leaves.",
+        "Harder: let them line them up from smallest to biggest."
+      ],
+      "safety": "Pick up the leaves yourself, with no twigs, seeds or berries, don't let them go in their mouth, and wash their hands afterwards.",
+      "tags": ["outdoors", "colours", "colors", "sizes", "baskets", "textures", "in the morning"]
+    },
+    "sort-float-sink": {
+      "title": "Float or sink?",
+      "goal": "Make a guess, test it and group things by what happens in the water.",
+      "materials": ["A large plastic container with a little water", "A towel", "Things that can get wet (a wooden spoon, a metal spoon, a plastic cup, a sponge, a sock)"],
+      "steps": [
+        "Put the container on the towel on the kitchen or bathroom floor.",
+        "Pick up one thing and ask: “Do you think it will float or sink?”",
+        "Let them put it in the water gently and watch together what happens.",
+        "Sort the things into two groups on the towel: the ones that float and the ones that sink."
+      ],
+      "variants": [
+        "Easier: use just two very different things, the wooden spoon and the metal one.",
+        "Harder: slowly fill a floating plastic cup and watch when it sinks."
+      ],
+      "safety": "Use only a little water, stay beside them the whole time and dry the floor afterwards so nobody slips.",
+      "tags": ["water", "containers", "spoons", "cups", "towels", "in the kitchen", "for a rainy day"]
+    },
+    "sort-patterns": {
+      "title": "Spoon, cup, spoon…",
+      "goal": "Spot a repeating pattern and carry it on.",
+      "materials": ["4 or 5 wooden spoons", "4 or 5 plastic cups"],
+      "steps": [
+        "Make a row on the floor: spoon, cup, spoon, cup.",
+        "Read it out loud with a rhythm, touching each object.",
+        "Ask: “What comes next?” and let them add the next one.",
+        "When it gets easy, let them make up a pattern for you to continue."
+      ],
+      "variants": [
+        "Easier: make a two-colour pattern with socks.",
+        "Harder: use patterns of three: spoon, cup, cup."
+      ],
+      "safety": "Use only wooden spoons and plastic cups, with no pointed cutlery.",
+      "tags": ["spoons", "cups", "music", "attention", "in the kitchen", "quietly"]
+    },
+    "sort-morning-night": {
+      "title": "Day or night?",
+      "goal": "Sort things by the time of day they're used and talk about their routine.",
+      "materials": ["Day and night things from around the house (pyjamas, shoes, a cap, a cuddly toy, a big toothbrush, a plastic cup)", "A pillow and a basket"],
+      "steps": [
+        "Put the pillow on one side as “night” and the basket on the other as “day”.",
+        "Pick up the pyjamas and ask: “Do we use these in the day or at night?”",
+        "Let them put each thing on its side and tell you when they use it.",
+        "If something is for both, like the toothbrush, put it in the middle."
+      ],
+      "variants": [
+        "Easier: start with just the pyjamas and the shoes.",
+        "Harder: let them put the night things in the order they use them before bed."
+      ],
+      "safety": "Use a big, clean toothbrush, and leave out toothpaste and any medicine.",
+      "tags": ["before bed", "clothes", "shoes", "cuddly toys", "words", "calm"]
+    },
+    "sort-shopping": {
+      "title": "Putting the shopping away",
+      "goal": "Sort the shopping into groups and feel part of the household jobs.",
+      "materials": ["The shopping you've just done: big fruit, cereal boxes, kitchen roll, closed plastic packs", "3 baskets or boxes"],
+      "steps": [
+        "Lay the shopping on the kitchen floor and set aside the cold, heavy, tinned and glass items yourself.",
+        "Set out three baskets: one for fruit, one for boxes and one for paper things.",
+        "Give them one thing at a time and ask which basket it goes in.",
+        "When you finish, carry each basket to its place together and put things away with them."
+      ],
+      "variants": [
+        "Easier: just separate the fruit from everything else.",
+        "Harder: let them count how many things are in each basket before putting them away."
+      ],
+      "safety": "Put away cleaning products, glass and tins yourself, and leave only big fruit and closed packs.",
+      "tags": ["in the kitchen", "baskets", "boxes", "helping", "counting", "tidying up"]
+    },
+    "sort-memory-cards": {
+      "title": "Paper memory game",
+      "goal": "Make a pairs game together and remember where each picture is.",
+      "materials": ["8 to 12 identical pieces of card", "Washable markers"],
+      "steps": [
+        "Draw pairs of simple pictures on the cards together: two suns, two cats, two houses.",
+        "Lay the cards face down in rows on the table.",
+        "Let them turn over two: if they match they set them aside, and if not they turn them back.",
+        "Take turns calmly, naming each picture as you turn it over."
+      ],
+      "variants": [
+        "Easier: start with 3 pairs face up, then turn them over.",
+        "Harder: use 8 pairs, or similar pictures that differ in one detail."
+      ],
+      "safety": "Use washable markers with big caps, and put them away yourself afterwards.",
+      "tags": ["paper", "memory", "pairs", "animals", "crafts", "at the table", "for a rainy day"]
+    },
+    "sort-count-groups": {
+      "title": "Dotty plates",
+      "goal": "Match a drawn amount to the same number of objects.",
+      "materials": ["4 paper or plastic plates", "A marker (used by the adult)", "10 big identical things (rolled-up socks or wooden spoons)"],
+      "steps": [
+        "Draw 1 to 4 big dots on each plate.",
+        "Count the dots on one plate together, touching them with a finger.",
+        "Let them put as many things on that plate as it has dots.",
+        "Check each plate together, counting out loud."
+      ],
+      "variants": [
+        "Easier: use only the plates with 1 and 2 dots.",
+        "Harder: write the number instead of the dots, up to 5 or 6."
+      ],
+      "safety": "Use big things, never small pieces for counting, and put the marker away yourself.",
+      "tags": ["counting", "plates", "socks", "spoons", "at the table", "calm"]
     },
     "move-tape-line": {
       "title": "Tape path",
@@ -204,6 +649,228 @@
       "safety": "Clear toys off the floor and stay away from furniture corners and stairs.",
       "tags": ["animals", "moving", "music", "no materials", "with siblings", "quick"]
     },
+    "move-towel-ride": {
+      "title": "Towel ride",
+      "goal": "Feel balance while sitting and hold on tight while moving slowly.",
+      "materials": ["A large towel", "A smooth, clear floor"],
+      "steps": [
+        "Spread the towel on the floor and let them sit in the middle.",
+        "Show them how to hold the edges with both hands.",
+        "Pull the towel very slowly in a straight line, walking backwards.",
+        "Stop now and then and wait for them to say “more” to carry on."
+      ],
+      "variants": [
+        "Easier: pull the towel just a few steps and stay facing them so they can see you.",
+        "Harder: make gentle curves and let them lean into each turn."
+      ],
+      "safety": "Always pull slowly, with your child sitting down, on a smooth floor and away from stairs, doors and furniture corners.",
+      "tags": ["towel", "balance", "moving", "for a rainy day", "with siblings", "quick"]
+    },
+    "move-freeze-dance": {
+      "title": "Dance and freeze",
+      "goal": "Listen carefully and control the body to stop and start moving again.",
+      "materials": ["Nothing, just your voice to sing", "Some clear space"],
+      "steps": [
+        "Sing a song they know and dance together.",
+        "Stop singing suddenly and both freeze like statues.",
+        "Count to three without moving, then start singing again.",
+        "Change the way you dance: with your arms, with your legs, turning slowly."
+      ],
+      "variants": [
+        "Easier: give a warning before stopping with a word like “and… freeze!”.",
+        "Harder: when you stop, name a statue pose: on one foot, hands up, like a cat."
+      ],
+      "safety": "Clear toys off the floor and dance away from furniture corners so they don't trip while turning.",
+      "tags": ["music", "songs", "moving", "no materials", "attention", "for a rainy day"]
+    },
+    "move-sock-basket-throw": {
+      "title": "Sock basket throw",
+      "goal": "Throw with aim and coordinate the eyes with the hands.",
+      "materials": ["5 or 6 pairs of clean socks rolled into balls", "A laundry basket or a large box"],
+      "steps": [
+        "Roll each pair of socks into a ball.",
+        "Put the basket one step away and have a go first.",
+        "Let them throw the balls into the basket one at a time.",
+        "Once they are all in, empty the basket and try again from a little further away."
+      ],
+      "variants": [
+        "Easier: let them drop the balls into the basket from above, standing right next to it.",
+        "Another way: on the balcony or in the garden, throw the balls high and catch them with the basket."
+      ],
+      "safety": "Use only soft rolled-up socks and throw towards the basket, never at anyone's face.",
+      "tags": ["socks", "clothes", "baskets", "throwing", "for a rainy day", "with siblings"]
+    },
+    "move-cup-bowling": {
+      "title": "Cup skittles",
+      "goal": "Roll a ball with force and direction, then build it all up again.",
+      "materials": ["6 unbreakable plastic cups", "A pair of socks rolled into a ball or a big soft ball"],
+      "steps": [
+        "Stand the cups upside down on the floor in a triangle or a low tower.",
+        "Mark the throwing spot two steps away with a cushion or some tape.",
+        "Let them roll the ball along the floor towards the cups.",
+        "Count the cups that fell together and let them set them up again."
+      ],
+      "variants": [
+        "Easier: put the cups closer and in a line so they fall easily.",
+        "Harder: roll the ball with the other hand or from further away."
+      ],
+      "safety": "Use only plastic cups that won't break and a soft ball; play on the floor away from furniture with things on top.",
+      "tags": ["cups", "socks", "counting", "kitchen", "for a rainy day", "with siblings"]
+    },
+    "move-obstacle-course": {
+      "title": "Home obstacle course",
+      "goal": "Link different movements (crawling, jumping, balancing) and remember a sequence.",
+      "materials": ["3 or 4 cushions", "A large cardboard box open at both ends", "Painter's tape", "A sheet and two sturdy chairs"],
+      "steps": [
+        "Build a course together: a tape line, a cushion path, the box as a tunnel and the sheet over the chairs.",
+        "Go round it first yourself, slowly, naming each part out loud.",
+        "Let them do it at their own pace while you walk alongside.",
+        "Change the order of the parts or let them invent a new one.",
+        "At the end, let them explain the course to you so you can have a go."
+      ],
+      "variants": [
+        "Easier: use just two parts, for example the cushions and the tunnel.",
+        "Harder: do it carrying a cuddly toy without dropping it."
+      ],
+      "safety": "Set up the course away from corners and stairs, check the chairs can't tip over and leave the box open at both ends.",
+      "tags": ["boxes", "cushions", "tape", "sheet", "tunnel", "balance", "for a rainy day", "moving"]
+    },
+    "move-spoon-sock-carry": {
+      "title": "Sock on a spoon",
+      "goal": "Walk carefully and keep a steady hand so nothing drops.",
+      "materials": ["A large wooden spoon", "A pair of socks rolled into a ball", "A basket or a box"],
+      "steps": [
+        "Put the basket on the other side of the room.",
+        "Balance the sock ball on the spoon and show them how to carry it slowly.",
+        "Let them walk to the basket and drop the ball in.",
+        "If it falls on the way, let them pick it up calmly and carry on."
+      ],
+      "variants": [
+        "Easier: let them hold the spoon with both hands and keep the path short.",
+        "Harder: step over a cushion or go round a chair without dropping it."
+      ],
+      "safety": "Walk, don't run, keep the spoon away from the face and use a clear path.",
+      "tags": ["spoons", "socks", "balance", "kitchen", "quietly", "moving"]
+    },
+    "move-mirror-copy": {
+      "title": "I am your mirror",
+      "goal": "Watch and copy movements, and learn the parts of the body.",
+      "materials": ["Nothing, just space to stand face to face"],
+      "steps": [
+        "Stand facing each other.",
+        "Make a slow movement, like raising an arm, and let them copy it like a mirror.",
+        "Name the body part you move: “hand”, “knee”, “head”.",
+        "Swap roles: now you copy what they do."
+      ],
+      "variants": [
+        "Easier: use only big, very slow arm movements.",
+        "Harder: make two movements in a row and let them repeat them in the same order."
+      ],
+      "safety": "Keep the movements gentle, with no fast spinning, in a space clear of furniture corners.",
+      "tags": ["body", "attention", "no materials", "quietly", "calm", "with siblings"]
+    },
+    "move-morning-stretch": {
+      "title": "Stretch like animals",
+      "goal": "Wake the body up in the morning with gentle stretches.",
+      "materials": ["A towel or blanket spread on the floor"],
+      "steps": [
+        "Spread out the towel and sit on it together, still in pyjamas if you like.",
+        "Stretch up tall like a giraffe reaching for leaves.",
+        "Get on all fours and arch your back like a cat.",
+        "Finish curled up like a hedgehog and breathe slowly three times."
+      ],
+      "variants": [
+        "Easier: do only the giraffe and the cat, with you making each pose beside them.",
+        "Harder: let them choose an animal and invent its own stretch."
+      ],
+      "safety": "Keep stretches gentle and never force them; if anything hurts, stop and change position.",
+      "tags": ["animals", "towel", "blanket", "in the morning", "calm", "moving"]
+    },
+    "move-tiptoe-teddy": {
+      "title": "Teddy is sleeping",
+      "goal": "Move slowly and quietly, controlling the body and how hard each step lands.",
+      "materials": ["A cuddly toy", "A small blanket"],
+      "steps": [
+        "Lay the cuddly toy in a corner and cover it with the blanket: “Teddy is asleep”.",
+        "Tiptoe over to it together without making a sound.",
+        "Let them give it a kiss or tuck it in, and come back just as slowly.",
+        "Try other quiet ways to move: like a mouse, like a feather."
+      ],
+      "variants": [
+        "Easier: hold their hand and walk together the whole way.",
+        "Harder: if anyone makes a sound, Teddy “wakes up” and you both stay still until it falls asleep again."
+      ],
+      "safety": "Clear toys from the path and keep it away from stairs and furniture corners.",
+      "tags": ["cuddly toys", "blanket", "quietly", "before bed", "calm", "balance"]
+    },
+    "move-basket-push": {
+      "title": "Basket on the go",
+      "goal": "Push with strength and steer something big along a path.",
+      "materials": ["An empty laundry basket or a sturdy cardboard box", "3 or 4 cuddly toys"],
+      "steps": [
+        "Let them load the cuddly toys into the basket: “they are going for a walk”.",
+        "Show them how to push the basket along the floor with both hands.",
+        "Pick a destination, like the kitchen door, and head there together.",
+        "When you arrive, unload the toys and go home a different way."
+      ],
+      "variants": [
+        "Easier: push the basket with them, your hands next to theirs.",
+        "Harder: mark a path on the floor with tape for them to follow without going off it."
+      ],
+      "safety": "Push only the basket, never with a child inside, on a smooth floor and away from stairs and furniture corners.",
+      "tags": ["baskets", "boxes", "cuddly toys", "cars", "for a rainy day", "moving"]
+    },
+    "move-tape-hopscotch": {
+      "title": "Tape hopscotch",
+      "goal": "Hop on one foot and on two, and recognise the numbers 1 to 6.",
+      "materials": ["Painter's tape", "A sheet of paper and a marker (for the adult)"],
+      "steps": [
+        "Tape six big squares on the floor, one after another.",
+        "Write the numbers 1 to 6 on pieces of paper and tape one inside each square.",
+        "Hop through first yourself, with both feet, saying each number out loud.",
+        "Let them jump from square to square counting, and try it on one foot on the way back."
+      ],
+      "variants": [
+        "Easier: let them walk from square to square saying the numbers.",
+        "Harder: call out a number and let them jump straight to that square."
+      ],
+      "safety": "Tape the hopscotch on a non-slip floor away from corners and furniture, and remove the tape yourself afterwards.",
+      "tags": ["tape", "jumping", "numbers", "counting", "paper", "for a rainy day", "moving"]
+    },
+    "move-pot-drum-march": {
+      "title": "Drum parade",
+      "goal": "March to the beat, fast and slow, and listen for changes in the music.",
+      "materials": ["A large pot and a wooden spoon", "Some clear space to march around"],
+      "steps": [
+        "Turn the pot upside down and tap a slow beat with the spoon.",
+        "Let them march around the room in time, lifting their knees high.",
+        "Tap faster and they march faster; tap slowly and they slow down.",
+        "Swap: they play the drum and you march."
+      ],
+      "variants": [
+        "Easier: march together hand in hand while you sing instead of drumming.",
+        "Harder: when you stop drumming they freeze, and when you give one loud tap they jump on the spot."
+      ],
+      "safety": "Tap gently to protect their ears and march away from furniture corners and stairs.",
+      "tags": ["pots", "spoons", "music", "kitchen", "moving", "with siblings"]
+    },
+    "move-paper-plate-skate": {
+      "title": "Paper plate skating",
+      "goal": "Glide the feet with control and move arms and legs at the same time.",
+      "materials": ["Two paper plates", "A rug or a carpet"],
+      "steps": [
+        "Take their shoes off and put a paper plate under each foot, standing on the rug.",
+        "Hold both their hands and slide your feet together, one then the other, without lifting them.",
+        "When they feel steady, let go of one hand and let them swing their arms like a skater.",
+        "Make a big, slow circle around the rug together."
+      ],
+      "variants": [
+        "Easier: use just one plate and keep the other foot on the floor.",
+        "Harder: skate slowly backwards or curve round a cushion."
+      ],
+      "safety": "Only on a rug or carpet, never on a slippery smooth floor, with an adult beside them and away from furniture corners.",
+      "tags": ["plates", "paper", "balance", "music", "for a rainy day", "moving"]
+    },
     "art-tape-shapes": {
       "title": "Tape shapes",
       "goal": "Get to know basic shapes like circle, square and triangle.",
@@ -271,6 +938,231 @@
       ],
       "safety": "Don't glue on eyes, beads or decorations: draw the face so there are no parts that could come loose.",
       "tags": ["socks", "puppets", "animals", "stories", "pretend play", "with siblings"]
+    },
+    "art-sponge-stamp": {
+      "title": "Sponge stamps",
+      "goal": "Discover that colour can leave prints and explore how hard the hand presses.",
+      "materials": ["A large, new kitchen sponge", "Child-safe washable paint on a plastic plate", "A large sheet of paper"],
+      "steps": [
+        "Put a little paint on the plate, spread in a thin layer.",
+        "Show them how to press the sponge into the paint and then onto the paper.",
+        "Lift the sponge together and look at the print it left.",
+        "Let them fill the sheet with prints, close together and far apart, and give their picture a name."
+      ],
+      "variants": [
+        "Easier: hold the sponge with them and stamp together.",
+        "Harder: offer two colours and let them make a row alternating one and the other."
+      ],
+      "safety": "Use a whole, large sponge with no bits that can be pulled off, and child-safe washable paint, always in sight.",
+      "tags": ["painting", "colours", "colors", "paper", "kitchen", "crafts", "at the table"]
+    },
+    "art-tube-circles": {
+      "title": "Tube circles",
+      "goal": "Print circles and start to recognise shapes and sizes.",
+      "materials": ["2 or 3 cardboard tubes (from kitchen roll or toilet paper)", "Child-safe washable paint on a plastic plate", "A large sheet of paper"],
+      "steps": [
+        "Dip the edge of a tube in the paint and print a circle on the paper.",
+        "Hand them the tube and let them print their own circles.",
+        "Look together for circles that touch or sit one inside another.",
+        "With a wet finger, let them draw eyes or dots inside some of the circles."
+      ],
+      "variants": [
+        "Easier: let them print freely without looking for any shape.",
+        "Harder: squash one tube into an oval and compare the two shapes."
+      ],
+      "safety": "Use child-safe washable paint and stay beside them so fingers and the tube don't go in the mouth.",
+      "tags": ["cardboard tubes", "painting", "shapes", "colours", "crafts", "for a rainy day"]
+    },
+    "art-box-car": {
+      "title": "Cardboard box car",
+      "goal": "Imagine, decorate and then play with something they made themselves.",
+      "materials": ["A large cardboard box they can sit in", "Chunky crayons or washable markers", "4 paper plates", "Wide sticky tape"],
+      "steps": [
+        "Open the box at the top and bottom yourself, and remove any staples.",
+        "Let them decide what car it will be: a taxi, a fire engine, a bus.",
+        "Draw the doors, lights and steering wheel together.",
+        "Tape the paper plates to the sides as wheels.",
+        "Let them climb in and “drive” around the house, walking inside the box."
+      ],
+      "variants": [
+        "Easier: decorate just the sides and make it a parked car to sit in.",
+        "Harder: draw a number plate and make a petrol station from another box."
+      ],
+      "safety": "Check the box has no staples or hard edges, is open at the top and bottom, and that your child walks inside it without running.",
+      "tags": ["boxes", "cars", "plates", "crafts", "imagination", "for a rainy day", "with siblings"]
+    },
+    "art-floor-mural": {
+      "title": "Floor mural",
+      "goal": "Draw with the whole arm and share a big creative space.",
+      "materials": ["A large piece of brown wrapping paper or several sheets joined together", "Painter's tape", "Chunky crayons"],
+      "steps": [
+        "Tape the paper to the floor at all four corners.",
+        "Lie down or kneel together around the paper.",
+        "Draw long lines and curves and let them follow yours or make their own.",
+        "Ask what they see in the drawing and write what they say next to it."
+      ],
+      "variants": [
+        "Easier: give them a single chunky crayon and let them scribble freely.",
+        "Harder: draw a long road and let them add houses, trees and people along it."
+      ],
+      "safety": "Use chunky crayons that won't snap into small pieces and pick up any bits afterwards.",
+      "tags": ["paper", "crayons", "tape", "road", "colours", "for a rainy day", "with siblings"]
+    },
+    "art-shadow-tracing": {
+      "title": "Shadow drawing",
+      "goal": "Look at the shape of things through their shadows and trace an outline.",
+      "materials": ["3 big toys with clear shapes (a dinosaur, a car, a doll)", "A large sheet of paper", "Chunky crayons", "A sunny window"],
+      "steps": [
+        "Put the paper on the floor or a table where the morning or afternoon sun comes in.",
+        "Stand a toy at the edge of the paper so its shadow falls across it.",
+        "Let them trace round the edge of the shadow with a crayon.",
+        "Take the toy away, look at the shape and let them colour it in or draw it a face."
+      ],
+      "variants": [
+        "Easier: trace the shadow yourself and let them colour it in.",
+        "Harder: come back an hour later and compare where the shadow is now."
+      ],
+      "safety": "Make sure they never look straight at the sun, and use chunky crayons that won't snap into small pieces.",
+      "tags": ["shadows", "toys", "paper", "crayons", "animals", "in the morning", "quietly"]
+    },
+    "art-leaf-collage": {
+      "title": "Leaf collage",
+      "goal": "Look at and touch nature, and make a picture with leaves of different shapes.",
+      "materials": ["5 to 8 large tree leaves collected in the garden or park", "Wide sticky tape", "A sheet of card"],
+      "steps": [
+        "Go out to the garden or balcony and collect big, dry leaves together.",
+        "Touch each leaf and compare: big or small, smooth or bumpy.",
+        "Stick a strip of tape on the card, sticky side up.",
+        "Let them stick the leaves wherever they like, and wash your hands afterwards."
+      ],
+      "variants": [
+        "Easier: let them just place the leaves on the card and you tape them down.",
+        "Harder: line them up from biggest to smallest before sticking them."
+      ],
+      "safety": "Choose only large leaves from trees you know, make sure they don't go in the mouth and wash hands afterwards.",
+      "tags": ["leaves", "nature", "tape", "sizes", "outdoors", "crafts"]
+    },
+    "art-handprint-tree": {
+      "title": "Handprint tree",
+      "goal": "Feel paint on the skin and turn their hand into part of a picture.",
+      "materials": ["Child-safe washable paint in two colours on plastic plates", "A large sheet of paper", "A damp cloth"],
+      "steps": [
+        "Draw a brown trunk in the middle of the sheet yourself.",
+        "Let them press an open hand into the green paint.",
+        "Let them print their hand around the trunk several times, like leaves.",
+        "Wipe the hand with the cloth and add red dots with a finger as fruit."
+      ],
+      "variants": [
+        "Easier: paint their hand with the brush yourself and print together.",
+        "Harder: let them choose colours for the season: greens for spring, oranges for autumn."
+      ],
+      "safety": "Use only child-safe washable paint, keep the cloth handy and don't leave them alone with the paint so it doesn't go in the mouth.",
+      "tags": ["painting", "hands", "colours", "colors", "paper", "nature", "at the table"]
+    },
+    "art-paper-plate-mask": {
+      "title": "Paper plate mask",
+      "goal": "Invent a character, decorate it and pretend to be someone else.",
+      "materials": ["A paper plate", "Crayons or washable markers", "A cardboard tube", "Wide sticky tape"],
+      "steps": [
+        "Let them choose which animal or character the mask will be.",
+        "Cut two big eye holes yourself.",
+        "Let them draw and colour the character's face.",
+        "Tape the cardboard tube at the bottom as a handle and let them hold it up to their face.",
+        "Play at making the character talk and move the way it would."
+      ],
+      "variants": [
+        "Easier: draw the face yourself and let them colour it as they like.",
+        "Harder: make two masks and put on a little play."
+      ],
+      "safety": "Cut the eye holes yourself with scissors kept out of reach, and use a handle to hold it: no elastic or strings around the neck.",
+      "tags": ["plates", "cardboard tubes", "animals", "pretend play", "crafts", "imagination", "with siblings"]
+    },
+    "art-portrait-of-you": {
+      "title": "A portrait of you",
+      "goal": "Look carefully at a face and draw each part in its place.",
+      "materials": ["A sheet of paper", "Crayons or washable markers"],
+      "steps": [
+        "Sit facing each other at the table.",
+        "Let them look at you and say what shape your face is: round, long.",
+        "Let them draw the outline first, then the eyes, nose and mouth.",
+        "Ask what colour your hair and eyes are and let them add them.",
+        "Then swap: you draw them and compare the two portraits."
+      ],
+      "variants": [
+        "Easier: draw a big circle yourself and let them add the eyes, nose and mouth.",
+        "Harder: let them draw the whole family and say one thing they like about each person."
+      ],
+      "safety": "Use washable markers and remind them that drawing goes on the paper, never on faces.",
+      "tags": ["drawing", "family", "paper", "colours", "quietly", "at the table", "calm"]
+    },
+    "art-tube-binoculars": {
+      "title": "Cardboard binoculars",
+      "goal": "Build a simple toy and use it to notice what is around.",
+      "materials": ["2 toilet roll tubes", "Sticky tape", "Crayons or washable markers"],
+      "steps": [
+        "Let them decorate both tubes with stripes, dots or colours.",
+        "Tape the tubes together side by side yourself.",
+        "Look through the binoculars together and name what you see.",
+        "Go to the balcony or window and look for a bird, a tree or something red."
+      ],
+      "variants": [
+        "Easier: use just one tube as a telescope.",
+        "Harder: name one thing in the room and let them find it looking only through the binoculars."
+      ],
+      "safety": "No string to hang them round the neck; let them look through them standing still, not walking, and never at the sun.",
+      "tags": ["cardboard tubes", "tape", "colours", "attention", "outdoors", "crafts"]
+    },
+    "art-draw-to-music": {
+      "title": "Drawing the music",
+      "goal": "Turn what they hear into marks: fast, slow, soft or strong.",
+      "materials": ["A large sheet of paper", "2 or 3 chunky crayons", "Your voice to sing or hum"],
+      "steps": [
+        "Tape the sheet to the table so it doesn't slide.",
+        "Hum a slow song and let them move the crayon slowly along with it.",
+        "Switch to a fast song and let them draw quickly, with zigzags and dots.",
+        "When you finish, look at the paper and find the slow parts and the fast parts."
+      ],
+      "variants": [
+        "Easier: guide their hand the first few times, slowly then quickly.",
+        "Harder: let them change colour every time the song changes."
+      ],
+      "safety": "Use chunky crayons that won't snap into small pieces and put them away afterwards.",
+      "tags": ["music", "songs", "crayons", "paper", "at the table", "before bed"]
+    },
+    "art-patio-chalk": {
+      "title": "Garden chalk",
+      "goal": "Draw big outdoors and create a world to play in.",
+      "materials": ["Chunky coloured chalk", "The floor of the garden, patio or balcony", "A big toy car"],
+      "steps": [
+        "Draw a long, winding road on the ground together.",
+        "Let them add houses, trees or a lake along the sides.",
+        "Let them drive the car along the road you have just drawn.",
+        "When you finish, let them wipe part of it with a damp cloth and draw something new."
+      ],
+      "variants": [
+        "Easier: let them draw big lines and circles freely.",
+        "Harder: draw round their body lying on the ground and let them add the face and clothes."
+      ],
+      "safety": "Use chunky chalk, stay beside them so pieces don't go in the mouth, and draw away from steps and the balcony edge.",
+      "tags": ["chalk", "cars", "road", "colours", "outdoors", "in the morning", "with siblings"]
+    },
+    "art-paper-chain": {
+      "title": "Paper chain",
+      "goal": "Follow a colour pattern and join pieces together by hand.",
+      "materials": ["Strips of coloured paper, one finger wide, cut by the adult", "Sticky tape or a child-safe glue stick"],
+      "steps": [
+        "Cut long, wide strips of paper in two or three colours yourself.",
+        "Show them how to close a strip into a ring and fasten it with tape.",
+        "Let them thread the next strip through the ring and close it.",
+        "Follow a colour pattern: red, blue, red, blue.",
+        "Hang the chain in their room, out of their reach."
+      ],
+      "variants": [
+        "Easier: let them choose any colour for each ring, with no pattern.",
+        "Harder: let them invent a three-colour pattern and follow it on their own."
+      ],
+      "safety": "No scissors for the child: you cut the strips, and hang the chain away from the bed and out of reach.",
+      "tags": ["paper", "colours", "colors", "tape", "crafts", "counting", "for a rainy day", "at the table"]
     },
     "language-spoon-story": {
       "title": "Spoon story",
@@ -340,6 +1232,213 @@
       "safety": "Use only cold pots and plastic containers, never glass, and don't put anything small inside to make shakers.",
       "tags": ["music", "sounds", "kitchen", "pots", "animals", "with siblings"]
     },
+    "language-towel-body-parts": {
+      "title": "Dry and name",
+      "goal": "Learn the names of body parts while you dry them after a bath.",
+      "materials": ["A large, soft towel"],
+      "steps": [
+        "After the bath, wrap them in the towel and sit down somewhere warm.",
+        "Dry one part of the body slowly and name it: “Now, your feet.”",
+        "Ask: “What shall we dry next?” and let them point to a part.",
+        "Finish with a cuddle inside the towel."
+      ],
+      "variants": [
+        "Easier: name only four big parts: hands, feet, tummy and head.",
+        "Harder: add smaller parts such as elbows, knees, ankles and ears."
+      ],
+      "safety": "Dry them sitting on the floor or on a non-slip mat, never standing in the bath or on a wet surface.",
+      "tags": ["towels", "body", "words", "in the bathroom", "after the bath", "calm"]
+    },
+    "language-tube-phone": {
+      "title": "Cardboard phone",
+      "goal": "Practise taking turns to talk and listen in a pretend conversation.",
+      "materials": ["A cardboard tube from kitchen roll, or two from toilet roll"],
+      "steps": [
+        "Put one end of the tube to your mouth and the other near their ear, without touching it.",
+        "Say hello softly: “Hello, who's speaking?” and wait for their answer.",
+        "Swap: now they talk and you listen.",
+        "Ask simple questions: what they ate, what they're playing with, how their teddy is."
+      ],
+      "variants": [
+        "Easier: just take turns saying “hello” and “goodbye”.",
+        "Harder: call a made-up character, like Mr Bear, and let them answer for him."
+      ],
+      "safety": "Always speak softly into the tube and don't press it against their ear: keep it a few fingers away.",
+      "tags": ["cardboard tubes", "conversation", "words", "quietly", "quick", "cuddly toys"]
+    },
+    "language-window-words": {
+      "title": "What can you see out of the window?",
+      "goal": "Describe what they see with new words: the weather, the colours and what is moving.",
+      "materials": ["A closed window with a bit of a view", "A cushion to sit on together"],
+      "steps": [
+        "In the morning, look out of the window together.",
+        "Ask: “Is it sunny or cloudy? Is it raining?”",
+        "Look for things that move: a bird, a car, the leaves.",
+        "Name each thing with one more word: “a red car”, “a little bird”."
+      ],
+      "variants": [
+        "Easier: point to something and let them name it.",
+        "Harder: let them tell you what they see as if it were a story: “Once upon a time there was a dog who…”"
+      ],
+      "safety": "Keep the window closed and hold them in your arms if they can't see out; never stand them on chairs or furniture near the window.",
+      "tags": ["window", "weather", "colours", "cars", "in the morning", "words", "calm"]
+    },
+    "language-whisper-secrets": {
+      "title": "Whispered secrets",
+      "goal": "Listen carefully and repeat words softly, controlling the volume of their voice.",
+      "materials": ["A cushion to sit on together in a quiet corner"],
+      "steps": [
+        "Sit very close, each on a cushion or both on the same one.",
+        "Whisper a word in their ear: “cat”.",
+        "Let them whisper it back into your ear, very softly.",
+        "Move on to two words together, “sleepy cat”, and then let them tell you a secret."
+      ],
+      "variants": [
+        "Easier: use words they know well, such as mummy, water or bread.",
+        "Harder: pass a short sentence along three people and compare how it arrives at the end."
+      ],
+      "safety": "Whisper in a gentle voice without blowing or shouting, and don't put any object near their ear.",
+      "tags": ["quietly", "words", "listening", "cushions", "before bed", "with siblings"]
+    },
+    "language-opposites-cushions": {
+      "title": "Up and down, big and small",
+      "goal": "Understand opposite words by moving their body with cushions.",
+      "materials": ["2 or 3 cushions or pillows"],
+      "steps": [
+        "Put the cushions on the floor, away from furniture and corners.",
+        "Say “up” and lift a cushion above your heads; say “down” and put it on the floor.",
+        "Carry on with other opposites: “big” stretching tall, “small” curled up in a ball.",
+        "Try “fast” and “slow” walking around the cushions."
+      ],
+      "variants": [
+        "Easier: use just one pair, up and down, several times.",
+        "Harder: say a word and let them do the opposite: if you say “up”, they go down."
+      ],
+      "safety": "Play on the floor, on a rug and away from corners, with soft cushions that have no loose zips.",
+      "tags": ["cushions", "pillows", "opposites", "words", "moving", "for a rainy day"]
+    },
+    "language-day-recap": {
+      "title": "What did we do today?",
+      "goal": "Remember the day and tell it in order with words like first, then and at the end.",
+      "materials": ["Their pillow and favourite cuddly toy"],
+      "steps": [
+        "Once they are in bed, lie down beside them and lower your voice.",
+        "Ask: “What was the first thing we did today?”",
+        "Carry on with “And then?” and help with clues if they get stuck.",
+        "Finish with the last thing of the day: “and at the end, we went to sleep.”"
+      ],
+      "variants": [
+        "Easier: ask about just one thing: “What did you like best today?”",
+        "Harder: let them tell the day to their cuddly toy, in order, while you only listen."
+      ],
+      "safety": "Keep the pillow and cuddly toy beside their head, never over their face, and take any extra cushions off the bed.",
+      "tags": ["before bed", "pillows", "cuddly toys", "memories", "words", "calm"]
+    },
+    "language-question-cube": {
+      "title": "The asking cube",
+      "goal": "Answer simple questions and talk about their world with the help of pictures.",
+      "materials": ["A small cube-shaped cardboard box", "Paper, sticky tape and a marker"],
+      "steps": [
+        "Cover the box with paper and tape, and draw something familiar on each side: a cat, the house, the sun, food, the family, a toy.",
+        "Let them roll the cube gently on the floor.",
+        "Look at the top side and ask: “What do you know about this? Do you like it?”",
+        "Listen to their answer, add a sentence of your own and let them roll again."
+      ],
+      "variants": [
+        "Easier: just name the picture that comes up.",
+        "Harder: let them make up a sentence joining two rolls in a row: “the cat eats at home”."
+      ],
+      "safety": "Tape the box firmly shut so it won't open, and let them roll it on the rug, away from faces and windows.",
+      "tags": ["boxes", "cardboard", "tape", "drawings", "questions", "words", "for a rainy day"]
+    },
+    "language-rhyme-pot": {
+      "title": "The rhyming pot",
+      "goal": "Listen to how words end and discover which ones rhyme.",
+      "materials": ["A cold, empty pot", "A wooden spoon"],
+      "steps": [
+        "Explain that when two words sound the same at the end, they rhyme: “cat, hat”.",
+        "Say two words slowly: “moon, spoon”.",
+        "If they rhyme, let them tap the pot gently with the spoon; if not, they stay still.",
+        "Mix pairs that rhyme with pairs that don't: “bed, red”, “sun, house”."
+      ],
+      "variants": [
+        "Easier: always say the same first word and change only the second: “cat, hat”, “cat, mat”, “cat, table”.",
+        "Harder: say a word and let them find another one that rhymes with it."
+      ],
+      "safety": "Use a cold, empty pot away from the lit hob, and show them how to tap gently.",
+      "tags": ["rhymes", "words", "pots", "spoons", "music", "kitchen", "in the kitchen"]
+    },
+    "language-pretend-shop": {
+      "title": "The kitchen shop",
+      "goal": "Practise greetings, saying “please” and naming food while playing shops.",
+      "materials": ["Empty, clean boxes and containers (cereal, biscuits, food tubs)", "A basket or a box for the shopping", "Large sheets of paper as play money"],
+      "steps": [
+        "Set the containers out on a low table or on the floor, like a shop.",
+        "Be the customer first: “Good morning, could I have a box of cereal, please?”",
+        "Let them find the container, put it in the basket and take payment with a sheet of paper.",
+        "Swap roles: now they shop and you serve.",
+        "When you finish, put the containers away together in their box."
+      ],
+      "variants": [
+        "Easier: let them just hand you what you ask for and say “here you are”.",
+        "Harder: let them ask for two or three things from memory and count how many are in the basket."
+      ],
+      "safety": "Use only large, empty, clean cardboard or plastic containers, with no tins, glass, small lids or coins.",
+      "tags": ["boxes", "containers", "kitchen", "shop", "words", "pretend play", "with siblings", "for a rainy day"]
+    },
+    "language-describe-drawing": {
+      "title": "Draw what I say",
+      "goal": "Explain in words what they want to see drawn, and listen to instructions.",
+      "materials": ["Large sheets of paper", "Chunky crayons or washable markers"],
+      "steps": [
+        "Ask them to tell you what to draw: “Draw a house.”",
+        "Draw only what they say and ask about the details: “Does it have windows? What colour is the door?”",
+        "Swap: now you ask for something simple, like a sun with a face, and they draw it.",
+        "At the end, let them tell you what is happening in both drawings."
+      ],
+      "variants": [
+        "Easier: draw the same thing at the same time, each on your own sheet, while you name it.",
+        "Harder: let them give you instructions with their back turned, without seeing your drawing, and then compare."
+      ],
+      "safety": "Use chunky crayons or washable markers, and keep the caps yourself when you finish, as they are small.",
+      "tags": ["paper", "markers", "drawing", "words", "colours", "at the table", "quietly"]
+    },
+    "language-story-box": {
+      "title": "The story box",
+      "goal": "Make up a story with a beginning, a middle and an end using things from home.",
+      "materials": ["A cardboard box", "4 large, varied objects (a shoe, a wooden spoon, a cuddly toy, a small towel)"],
+      "steps": [
+        "Put the objects in the box without them seeing.",
+        "Let them take out the first one and start the story with it: “Once upon a time there was a shoe…”",
+        "Take out the next one yourself and add a sentence that carries the story on.",
+        "Keep taking turns until the box is empty.",
+        "Ask how the story ends and tell it again together from the start."
+      ],
+      "variants": [
+        "Easier: take all the objects out at once and tell the story yourself while they point to them.",
+        "Harder: let them tell the whole story without help and give it a title."
+      ],
+      "safety": "Choose large objects with no loose parts or sharp edges, and a box without staples.",
+      "tags": ["boxes", "stories", "imagination", "shoes", "cuddly toys", "for a rainy day", "with siblings"]
+    },
+    "language-sheet-theatre": {
+      "title": "Theatre behind the sheet",
+      "goal": "Tell a story out loud to an audience, with a different voice for each character.",
+      "materials": ["An old sheet", "Two sturdy chairs", "2 or 3 cuddly toys or dolls as characters"],
+      "steps": [
+        "Hang the sheet between the two chairs, at chest height when they kneel.",
+        "Choose the characters and a simple story together: a bear looking for its friend.",
+        "Let them hide behind the sheet and move the toys along the top while they tell the story.",
+        "Help them with questions from the audience: “And where does the bear go now?”",
+        "When you finish, swap: you put on the show and they watch."
+      ],
+      "variants": [
+        "Easier: put on the show together behind the sheet, with another cuddly toy as the audience.",
+        "Harder: let them plan the story with a beginning, a problem and an end, and give each character a different voice."
+      ],
+      "safety": "Fix the sheet firmly to sturdy chairs that won't tip over, and don't let them wrap it around their neck.",
+      "tags": ["sheet", "cuddly toys", "pretend play", "stories", "chairs", "for a rainy day", "with siblings"]
+    },
     "routine-toy-home": {
       "title": "Every toy to its home",
       "goal": "Learn to tidy up and that everything has its place, just like the game “To its place”.",
@@ -407,8 +1506,213 @@
       ],
       "safety": "Use shoes without long laces, and set aside any with heels or buckles.",
       "tags": ["shoes", "pairs", "sizes", "tidying up", "quick", "with siblings"]
+    },
+    "routine-hand-washing": {
+      "title": "Clean hands song",
+      "goal": "Learn the steps for washing hands before eating.",
+      "materials": ["A basin with a sturdy, non-slip step", "Mild soap", "A small towel"],
+      "steps": [
+        "Before a meal, help them onto the step and turn on the warm water yourself.",
+        "Wet your hands and put a little soap on theirs.",
+        "Rub palms, backs and between the fingers together while you sing a short song.",
+        "Rinse, turn off the tap and let them dry their hands on their towel."
+      ],
+      "variants": [
+        "Easier: let them just rub their palms while you sing.",
+        "Harder: let them tell you the steps in order before starting, and turn the tap on and off with your help."
+      ],
+      "safety": "Check the water temperature yourself, stay beside them while they are on the step and keep the soap out of reach.",
+      "tags": ["water", "towels", "songs", "in the bathroom", "before eating", "quick"]
+    },
+    "routine-tooth-brushing": {
+      "title": "Clean teeth, step by step",
+      "goal": "Make brushing a calm bedtime routine, with an order that repeats every night.",
+      "materials": ["Their toothbrush", "Children's toothpaste", "A mirror"],
+      "steps": [
+        "Before bed, stand in front of the mirror together, each with your own toothbrush.",
+        "Put a very small amount of toothpaste on their brush yourself.",
+        "Brush together in order: top teeth, bottom teeth, front and inside, counting to five for each part.",
+        "Go over their teeth yourself at the end and let them spit out the toothpaste."
+      ],
+      "variants": [
+        "Easier: let them copy you with just the front teeth while you brush the rest.",
+        "Harder: let them say out loud which part comes next and count to ten for each one."
+      ],
+      "safety": "Use only a smear of toothpaste the size of a grain of rice, keep the tube out of reach and don't let them walk around with the brush in their mouth.",
+      "tags": ["toothbrush", "mirror", "counting", "in the bathroom", "before bed", "quick"]
+    },
+    "routine-sock-dusting": {
+      "title": "The dusting sock",
+      "goal": "Help around the house and strengthen the hands by dusting low furniture with a sock.",
+      "materials": ["An old, clean sock for each of you"],
+      "steps": [
+        "Each put a sock on your hand, like a puppet.",
+        "Choose a low, sturdy piece of furniture, such as a table or a shelf at their height.",
+        "Show them how to sweep their hand from side to side to remove the dust.",
+        "Look at the sock together: “Look how much dust we picked up.”",
+        "When you finish, take the socks to the laundry basket."
+      ],
+      "variants": [
+        "Easier: let them dust just one chair or the edge of the table.",
+        "Harder: let them dust the chair legs and say which piece of furniture comes next."
+      ],
+      "safety": "Use the sock on its own and dry, with no sprays or cleaning products, and dust only low, sturdy furniture.",
+      "tags": ["socks", "cleaning", "helping", "furniture", "for a rainy day", "at home"]
+    },
+    "routine-bed-making": {
+      "title": "Making the bed",
+      "goal": "Help to make the bed in the morning and start the day tidily.",
+      "materials": ["Their bed with its sheet or duvet", "Their pillow and cuddly toys"],
+      "steps": [
+        "In the morning, stand on either side of the bed.",
+        "Hold the edge of the duvet together and pull it up at the same time.",
+        "Let them put the pillow back in its place, at the top.",
+        "To finish, let them sit their cuddly toys on the pillow."
+      ],
+      "variants": [
+        "Easier: let them just put the cuddly toys in place.",
+        "Harder: let them smooth out the creases with their hands and fold their pyjamas to leave under the pillow."
+      ],
+      "safety": "Make the bed standing on the floor, without climbing or jumping on it, and use a light duvet.",
+      "tags": ["bed", "pillows", "sheets", "cuddly toys", "helping", "in the morning"]
+    },
+    "routine-bath-tidy": {
+      "title": "Tidying up after the bath",
+      "goal": "End bath time with a small, familiar routine and look after their own things.",
+      "materials": ["Their bath toys", "A basket or a bucket with holes", "Their towel", "The laundry basket"],
+      "steps": [
+        "When bath time is over and they are dry and dressed, go back to the bathroom together.",
+        "Let them take the toys out of the water one by one and put them in the basket to dry.",
+        "Hang the towel on a low hook and let them smooth it out with their hands.",
+        "Let them take their dirty clothes to the laundry basket and say what they are putting away: “sock, T-shirt”."
+      ],
+      "variants": [
+        "Easier: let them just put the toys in the basket while you do the rest.",
+        "Harder: let them count the toys as they put them away and check the next day that they are all there."
+      ],
+      "safety": "Empty the bath yourself before you start and dry the floor so it isn't slippery.",
+      "tags": ["in the bathroom", "toys", "towel", "clothes", "tidying up", "before bed"]
+    },
+    "routine-plant-watering": {
+      "title": "Watering the plants",
+      "goal": "Look after something living every day and learn that plants need water.",
+      "materials": ["A small plastic cup", "Non-toxic house or balcony plants"],
+      "steps": [
+        "In the morning, fill the cup with a little water yourself.",
+        "Touch the soil together: if it's dry, the plant is thirsty.",
+        "Let them pour the water slowly, close to the stem.",
+        "Refill the cup for the next plant and say good morning to each one."
+      ],
+      "variants": [
+        "Easier: water just one plant together, with your hand over theirs.",
+        "Harder: let them count the plants and remember which ones they have already watered."
+      ],
+      "safety": "Use only a little water and stay beside them; on the balcony, keep them away from the railing, and don't let them put soil or leaves in their mouth.",
+      "tags": ["plants", "water", "cups", "looking after", "on the balcony", "in the morning"]
+    },
+    "routine-morning-dressing": {
+      "title": "Getting dressed in order",
+      "goal": "Learn the order for getting dressed and need a little less help each time.",
+      "materials": ["Their clothes for the day: underwear, T-shirt, trousers and socks"],
+      "steps": [
+        "In the morning, lay the clothes on the floor in the shape of a little person: T-shirt at the top, trousers below and socks at the end.",
+        "Let them sit on the floor to get dressed.",
+        "Go item by item, in the order they go on, and name each one.",
+        "Help only where they need it, and look in the mirror together at the end."
+      ],
+      "variants": [
+        "Easier: let them put on just the socks and the T-shirt, and you do the rest.",
+        "Harder: let them choose the clothes the night before and leave them ready in the shape of a little person."
+      ],
+      "safety": "Let them get dressed sitting on the floor so they don't fall, and avoid clothes with long cords or ties at the neck.",
+      "tags": ["clothes", "socks", "getting dressed", "order", "independence", "in the morning"]
+    },
+    "routine-fruit-washing": {
+      "title": "Washing potatoes and apples",
+      "goal": "Join in in the kitchen by washing large fruit and vegetables in a little water.",
+      "materials": ["A large plastic container with a little water", "Whole apples and potatoes", "A tea towel"],
+      "steps": [
+        "Put the container on a low table or on the floor, on a tea towel, with a little water.",
+        "Show them how to rub each apple and each potato with their hands.",
+        "Let them take them out and leave them on the tea towel to dry.",
+        "Count together how many you washed and put them away."
+      ],
+      "variants": [
+        "Easier: let them wash just the apples while you do the potatoes.",
+        "Harder: let them sort them into two heaps, fruit and vegetables, and count each one."
+      ],
+      "safety": "Use only a little water and stay beside them, away from the lit hob and knives, and don't let them bite the raw potatoes.",
+      "tags": ["water", "fruit", "containers", "helping", "counting", "kitchen", "in the kitchen"]
+    },
+    "routine-drawn-list": {
+      "title": "A drawn shopping list",
+      "goal": "Notice what is running out at home and remember it with drawings, before they can read.",
+      "materials": ["A large sheet of paper", "Chunky crayons or washable markers", "The fruit bowl and the kitchen cupboard"],
+      "steps": [
+        "Look at the fruit bowl and the cupboard together and ask: “What are we running out of?”",
+        "Let them draw each thing that is missing, one under the other, big and simple.",
+        "Write its name next to each drawing yourself.",
+        "When the shopping arrives, let them find each thing and cross out its drawing with a line."
+      ],
+      "variants": [
+        "Easier: you draw the things and they colour them in and cross them out when the shopping arrives.",
+        "Harder: let them also draw how many are needed, such as three apples."
+      ],
+      "safety": "Let them cross out the drawings at the table, away from the shopping bags, glass and tins.",
+      "tags": ["paper", "crayons", "drawing", "kitchen", "fruit", "helping", "for a rainy day"]
+    },
+    "routine-picture-schedule": {
+      "title": "My day in pictures",
+      "goal": "Understand the order of their day and know what comes next with a picture timetable.",
+      "materials": ["A long strip of paper or 5 sheets", "Markers or chunky crayons", "Masking tape"],
+      "steps": [
+        "Talk about what they do every day: waking up, breakfast, playing, bath time and sleeping.",
+        "Draw each moment as a simple picture and let them colour it in.",
+        "Stick the pictures on the wall in order, at their eye level.",
+        "During the day, look at the timetable together and let them point to what comes now."
+      ],
+      "variants": [
+        "Easier: make just three pictures: morning, afternoon and night.",
+        "Harder: let them do the drawings and put them in order without help."
+      ],
+      "safety": "Stick the tape on the wall yourself and keep the marker caps, as they are small.",
+      "tags": ["paper", "tape", "markers", "drawing", "routine", "in the morning", "for a rainy day"]
+    },
+    "routine-backpack-ready": {
+      "title": "Tomorrow's backpack",
+      "goal": "Think ahead to the next day and get their things ready on their own.",
+      "materials": ["Their backpack", "What they need tomorrow: a change of clothes, a cloth handkerchief, their water bottle, a book"],
+      "steps": [
+        "Before bed, ask: “What are we doing tomorrow? What do you need to take?”",
+        "Make a spoken list together and count it on your fingers.",
+        "Let them find each thing around the house and put it in the backpack.",
+        "Go over the list together and leave the backpack by the front door."
+      ],
+      "variants": [
+        "Easier: put the things on the bed yourself and let them just pack them.",
+        "Harder: draw the list on paper and let them cross each thing off as they pack it."
+      ],
+      "safety": "Keep the backpack light, and don't let them hang the straps or cords around their neck.",
+      "tags": ["backpack", "clothes", "getting ready", "counting", "independence", "before bed"]
+    },
+    "routine-recycling-sort": {
+      "title": "Sorting for recycling",
+      "goal": "Sort materials and learn to look after the planet with what gets thrown away at home.",
+      "materials": ["2 or 3 large cardboard boxes", "Clean waste: paper, cardboard boxes and empty plastic bottles without lids"],
+      "steps": [
+        "Put an example in each box: a sheet of paper, a cardboard box, a bottle.",
+        "Gather the rest of the clean waste on the floor.",
+        "Let them pick up each item, say what it is made of and take it to its box.",
+        "At the end, let them flatten the cardboard boxes with their hands, and take everything to the recycling bin together."
+      ],
+      "variants": [
+        "Easier: sort just two things: paper and plastic.",
+        "Harder: let them explain why each thing goes in its box and look for more around the house."
+      ],
+      "safety": "Check the waste yourself first: no glass, tins with sharp edges, small lids or plastic bags, and everything well rinsed.",
+      "tags": ["boxes", "cardboard", "paper", "recycling", "tidying up", "in the kitchen"]
     }
   },
-  "searchHints": ["socks", "boxes", "tape", "animals", "cars", "music", "for a rainy day", "before bed", "quietly"],
+  "searchHints": ["socks", "boxes", "tape", "paper", "animals", "cars", "music", "in the kitchen", "in the morning", "for a rainy day", "before bed", "quietly"],
   "noResults": "We couldn't find ideas with that word. Try another one, or tap one of these suggestions."
 }
