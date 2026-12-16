@@ -68,6 +68,228 @@
       "safety": "Usa solo objetos de plástico, madera o tela, más grandes que su boca y que no se rompan.",
       "tags": ["atención", "cocina", "cucharas", "tazas", "sin hacer ruido", "en la mesa"]
     },
+    "search-pot-shuffle": {
+      "title": "¿Debajo de qué olla?",
+      "goal": "Seguir un objeto con la mirada y recordar dónde se quedó.",
+      "materials": ["3 ollas pequeñas o recipientes de plástico que no se vean por dentro", "Un juguete más grande que su boca que quepa debajo (un coche, un peluche pequeño)"],
+      "steps": [
+        "Pon las tres ollas boca abajo en el suelo, una al lado de la otra.",
+        "Enséñale el juguete y escóndelo debajo de una mientras mira.",
+        "Pregúntale: «¿Dónde está?» y deja que levante la olla.",
+        "Cuando lo encuentre, escóndelo debajo de otra y repitan."
+      ],
+      "variants": [
+        "Más fácil: empiecen con solo dos ollas.",
+        "Más difícil: cambia las ollas de sitio despacio antes de que busque."
+      ],
+      "safety": "Usa ollas ligeras, sin tapas de vidrio, y un juguete más grande que su boca.",
+      "tags": ["ollas", "cocina", "en la cocina", "escondite", "coches", "memoria", "rápido"]
+    },
+    "search-peekaboo-curtain": {
+      "title": "Cucú, ¿dónde estoy?",
+      "goal": "Buscar a una persona conocida siguiendo su voz y disfrutar de reencontrarse.",
+      "materials": ["Una cortina larga, una puerta abierta o el respaldo del sofá"],
+      "steps": [
+        "Dile: «Voy a esconderme» y ponte detrás de una cortina, dejando los pies a la vista.",
+        "Llámale por su nombre en voz suave para que siga tu voz.",
+        "Cuando te encuentre, sal con un «cucú» tranquilo y un abrazo.",
+        "Cambien de lugar: ahora se esconde él y lo buscas tú en voz alta."
+      ],
+      "variants": [
+        "Más fácil: tápate solo la cara con una toalla delante de él.",
+        "Más difícil: escóndete en silencio y que te busque sin oír tu voz."
+      ],
+      "safety": "Escóndete solo en la misma habitación y aparta antes de su alcance los cordones de cortinas y persianas.",
+      "tags": ["escondite", "sin materiales", "toalla", "con hermanos", "rápido", "por la mañana"]
+    },
+    "search-paper-stars": {
+      "title": "Estrellas escondidas",
+      "goal": "Explorar una habitación con atención y recoger lo que encuentra.",
+      "materials": ["5 o 6 estrellas o círculos de cartulina del tamaño de tu mano", "Cinta de pintor", "Una caja o una cesta"],
+      "steps": [
+        "Recorta tú las formas y pégalas con cinta en sitios bajos: la pata de una silla, la puerta, el sofá.",
+        "Muéstrale una y dile: «Hay más escondidas, vamos a buscarlas».",
+        "Cuando encuentre una, ayúdale a despegarla y a echarla en la caja.",
+        "Al final, cuenten juntos las que encontraron."
+      ],
+      "variants": [
+        "Más fácil: pega todas en la pared, a la altura de sus ojos.",
+        "Más difícil: usa dos colores y pídele solo las de uno."
+      ],
+      "safety": "Recorta tú las formas lejos de su alcance y no dejes que se lleve a la boca el papel ni los trozos de cinta.",
+      "tags": ["papel", "cinta", "cajas", "formas", "contar", "para un día de lluvia"]
+    },
+    "search-torch-pictures": {
+      "title": "Dibujos en la oscuridad",
+      "goal": "Buscar con la mirada y nombrar lo que aparece en un rato tranquilo antes de dormir.",
+      "materials": ["Una linterna (la sostiene el adulto)", "4 o 5 hojas con dibujos grandes y sencillos (un sol, un gato, una casa)", "Cinta de pintor"],
+      "steps": [
+        "Pega los dibujos con cinta en las paredes del dormitorio, a distintas alturas.",
+        "Baja la luz y siéntense juntos en la cama o en el suelo.",
+        "Mueve la luz despacio por la pared y detente cuando aparezca un dibujo: «¿Qué es?».",
+        "Deja que te diga hacia dónde mover la luz para encontrar el siguiente."
+      ],
+      "variants": [
+        "Más fácil: deja una luz suave encendida y usa solo dos dibujos.",
+        "Más difícil: nombra un dibujo y que te guíe con palabras («arriba», «hacia la puerta») hasta él."
+      ],
+      "safety": "La linterna la sostienes siempre tú y la guardas al terminar: que no juegue con ella ni con su tapa de pilas.",
+      "tags": ["linterna", "papel", "animales", "antes de dormir", "sin hacer ruido", "tranquilo"]
+    },
+    "search-patio-spy": {
+      "title": "¿Qué ves desde el balcón?",
+      "goal": "Observar con calma lo que pasa afuera y ponerle nombre.",
+      "materials": ["Un balcón, un patio o una ventana con vista a la calle", "Un cojín para sentarse"],
+      "steps": [
+        "Siéntense juntos en el balcón, en el patio o junto a una ventana.",
+        "Dile qué buscar, una cosa cada vez: «¿Ves un pájaro? ¿Y una flor?».",
+        "Cuando lo señale, nómbrenlo juntos y digan cómo es: grande, rojo, se mueve.",
+        "Cambien los papeles: que te diga él qué tienes que buscar tú."
+      ],
+      "variants": [
+        "Más fácil: busquen solo cosas que se mueven, como coches, perros o pájaros.",
+        "Más difícil: busquen por colores o formas: «algo redondo», «algo verde»."
+      ],
+      "safety": "Quédate a su lado todo el tiempo y comprueba que no pueda trepar a la baranda ni arrancar plantas para llevárselas a la boca.",
+      "tags": ["en el patio", "animales", "coches", "colores", "palabras", "por la mañana", "tranquilo"]
+    },
+    "search-shape-hunt": {
+      "title": "Cazar formas en casa",
+      "goal": "Reconocer el círculo, el cuadrado y el triángulo en las cosas de todos los días.",
+      "materials": ["Una hoja con un círculo, un cuadrado y un triángulo grandes, dibujados con marcador", "Objetos de la casa (platos de plástico, tapas de olla, cajas, cojines)"],
+      "steps": [
+        "Dibuja las tres formas en la hoja y nómbralas con tu hijo.",
+        "Señala el círculo y pregúntale: «¿Qué cosa de la casa es redonda como esta?».",
+        "Acompáñale a buscarla y pónganla junto a la hoja: un plato, una tapa, un reloj.",
+        "Sigan con el cuadrado y después con el triángulo."
+      ],
+      "variants": [
+        "Más fácil: busquen solo cosas redondas.",
+        "Más difícil: busquen formas en cosas grandes, como la ventana, la puerta o las baldosas."
+      ],
+      "safety": "Busquen solo en sitios a su altura y aparta antes los platos de vidrio o de cerámica.",
+      "tags": ["formas", "papel", "platos", "cajas", "cojines", "en casa"]
+    },
+    "search-lost-sock": {
+      "title": "El calcetín perdido",
+      "goal": "Buscar con atención un objeto concreto y reconocerlo por su color o su dibujo.",
+      "materials": ["4 o 5 pares de calcetines limpios de colores o dibujos distintos", "Una cesta"],
+      "steps": [
+        "Separa los pares y deja un calcetín de cada uno en la cesta.",
+        "Esconde los otros por la habitación, en sitios bajos y con una punta a la vista.",
+        "Dale un calcetín de la cesta y dile: «Su pareja se perdió, ¿la buscamos?».",
+        "Cuando la encuentre, junten los dos y doblen el par antes de buscar el siguiente."
+      ],
+      "variants": [
+        "Más fácil: deja los calcetines escondidos a la vista, sin taparlos.",
+        "Más difícil: usa calcetines parecidos, que solo cambian en un detalle."
+      ],
+      "safety": "Esconde los calcetines solo en lugares bajos y abiertos, nunca en cajones ni detrás de muebles que puedan volcarse.",
+      "tags": ["calcetines", "ropa", "parejas", "escondite", "cestas", "sin hacer ruido"]
+    },
+    "search-hide-and-seek": {
+      "title": "Escondite en casa",
+      "goal": "Esperar su turno, contar y buscar con un plan, jugando juntos al escondite.",
+      "materials": ["Ninguno, solo dos o tres habitaciones despejadas"],
+      "steps": [
+        "Acuerden antes en qué habitaciones se puede esconder y en cuáles no.",
+        "Tápate los ojos y cuenta despacio hasta diez en voz alta mientras se esconde.",
+        "Búscale diciendo en voz alta dónde miras: «¿Estará detrás de la cortina?».",
+        "Cambien los papeles: escóndete tú en un lugar fácil y deja que te busque."
+      ],
+      "variants": [
+        "Más fácil: jueguen en una sola habitación y deja asomar una manga o un pie.",
+        "Más difícil: escondan también un peluche que hay que encontrar después."
+      ],
+      "safety": "Prohíbe antes los escondites peligrosos: armarios, lavadoras, baúles, cajas que se cierren y cualquier sitio alto.",
+      "tags": ["escondite", "sin materiales", "con hermanos", "moverse", "contar", "para un día de lluvia"]
+    },
+    "search-what-changed": {
+      "title": "¿Qué falta?",
+      "goal": "Ejercitar la memoria y la atención fijándose en lo que ya no está.",
+      "materials": ["5 o 6 objetos de la casa sobre un paño de cocina (una taza de plástico, una cuchara de madera, un calcetín, un peluche)"],
+      "steps": [
+        "Pon los objetos sobre el paño y nómbrenlos juntos uno por uno.",
+        "Pídele que se tape los ojos y quita uno de ellos.",
+        "Que mire y te diga cuál falta; si le cuesta, dale una pista: «Era de madera».",
+        "Vuelve a ponerlo y repitan con otro objeto."
+      ],
+      "variants": [
+        "Más fácil: empiecen con solo tres objetos.",
+        "Más difícil: en vez de quitar uno, cambia dos de sitio y que descubra cuáles."
+      ],
+      "safety": "Usa objetos grandes y sin piezas sueltas, y deja fuera los de vidrio.",
+      "tags": ["memoria", "atención", "cucharas", "tazas", "peluches", "en la mesa", "sin hacer ruido"]
+    },
+    "search-count-and-bring": {
+      "title": "Tráeme tres cucharas",
+      "goal": "Contar cosas de verdad mientras busca y lleva objetos por la casa.",
+      "materials": ["Una cesta o una caja", "Objetos que haya varios en casa (cucharas de madera, calcetines, cojines, tazas de plástico)"],
+      "steps": [
+        "Siéntense con la cesta vacía y dile un número y una cosa: «Tráeme dos calcetines».",
+        "Cuando vuelva, cuenten juntos lo que trajo tocando cada objeto.",
+        "Si trajo más o menos, cuenten otra vez despacio, sin corregirle con prisa.",
+        "Sigan con otros números y objetos hasta llenar la cesta."
+      ],
+      "variants": [
+        "Más fácil: usen solo los números 1 y 2.",
+        "Más difícil: pide dos cosas a la vez: «tres cucharas y un cojín»."
+      ],
+      "safety": "Pide solo cosas que estén a su altura y deja fuera las de vidrio o las pesadas.",
+      "tags": ["contar", "cestas", "cucharas", "calcetines", "cojines", "moverse"]
+    },
+    "search-drawn-map": {
+      "title": "El mapa del tesoro",
+      "goal": "Entender un dibujo sencillo de la casa y usarlo para encontrar algo.",
+      "materials": ["Una hoja grande y un marcador (lo usa el adulto)", "Un peluche o un juguete grande para esconder"],
+      "steps": [
+        "Dibuja con tu hijo un plano sencillo de la sala: un rectángulo para el sofá, un círculo para la mesa.",
+        "Mientras no mira, esconde el peluche y marca su lugar en el dibujo con una cruz.",
+        "Miren el mapa juntos: «¿Qué es esto? ¿Y dónde está la cruz?».",
+        "Deja que vaya a buscarlo y luego que lo esconda él y te dibuje la cruz a ti."
+      ],
+      "variants": [
+        "Más fácil: deja el peluche medio a la vista y señala tú la cruz con el dedo.",
+        "Más difícil: hagan el mapa de dos habitaciones."
+      ],
+      "safety": "Esconde el peluche solo en sitios bajos y abiertos, y guarda tú el marcador al terminar.",
+      "tags": ["papel", "peluches", "escondite", "formas", "imaginación", "para un día de lluvia"]
+    },
+    "search-picture-trail": {
+      "title": "Pistas dibujadas",
+      "goal": "Seguir una serie de pistas en orden y relacionar cada dibujo con un lugar de la casa.",
+      "materials": ["5 hojas pequeñas y un marcador (lo usa el adulto)", "Cinta de pintor", "Un cuento para leer juntos al final"],
+      "steps": [
+        "Dibuja en cada hoja un lugar de la casa: la cama, el sofá, la mesa, la puerta de entrada.",
+        "Pega cada pista con cinta en el lugar del dibujo anterior, formando un camino, y deja el cuento en el último.",
+        "Dale la primera hoja y pregúntale: «¿Qué lugar es este?».",
+        "En cada sitio encontrará la siguiente pista: mírenla juntos y sigan.",
+        "Al llegar al final, siéntense a leer el cuento con calma."
+      ],
+      "variants": [
+        "Más fácil: usen solo tres pistas en una misma habitación.",
+        "Más difícil: añade en cada pista una flecha o un número de pasos que indique hacia dónde ir."
+      ],
+      "safety": "Pon las pistas solo en lugares bajos y seguros, nunca cerca de la estufa, del horno ni en muebles a los que tenga que trepar.",
+      "tags": ["papel", "cinta", "cuentos", "escondite", "moverse", "con hermanos", "para un día de lluvia"]
+    },
+    "search-first-sound": {
+      "title": "Cosas que empiezan con «m»",
+      "goal": "Escuchar el primer sonido de las palabras y buscar cosas que empiecen igual.",
+      "materials": ["Ninguno, solo las cosas de la habitación"],
+      "steps": [
+        "Di un sonido despacio y alargado, por ejemplo «mmm», y una palabra que empiece así: «mmmesa».",
+        "Pídele que busque en la habitación otra cosa que empiece igual.",
+        "Cuando la señale o la traiga, digan juntos la palabra alargando el primer sonido.",
+        "Cambien de sonido: «sss» de silla, «p» de plato."
+      ],
+      "variants": [
+        "Más fácil: muéstrale dos objetos y que elija cuál empieza con ese sonido.",
+        "Más difícil: busquen cosas que terminen igual, como «pato» y «zapato»."
+      ],
+      "safety": "Quédate cerca mientras busca y no dejes que trepe a muebles para alcanzar algo.",
+      "tags": ["palabras", "sonidos", "sin materiales", "atención", "en casa", "sin hacer ruido"]
+    },
     "sort-socks": {
       "title": "Parejas de calcetines",
       "goal": "Buscar parejas iguales y recordar dónde está cada una, como en el juego de Memoria.",
@@ -135,6 +357,229 @@
       ],
       "safety": "La linterna la sostienes siempre tú: no le dejes jugar con ella ni con su tapa de pilas.",
       "tags": ["linterna", "sombras", "animales", "antes de dormir", "juguetes", "para un día de lluvia"]
+    },
+    "sort-spoons-cups": {
+      "title": "Cucharas aquí, tazas allá",
+      "goal": "Separar dos tipos de cosas y empezar a clasificar.",
+      "materials": ["3 o 4 cucharas de madera", "3 o 4 tazas de plástico", "2 ollas o recipientes grandes"],
+      "steps": [
+        "Mezcla las cucharas y las tazas en el suelo de la cocina.",
+        "Pon una cuchara en una olla y una taza en la otra, y nómbralas.",
+        "Dale una cosa cada vez y pregúntale: «¿Dónde va?».",
+        "Cuando termine, vacíen las ollas y vuelvan a empezar si quiere."
+      ],
+      "variants": [
+        "Más fácil: hazlo tú primero y que copie lo que haces.",
+        "Más difícil: añade un tercer tipo de cosa, como paños de cocina, y una tercera olla."
+      ],
+      "safety": "Usa solo cucharas de madera y tazas de plástico, y deja fuera de su alcance cuchillos y tenedores.",
+      "tags": ["cucharas", "tazas", "ollas", "en la cocina", "cocina", "ordenar", "rápido"]
+    },
+    "sort-shape-post-box": {
+      "title": "Buzón de formas",
+      "goal": "Relacionar cada cosa con el agujero por el que cabe, como en un encajable.",
+      "materials": ["Una caja de cartón con tapa", "4 o 5 calcetines enrollados en bola", "4 o 5 tarjetas de cartulina del tamaño de su mano"],
+      "steps": [
+        "Haz tú en la tapa de la caja un agujero redondo y una ranura alargada.",
+        "Enrolla los calcetines en bolas y corta la cartulina en tarjetas.",
+        "Muéstrale que las bolas entran por el agujero redondo y las tarjetas por la ranura.",
+        "Deja que las eche una a una, probando por dónde entra cada cosa.",
+        "Abran la caja juntos, saquen todo y vuelvan a empezar."
+      ],
+      "variants": [
+        "Más fácil: empiecen con un solo agujero y un solo tipo de cosa.",
+        "Más difícil: añade un agujero cuadrado para cajitas de cartón pequeñas."
+      ],
+      "safety": "Corta tú los agujeros con la tijera, lejos de su alcance, y revisa que los bordes no queden afilados.",
+      "tags": ["cajas", "calcetines", "formas", "papel", "manualidades", "para un día de lluvia"]
+    },
+    "sort-container-lids": {
+      "title": "Cada tapa con su recipiente",
+      "goal": "Comparar tamaños y formas para encontrar la pareja que encaja.",
+      "materials": ["3 o 4 recipientes de plástico con tapa, de tamaños distintos"],
+      "steps": [
+        "Saca los recipientes y sus tapas y mézclalos en el suelo de la cocina.",
+        "Toma una tapa y pruébala en un recipiente que no es: «Mmm, no cabe».",
+        "Dale una tapa y que busque el recipiente donde encaja.",
+        "Ayúdale a presionar la tapa hasta que cierre y sigan con la siguiente."
+      ],
+      "variants": [
+        "Más fácil: empiecen con dos recipientes de tamaños muy distintos.",
+        "Más difícil: usen recipientes de la misma forma y tamaños parecidos."
+      ],
+      "safety": "Usa solo recipientes de plástico enteros, sin piezas pequeñas sueltas, y deja fuera los de vidrio.",
+      "tags": ["recipientes", "tamaños", "parejas", "en la cocina", "cocina", "sin hacer ruido"]
+    },
+    "sort-heavy-light": {
+      "title": "Pesa mucho, pesa poco",
+      "goal": "Sentir el peso de las cosas con las manos y aprender las palabras pesado y ligero.",
+      "materials": ["2 cestas", "Cosas pesadas y seguras (un libro grande, una olla pequeña, un zapato)", "Cosas ligeras (un calcetín, una hoja de papel, un peluche)"],
+      "steps": [
+        "Dale a sostener un libro en una mano y un calcetín en la otra.",
+        "Di despacio: «Este pesa mucho, este pesa poco».",
+        "Pongan cada uno en su cesta: lo pesado en una y lo ligero en la otra.",
+        "Sigan con el resto, sintiendo cada cosa con las dos manos."
+      ],
+      "variants": [
+        "Más fácil: comparen solo dos cosas muy distintas.",
+        "Más difícil: que ordene tres cosas de la más ligera a la más pesada."
+      ],
+      "safety": "Elige cosas que no le hagan daño si se le caen en los pies, y nada de vidrio.",
+      "tags": ["cestas", "zapatos", "ollas", "peluches", "papel", "tranquilo"]
+    },
+    "sort-go-together": {
+      "title": "¿Qué va con qué?",
+      "goal": "Relacionar las cosas que se usan juntas y explicar por qué.",
+      "materials": ["4 o 5 parejas de cosas que se usan juntas: un zapato y un calcetín, una taza de plástico y una cuchara de madera, una almohada y una manta, un cepillo de pelo y una toalla"],
+      "steps": [
+        "Pon todos los objetos mezclados en el suelo.",
+        "Toma uno, por ejemplo el zapato, y pregúntale: «¿Qué va con esto?».",
+        "Cuando elija, pídele que te cuente por qué van juntos.",
+        "Si su pareja es distinta a la tuya pero tiene sentido, dale la razón."
+      ],
+      "variants": [
+        "Más fácil: empiecen con solo dos parejas.",
+        "Más difícil: añade un objeto sin pareja y que descubra cuál es."
+      ],
+      "safety": "Elige objetos grandes y sin puntas, y deja fuera tijeras, cuchillos y cosas de vidrio.",
+      "tags": ["parejas", "zapatos", "calcetines", "tazas", "cucharas", "palabras"]
+    },
+    "sort-outline-match": {
+      "title": "Siluetas de la cocina",
+      "goal": "Relacionar cada objeto con su contorno dibujado y fijarse en las formas.",
+      "materials": ["Una hoja grande de papel o un cartón", "Un marcador (lo usa el adulto)", "4 o 5 cosas de cocina seguras con formas distintas (un plato de plástico, una cuchara de madera, una taza de plástico, un recipiente)"],
+      "steps": [
+        "Pon las cosas sobre el papel y repasa tú el borde de cada una con el marcador.",
+        "Retíralas y miren juntos las siluetas vacías.",
+        "Dale un objeto y pregúntale: «¿Dónde está su sombra?».",
+        "Que lo coloque encima de su silueta y compruebe si encaja.",
+        "Cuando terminen, mezclen los objetos y vuelvan a jugar."
+      ],
+      "variants": [
+        "Más fácil: dibuja solo dos siluetas muy distintas.",
+        "Más difícil: dibuja siluetas de cosas parecidas, como dos cucharas de tamaños distintos."
+      ],
+      "safety": "El marcador lo usas tú y lo guardas al terminar, y deja fuera cuchillos y cosas de vidrio.",
+      "tags": ["papel", "formas", "cucharas", "platos", "sombras", "en la cocina", "para un día de lluvia"]
+    },
+    "sort-patio-leaves": {
+      "title": "Hojas grandes y pequeñas",
+      "goal": "Comparar hojas de verdad por su tamaño y su color al aire libre.",
+      "materials": ["8 a 10 hojas secas grandes del patio o del parque, recogidas con el adulto", "2 cajas o cestas"],
+      "steps": [
+        "Recojan juntos 8 o 10 hojas grandes en el patio, el balcón o el parque.",
+        "Siéntense y miren cada una: su color, su tamaño, si cruje al tocarla.",
+        "Separen las grandes en una cesta y las pequeñas en otra.",
+        "Después mézclenlas y sepárenlas por color: verdes, amarillas, marrones."
+      ],
+      "variants": [
+        "Más fácil: separen solo por tamaño, con hojas muy distintas.",
+        "Más difícil: que las ordene en fila de la más pequeña a la más grande."
+      ],
+      "safety": "Recoge tú las hojas, sin ramitas, semillas ni frutos, que no se las lleve a la boca y lávale las manos al terminar.",
+      "tags": ["en el patio", "colores", "tamaños", "cestas", "texturas", "por la mañana"]
+    },
+    "sort-float-sink": {
+      "title": "¿Flota o se hunde?",
+      "goal": "Hacer una predicción, comprobarla y agrupar las cosas según lo que pasa en el agua.",
+      "materials": ["Un recipiente grande de plástico con un poco de agua", "Una toalla", "Cosas que se puedan mojar (una cuchara de madera, una cuchara de metal, una taza de plástico, una esponja, un calcetín)"],
+      "steps": [
+        "Pon el recipiente sobre la toalla en el suelo de la cocina o del baño.",
+        "Toma una cosa y pregúntale: «¿Crees que va a flotar o a hundirse?».",
+        "Que la deje en el agua con cuidado y miren juntos qué pasa.",
+        "Separen las cosas en dos grupos sobre la toalla: las que flotan y las que se hunden."
+      ],
+      "variants": [
+        "Más fácil: usen solo dos cosas muy distintas, la cuchara de madera y la de metal.",
+        "Más difícil: llenen poco a poco una taza de plástico que flota y miren cuándo se hunde."
+      ],
+      "safety": "Usa solo un poco de agua, quédate a su lado todo el tiempo y seca el suelo al terminar para que no resbale.",
+      "tags": ["agua", "recipientes", "cucharas", "tazas", "toallas", "en la cocina", "para un día de lluvia"]
+    },
+    "sort-patterns": {
+      "title": "Cuchara, taza, cuchara…",
+      "goal": "Descubrir una serie que se repite y continuarla.",
+      "materials": ["4 o 5 cucharas de madera", "4 o 5 tazas de plástico"],
+      "steps": [
+        "Haz una fila en el suelo: cuchara, taza, cuchara, taza.",
+        "Léela en voz alta con ritmo, tocando cada objeto.",
+        "Pregúntale: «¿Qué viene ahora?» y que ponga el siguiente.",
+        "Cuando le salga fácil, que invente él una serie y la continúes tú."
+      ],
+      "variants": [
+        "Más fácil: hagan una serie de dos colores con calcetines.",
+        "Más difícil: usen series de tres: cuchara, taza, taza."
+      ],
+      "safety": "Usa solo cucharas de madera y tazas de plástico, sin cubiertos con punta.",
+      "tags": ["cucharas", "tazas", "música", "atención", "en la cocina", "sin hacer ruido"]
+    },
+    "sort-morning-night": {
+      "title": "¿De día o de noche?",
+      "goal": "Ordenar las cosas según el momento del día en que las usa y hablar de su rutina.",
+      "materials": ["Cosas de la casa del día y de la noche (un pijama, unos zapatos, una gorra, un peluche, un cepillo de dientes grande, una taza de plástico)", "Una almohada y una cesta"],
+      "steps": [
+        "Pon la almohada a un lado como «la noche» y la cesta al otro como «el día».",
+        "Toma el pijama y pregúntale: «¿Esto lo usamos de día o de noche?».",
+        "Que coloque cada cosa en su lado y te cuente cuándo la usa.",
+        "Si alguna sirve para los dos, como el cepillo de dientes, pónganla en el medio."
+      ],
+      "variants": [
+        "Más fácil: empiecen solo con el pijama y los zapatos.",
+        "Más difícil: que ordene las cosas de la noche en el orden en que las usa antes de dormir."
+      ],
+      "safety": "Usa un cepillo de dientes grande y limpio, y deja fuera la pasta de dientes y cualquier medicina.",
+      "tags": ["antes de dormir", "ropa", "zapatos", "peluches", "palabras", "tranquilo"]
+    },
+    "sort-shopping": {
+      "title": "Guardar la compra",
+      "goal": "Clasificar la compra por grupos y sentirse parte de las tareas de la casa.",
+      "materials": ["La compra recién hecha: frutas grandes, cajas de cereal, rollos de papel de cocina, envases de plástico cerrados", "3 cestas o cajas"],
+      "steps": [
+        "Saca la compra al suelo de la cocina y aparta tú lo frío, lo pesado, las latas y el vidrio.",
+        "Pon tres cestas: una para frutas, otra para cajas y otra para cosas de papel.",
+        "Dale una cosa cada vez y pregúntale a qué cesta va.",
+        "Cuando terminen, lleven juntos cada cesta a su sitio y guarden las cosas con él."
+      ],
+      "variants": [
+        "Más fácil: separen solo las frutas de lo demás.",
+        "Más difícil: que cuente cuántas cosas hay en cada cesta antes de guardarlas."
+      ],
+      "safety": "Guarda tú los productos de limpieza, el vidrio y las latas, y deja solo frutas grandes y envases cerrados.",
+      "tags": ["en la cocina", "cestas", "cajas", "ayudar", "contar", "ordenar"]
+    },
+    "sort-memory-cards": {
+      "title": "Memoria de papel",
+      "goal": "Hacer juntos un juego de parejas y recordar dónde está cada dibujo.",
+      "materials": ["8 a 12 tarjetas iguales de cartulina", "Marcadores lavables"],
+      "steps": [
+        "Dibujen juntos parejas de dibujos sencillos en las tarjetas: dos soles, dos gatos, dos casas.",
+        "Pon las tarjetas boca abajo en filas sobre la mesa.",
+        "Que dé vuelta a dos: si son iguales las aparta, y si no, las vuelve a tapar.",
+        "Túrnense con calma, nombrando cada dibujo al darle la vuelta."
+      ],
+      "variants": [
+        "Más fácil: empiecen con 3 parejas boca arriba y luego tápenlas.",
+        "Más difícil: usen 8 parejas o dibujos parecidos que cambian en un detalle."
+      ],
+      "safety": "Usen marcadores lavables con tapa grande, y guárdalos tú al terminar.",
+      "tags": ["papel", "memoria", "parejas", "animales", "manualidades", "en la mesa", "para un día de lluvia"]
+    },
+    "sort-count-groups": {
+      "title": "Platos con puntos",
+      "goal": "Relacionar una cantidad dibujada con el mismo número de objetos.",
+      "materials": ["4 platos de cartón o de plástico", "Un marcador (lo usa el adulto)", "10 cosas grandes iguales (calcetines enrollados o cucharas de madera)"],
+      "steps": [
+        "Dibuja en cada plato de 1 a 4 puntos grandes.",
+        "Cuenten juntos los puntos de un plato tocándolos con el dedo.",
+        "Que ponga en ese plato tantas cosas como puntos tiene.",
+        "Revisen juntos cada plato contando en voz alta."
+      ],
+      "variants": [
+        "Más fácil: usen solo los platos de 1 y 2 puntos.",
+        "Más difícil: escribe el número en lugar de los puntos, hasta 5 o 6."
+      ],
+      "safety": "Usa cosas grandes, nunca piezas pequeñas para contar, y guarda tú el marcador.",
+      "tags": ["contar", "platos", "calcetines", "cucharas", "en la mesa", "tranquilo"]
     },
     "move-tape-line": {
       "title": "Camino de cinta",
@@ -204,6 +649,228 @@
       "safety": "Despeja el suelo de juguetes y aléjense de esquinas de muebles y escaleras.",
       "tags": ["animales", "moverse", "música", "sin materiales", "con hermanos", "rápido"]
     },
+    "move-towel-ride": {
+      "title": "Paseo en toalla",
+      "goal": "Sentir el equilibrio sentado y sujetarse con fuerza mientras se mueve despacio.",
+      "materials": ["Una toalla grande", "Un suelo liso y despejado"],
+      "steps": [
+        "Extiende la toalla en el suelo y que se siente en el centro.",
+        "Enséñale a agarrarse de los bordes con las dos manos.",
+        "Tira de la toalla muy despacio en línea recta, caminando hacia atrás.",
+        "Paren de vez en cuando y que te diga «más» para seguir."
+      ],
+      "variants": [
+        "Más fácil: arrastra la toalla solo unos pasos y quédate de frente para que te vea.",
+        "Más difícil: haz curvas suaves y que se incline hacia el lado de la curva."
+      ],
+      "safety": "Tira siempre despacio, con el niño sentado, en suelo liso y lejos de escaleras, puertas y esquinas de muebles.",
+      "tags": ["toalla", "equilibrio", "moverse", "para un día de lluvia", "con hermanos", "rápido"]
+    },
+    "move-freeze-dance": {
+      "title": "Baila y quieto",
+      "goal": "Escuchar con atención y controlar el cuerpo para parar y volver a moverse.",
+      "materials": ["Ninguno, solo tu voz para cantar", "Un espacio libre"],
+      "steps": [
+        "Canta una canción que conozca y bailen juntos.",
+        "Deja de cantar de repente y quédense quietos como estatuas.",
+        "Cuenten hasta tres sin moverse y vuelve a cantar.",
+        "Cambia la forma de bailar: con los brazos, con las piernas, girando despacio."
+      ],
+      "variants": [
+        "Más fácil: avisa antes de parar con una palabra como «¡y… quietos!».",
+        "Más difícil: al parar, di una postura para la estatua: en un pie, con las manos arriba, como un gato."
+      ],
+      "safety": "Despeja el suelo de juguetes y bailen lejos de esquinas de muebles para que no tropiece al girar.",
+      "tags": ["música", "canciones", "moverse", "sin materiales", "atención", "para un día de lluvia"]
+    },
+    "move-sock-basket-throw": {
+      "title": "Encesta calcetines",
+      "goal": "Lanzar con puntería y coordinar el ojo con la mano.",
+      "materials": ["5 o 6 pares de calcetines limpios hechos bola", "Un cesto de la ropa o una caja grande"],
+      "steps": [
+        "Enrolla cada par de calcetines en forma de bola.",
+        "Pon el cesto a un paso de distancia y lanza tú primero.",
+        "Que lance las bolas una a una dentro del cesto.",
+        "Cuando queden todas dentro, vacíen el cesto y que lo vuelva a intentar un poco más lejos."
+      ],
+      "variants": [
+        "Más fácil: que deje caer las bolas en el cesto desde arriba, de pie a su lado.",
+        "Otra forma: en el balcón o el patio, lancen las bolas lo más alto que puedan y atrápenlas con el cesto."
+      ],
+      "safety": "Usa solo calcetines suaves enrollados y lancen hacia el cesto, nunca hacia la cara de nadie.",
+      "tags": ["calcetines", "ropa", "cestas", "lanzar", "para un día de lluvia", "con hermanos"]
+    },
+    "move-cup-bowling": {
+      "title": "Bolos de tazas",
+      "goal": "Hacer rodar una pelota con fuerza y dirección, y volver a construir.",
+      "materials": ["6 tazas o vasos de plástico irrompibles", "Un par de calcetines hecho bola o una pelota blanda grande"],
+      "steps": [
+        "Pon las tazas boca abajo en el suelo formando un triángulo o una torre baja.",
+        "Marca con un cojín o con cinta desde dónde se lanza, a dos pasos.",
+        "Que haga rodar la pelota por el suelo hacia las tazas.",
+        "Cuenten juntos las tazas que cayeron y que las vuelva a colocar."
+      ],
+      "variants": [
+        "Más fácil: pon las tazas más cerca y en fila, para que caigan con facilidad.",
+        "Más difícil: que ruede la pelota con la otra mano o desde más lejos."
+      ],
+      "safety": "Usa solo tazas de plástico que no se rompan y una pelota blanda; jueguen en el suelo lejos de muebles con objetos encima.",
+      "tags": ["tazas", "calcetines", "contar", "cocina", "para un día de lluvia", "con hermanos"]
+    },
+    "move-obstacle-course": {
+      "title": "Circuito en casa",
+      "goal": "Encadenar movimientos distintos (gatear, saltar, caminar en equilibrio) y recordar un orden.",
+      "materials": ["3 o 4 cojines", "Una caja grande de cartón abierta por los dos lados", "Cinta de pintor", "Una sábana y dos sillas firmes"],
+      "steps": [
+        "Prepara juntos un recorrido: una línea de cinta, un camino de cojines, la caja como túnel y la sábana sobre las sillas.",
+        "Recórrelo tú primero, despacio, diciendo en voz alta cada parte.",
+        "Que lo haga a su ritmo, mientras tú caminas a su lado.",
+        "Cambien el orden de las partes o dejen que invente una nueva.",
+        "Al final, que te explique el circuito para que tú lo hagas."
+      ],
+      "variants": [
+        "Más fácil: usen solo dos partes, por ejemplo los cojines y el túnel.",
+        "Más difícil: que lo haga llevando un peluche en la mano sin que se caiga."
+      ],
+      "safety": "Monta el circuito lejos de esquinas y escaleras, revisa que las sillas no se puedan volcar y deja la caja abierta por los dos lados.",
+      "tags": ["cajas", "cojines", "cinta", "sábana", "túnel", "equilibrio", "para un día de lluvia", "moverse"]
+    },
+    "move-spoon-sock-carry": {
+      "title": "Calcetín en la cuchara",
+      "goal": "Caminar con cuidado y mantener la mano firme para no dejar caer nada.",
+      "materials": ["Una cuchara de madera grande", "Un par de calcetines hecho bola", "Un cesto o una caja"],
+      "steps": [
+        "Pon el cesto al otro lado de la habitación.",
+        "Coloca la bola de calcetines sobre la cuchara y enséñale a llevarla despacio.",
+        "Que camine hasta el cesto y deje caer la bola dentro.",
+        "Si se cae por el camino, que la recoja con calma y siga."
+      ],
+      "variants": [
+        "Más fácil: que sujete la cuchara con las dos manos y el camino sea corto.",
+        "Más difícil: que pase por encima de un cojín o rodee una silla sin que se caiga."
+      ],
+      "safety": "Que camine, sin correr, con la cuchara lejos de la cara y por un camino despejado.",
+      "tags": ["cucharas", "calcetines", "equilibrio", "cocina", "sin hacer ruido", "moverse"]
+    },
+    "move-mirror-copy": {
+      "title": "Soy tu espejo",
+      "goal": "Observar y copiar movimientos, y conocer las partes del cuerpo.",
+      "materials": ["Ninguno, solo un espacio frente a frente"],
+      "steps": [
+        "Pónganse de pie uno frente al otro.",
+        "Haz un movimiento lento, como levantar un brazo, y que lo copie como un espejo.",
+        "Nombra la parte del cuerpo que mueves: «la mano», «la rodilla», «la cabeza».",
+        "Cambien los papeles: ahora tú copias lo que hace."
+      ],
+      "variants": [
+        "Más fácil: usa solo movimientos grandes y muy lentos con los brazos.",
+        "Más difícil: haz dos movimientos seguidos y que los repita en el mismo orden."
+      ],
+      "safety": "Hagan movimientos suaves, sin girar rápido, en un espacio libre de muebles con esquinas.",
+      "tags": ["cuerpo", "atención", "sin materiales", "sin hacer ruido", "tranquilo", "con hermanos"]
+    },
+    "move-morning-stretch": {
+      "title": "Estirarse como animales",
+      "goal": "Despertar el cuerpo por la mañana con estiramientos suaves.",
+      "materials": ["Una toalla o una manta extendida en el suelo"],
+      "steps": [
+        "Extiende la toalla y siéntense encima, todavía en pijama si quieren.",
+        "Estírense hacia arriba como una jirafa que alcanza las hojas.",
+        "Pónganse a cuatro patas y arqueen la espalda como un gato.",
+        "Terminen hechos bolita como un erizo y respiren despacio tres veces."
+      ],
+      "variants": [
+        "Más fácil: hagan solo la jirafa y el gato, imitando tú cada postura a su lado.",
+        "Más difícil: que elija un animal y se invente su propio estiramiento."
+      ],
+      "safety": "Estiramientos suaves y sin forzar; si algo le molesta, paren y cambien de postura.",
+      "tags": ["animales", "toalla", "manta", "por la mañana", "tranquilo", "moverse"]
+    },
+    "move-tiptoe-teddy": {
+      "title": "El osito duerme",
+      "goal": "Moverse despacio y en silencio, controlando el cuerpo y la fuerza de los pasos.",
+      "materials": ["Un peluche", "Una manta pequeña"],
+      "steps": [
+        "Acuesta el peluche en un rincón y tápalo con la manta: «el osito está durmiendo».",
+        "Caminen juntos de puntillas hasta él sin hacer ruido.",
+        "Que le dé un beso o lo arrope y vuelvan igual de despacio.",
+        "Prueben otras formas silenciosas: como un ratón, como una pluma."
+      ],
+      "variants": [
+        "Más fácil: dale la mano y caminen juntos todo el rato.",
+        "Más difícil: si haces un sonido, el osito «se despierta» y hay que quedarse quietos hasta que vuelva a dormir."
+      ],
+      "safety": "Despeja el camino de juguetes y no lo pongas cerca de escaleras ni de muebles con esquinas.",
+      "tags": ["peluches", "manta", "sin hacer ruido", "antes de dormir", "tranquilo", "equilibrio"]
+    },
+    "move-basket-push": {
+      "title": "El cesto que pasea",
+      "goal": "Empujar con fuerza y dirigir algo grande por un camino.",
+      "materials": ["Un cesto de la ropa vacío o una caja de cartón firme", "3 o 4 peluches"],
+      "steps": [
+        "Que suba los peluches al cesto: «van de paseo».",
+        "Enséñale a empujar el cesto por el suelo con las dos manos.",
+        "Elige un destino, como la puerta de la cocina, y vayan hasta allí.",
+        "Al llegar, que bajen los peluches y vuelvan a casa por otro camino."
+      ],
+      "variants": [
+        "Más fácil: empuja el cesto con él, con tus manos junto a las suyas.",
+        "Más difícil: marca un camino con cinta en el suelo para que lo siga sin salirse."
+      ],
+      "safety": "Empuja solo el cesto, nunca con un niño dentro, en suelo liso y lejos de escaleras y esquinas de muebles.",
+      "tags": ["cestas", "cajas", "peluches", "coches", "para un día de lluvia", "moverse"]
+    },
+    "move-tape-hopscotch": {
+      "title": "Rayuela de cinta",
+      "goal": "Saltar en un pie y con los dos, y reconocer números del 1 al 6.",
+      "materials": ["Cinta de pintor", "Una hoja de papel y un marcador (lo usa el adulto)"],
+      "steps": [
+        "Pega con cinta en el suelo seis cuadros grandes, uno detrás de otro.",
+        "Escribe los números del 1 al 6 en trozos de papel y pégalos con cinta dentro de cada cuadro.",
+        "Salta tú primero, con los dos pies, diciendo cada número en voz alta.",
+        "Que salte de cuadro en cuadro contando, y a la vuelta lo intente en un pie."
+      ],
+      "variants": [
+        "Más fácil: que pase caminando de cuadro en cuadro diciendo los números.",
+        "Más difícil: di un número y que salte directamente hasta ese cuadro."
+      ],
+      "safety": "Pega la rayuela en un suelo que no resbale, lejos de esquinas y muebles, y retira tú la cinta al terminar.",
+      "tags": ["cinta", "saltar", "números", "contar", "papel", "para un día de lluvia", "moverse"]
+    },
+    "move-pot-drum-march": {
+      "title": "Desfile con tambor",
+      "goal": "Marchar al ritmo, rápido y lento, y escuchar los cambios de la música.",
+      "materials": ["Una olla grande y una cuchara de madera", "Un espacio libre para dar vueltas"],
+      "steps": [
+        "Pon la olla boca abajo y toca un ritmo lento con la cuchara.",
+        "Que marche por la habitación al compás, levantando bien las rodillas.",
+        "Toca más rápido y que marche más rápido; toca despacio y que vaya despacio.",
+        "Cambien: que toque él y tú marchas."
+      ],
+      "variants": [
+        "Más fácil: marchen juntos de la mano mientras cantas en lugar de tocar.",
+        "Más difícil: cuando pares de tocar, que se quede quieto, y cuando des un golpe fuerte, que dé un salto en el sitio."
+      ],
+      "safety": "Toca suave para cuidar los oídos y marchen lejos de esquinas de muebles y escaleras.",
+      "tags": ["ollas", "cucharas", "música", "cocina", "moverse", "con hermanos"]
+    },
+    "move-paper-plate-skate": {
+      "title": "Patinar con platos",
+      "goal": "Deslizar los pies con control y mover brazos y piernas a la vez.",
+      "materials": ["Dos platos de cartón", "Una alfombra o una moqueta"],
+      "steps": [
+        "Que se descalce y ponga un plato de cartón bajo cada pie, de pie sobre la alfombra.",
+        "Dale las dos manos y deslicen los pies juntos, uno y otro, sin levantarlos.",
+        "Cuando se sienta seguro, suelta una mano y que balancee los brazos como un patinador.",
+        "Hagan juntos un círculo grande y despacio por la alfombra."
+      ],
+      "variants": [
+        "Más fácil: que use un solo plato y apoye el otro pie en el suelo.",
+        "Más difícil: que patine hacia atrás despacio o haga una curva alrededor de un cojín."
+      ],
+      "safety": "Solo sobre alfombra, nunca en suelo liso que resbale, con un adulto al lado y lejos de esquinas de muebles.",
+      "tags": ["platos", "papel", "equilibrio", "música", "para un día de lluvia", "moverse"]
+    },
     "art-tape-shapes": {
       "title": "Formas con cinta",
       "goal": "Conocer formas básicas como el círculo, el cuadrado y el triángulo.",
@@ -271,6 +938,231 @@
       ],
       "safety": "No pegues ojos, cuentas ni adornos: dibuja la cara para que no haya piezas que se puedan soltar.",
       "tags": ["calcetines", "títeres", "animales", "cuentos", "teatro", "con hermanos"]
+    },
+    "art-sponge-stamp": {
+      "title": "Sellos de esponja",
+      "goal": "Descubrir que se pueden dejar huellas de color y explorar la presión de la mano.",
+      "materials": ["Una esponja de cocina nueva y grande", "Pintura lavable para niños en un plato de plástico", "Una hoja grande de papel"],
+      "steps": [
+        "Pon un poco de pintura en el plato, extendida en una capa fina.",
+        "Enséñale a apoyar la esponja en la pintura y luego en el papel, apretando.",
+        "Levanten la esponja juntos y miren la huella que quedó.",
+        "Que llene la hoja de huellas, cerca y lejos, y ponle nombre a su obra."
+      ],
+      "variants": [
+        "Más fácil: sujeta tú la esponja con él y estampen juntos.",
+        "Más difícil: ofrece dos colores y que haga una fila alternando uno y otro."
+      ],
+      "safety": "Usa una esponja entera y grande, sin trozos que se puedan arrancar, y pintura lavable para niños siempre a la vista.",
+      "tags": ["pintar", "colores", "papel", "cocina", "manualidades", "en la mesa"]
+    },
+    "art-tube-circles": {
+      "title": "Círculos con tubos",
+      "goal": "Estampar círculos y empezar a reconocer formas y tamaños.",
+      "materials": ["2 o 3 tubos de cartón (del papel de cocina o del baño)", "Pintura lavable para niños en un plato de plástico", "Una hoja grande de papel"],
+      "steps": [
+        "Moja el borde de un tubo en la pintura y estampa un círculo en el papel.",
+        "Dale el tubo y que estampe sus propios círculos.",
+        "Busquen juntos círculos que se toquen o que queden uno dentro de otro.",
+        "Con un dedo mojado, que dibuje ojos o puntos dentro de algunos círculos."
+      ],
+      "variants": [
+        "Más fácil: que estampe libremente, sin buscar ninguna forma.",
+        "Más difícil: aplasta tú un tubo para hacer un óvalo y comparen las dos formas."
+      ],
+      "safety": "Usa pintura lavable para niños y quédate a su lado para que no se lleve los dedos ni el tubo a la boca.",
+      "tags": ["tubos de cartón", "pintar", "formas", "colores", "manualidades", "para un día de lluvia"]
+    },
+    "art-box-car": {
+      "title": "Un coche de caja",
+      "goal": "Imaginar, decorar y luego jugar con algo creado por él mismo.",
+      "materials": ["Una caja de cartón grande en la que quepa sentado", "Crayones gruesos o marcadores lavables", "4 platos de cartón", "Cinta adhesiva ancha"],
+      "steps": [
+        "Abre tú la caja por arriba y por abajo, y quita las grapas si tiene.",
+        "Que decida qué coche será: un taxi, un camión de bomberos, un autobús.",
+        "Dibujen juntos las puertas, las luces y el volante.",
+        "Pega tú los platos de cartón a los lados como ruedas.",
+        "Que se meta dentro y «conduzca» por la casa caminando con la caja."
+      ],
+      "variants": [
+        "Más fácil: decoren solo los lados y que la caja sea un coche quieto donde sentarse.",
+        "Más difícil: que dibuje una matrícula con números y haga una gasolinera con otra caja."
+      ],
+      "safety": "Revisa que la caja no tenga grapas ni bordes duros, que esté abierta por arriba y por abajo, y que el niño camine dentro sin correr.",
+      "tags": ["cajas", "coches", "platos", "manualidades", "imaginación", "para un día de lluvia", "con hermanos"]
+    },
+    "art-floor-mural": {
+      "title": "Mural en el suelo",
+      "goal": "Dibujar con todo el brazo y compartir un espacio grande de creación.",
+      "materials": ["Un trozo grande de papel de embalar o varias hojas unidas", "Cinta de pintor", "Crayones gruesos"],
+      "steps": [
+        "Pega el papel al suelo con cinta por las cuatro esquinas.",
+        "Túmbense o arrodíllense juntos alrededor del papel.",
+        "Haz tú líneas largas y curvas, y que las siga o haga las suyas.",
+        "Pregúntale qué ve en el dibujo y escribe al lado lo que te diga."
+      ],
+      "variants": [
+        "Más fácil: dale un solo crayón grueso y que garabatee libremente.",
+        "Más difícil: dibuja una carretera larga y que añada casas, árboles y personas a los lados."
+      ],
+      "safety": "Usa crayones gruesos que no se partan en trozos pequeños y recoge los restos al terminar.",
+      "tags": ["papel", "crayones", "cinta", "carretera", "colores", "para un día de lluvia", "con hermanos"]
+    },
+    "art-shadow-tracing": {
+      "title": "Dibujar sombras",
+      "goal": "Observar la forma de las cosas a través de su sombra y repasar un contorno.",
+      "materials": ["3 juguetes grandes con formas claras (un dinosaurio, un coche, una muñeca)", "Una hoja grande de papel", "Crayones gruesos", "Una ventana con sol"],
+      "steps": [
+        "Pon el papel en el suelo o en una mesa donde dé el sol de la mañana o de la tarde.",
+        "Coloca un juguete al borde del papel para que su sombra caiga encima.",
+        "Que repase con el crayón el borde de la sombra.",
+        "Quiten el juguete, miren la forma y que la coloree o le dibuje una cara."
+      ],
+      "variants": [
+        "Más fácil: repasa tú la sombra y que él la coloree.",
+        "Más difícil: vuelvan una hora después y comparen dónde está ahora la sombra."
+      ],
+      "safety": "Que no mire directamente al sol y usa crayones gruesos que no se partan en trozos pequeños.",
+      "tags": ["sombras", "juguetes", "papel", "crayones", "animales", "por la mañana", "sin hacer ruido"]
+    },
+    "art-leaf-collage": {
+      "title": "Collage de hojas",
+      "goal": "Mirar y tocar la naturaleza, y crear una imagen con hojas de distintas formas.",
+      "materials": ["5 a 8 hojas grandes de árbol recogidas en el patio o el parque", "Cinta adhesiva ancha", "Una hoja de cartulina"],
+      "steps": [
+        "Salgan al patio o al balcón y recojan juntos hojas grandes y secas.",
+        "Toquen cada hoja y comparen: grande o pequeña, lisa o rugosa.",
+        "Pega en la cartulina una tira de cinta con la parte pegajosa hacia arriba.",
+        "Que pegue las hojas donde quiera y lávense las manos al terminar."
+      ],
+      "variants": [
+        "Más fácil: que solo coloque las hojas sobre la cartulina y tú las pegas.",
+        "Más difícil: que las ordene de la más grande a la más pequeña antes de pegarlas."
+      ],
+      "safety": "Elige solo hojas grandes de árboles que conozcas, revisa que no las lleve a la boca y lávense las manos al terminar.",
+      "tags": ["hojas", "naturaleza", "cinta", "tamaños", "en el patio", "manualidades"]
+    },
+    "art-handprint-tree": {
+      "title": "Árbol de manos",
+      "goal": "Sentir la pintura en la piel y convertir su mano en parte de un dibujo.",
+      "materials": ["Pintura lavable para niños de dos colores en platos de plástico", "Una hoja grande de papel", "Un trapo húmedo"],
+      "steps": [
+        "Dibuja tú un tronco marrón en el centro de la hoja.",
+        "Que apoye la mano abierta en la pintura verde.",
+        "Que estampe la mano alrededor del tronco, varias veces, como hojas.",
+        "Limpien la mano con el trapo y añadan con un dedo puntos rojos como frutas."
+      ],
+      "variants": [
+        "Más fácil: pinta tú su mano con la brocha y estampen juntos.",
+        "Más difícil: que elija los colores según la estación: verdes en primavera, naranjas en otoño."
+      ],
+      "safety": "Usa solo pintura lavable para niños, ten el trapo a mano y no le dejes solo con la pintura para que no se la lleve a la boca.",
+      "tags": ["pintar", "manos", "colores", "papel", "naturaleza", "en la mesa"]
+    },
+    "art-paper-plate-mask": {
+      "title": "Máscara de plato",
+      "goal": "Inventar un personaje, decorarlo y jugar a ser otro.",
+      "materials": ["Un plato de cartón", "Crayones o marcadores lavables", "Un tubo de cartón", "Cinta adhesiva ancha"],
+      "steps": [
+        "Que elija qué animal o personaje será la máscara.",
+        "Recorta tú dos agujeros grandes para los ojos.",
+        "Que dibuje y coloree la cara del personaje.",
+        "Pega tú el tubo de cartón abajo como mango y que la sostenga frente a la cara.",
+        "Jueguen a que el personaje hable y se mueva como él."
+      ],
+      "variants": [
+        "Más fácil: dibuja tú la cara y que la coloree a su gusto.",
+        "Más difícil: hagan dos máscaras y preparen una pequeña obra de teatro."
+      ],
+      "safety": "Recorta tú los ojos con las tijeras, fuera de su alcance, y usa un mango para sostenerla: nada de gomas ni cordones al cuello.",
+      "tags": ["platos", "tubos de cartón", "animales", "teatro", "manualidades", "imaginación", "con hermanos"]
+    },
+    "art-portrait-of-you": {
+      "title": "Te dibujo a ti",
+      "goal": "Observar una cara con atención y dibujar sus partes en su sitio.",
+      "materials": ["Una hoja de papel", "Crayones o marcadores lavables"],
+      "steps": [
+        "Siéntense frente a frente en la mesa.",
+        "Que te mire y te diga qué forma tiene tu cara: redonda, larga.",
+        "Que dibuje primero el contorno y luego los ojos, la nariz y la boca.",
+        "Pregúntale de qué color es tu pelo y tus ojos, y que los añada.",
+        "Después cambien: tú le dibujas a él y comparen los dos retratos."
+      ],
+      "variants": [
+        "Más fácil: dibuja tú un círculo grande y que le ponga los ojos, la nariz y la boca.",
+        "Más difícil: que dibuje a toda la familia y diga algo que le gusta de cada uno."
+      ],
+      "safety": "Usa marcadores lavables y recuérdale que se pinta en el papel, nunca en la cara.",
+      "tags": ["dibujar", "familia", "papel", "colores", "sin hacer ruido", "en la mesa", "tranquilo"]
+    },
+    "art-tube-binoculars": {
+      "title": "Prismáticos de cartón",
+      "goal": "Construir un juguete sencillo y usarlo para fijarse en lo que hay alrededor.",
+      "materials": ["2 tubos de cartón del papel del baño", "Cinta adhesiva", "Crayones o marcadores lavables"],
+      "steps": [
+        "Que decore los dos tubos con rayas, puntos o colores.",
+        "Une tú los tubos con cinta, uno al lado del otro.",
+        "Miren juntos por los prismáticos y nombren lo que ven.",
+        "Salgan al balcón o la ventana y busquen un pájaro, un árbol o algo rojo."
+      ],
+      "variants": [
+        "Más fácil: usen un solo tubo como catalejo.",
+        "Más difícil: dile una cosa de la habitación y que la encuentre mirando solo por los prismáticos."
+      ],
+      "safety": "Sin cordón para colgarlos del cuello; que mire por ellos de pie y quieto, sin caminar, y nunca hacia el sol.",
+      "tags": ["tubos de cartón", "cinta", "colores", "atención", "en el patio", "manualidades"]
+    },
+    "art-draw-to-music": {
+      "title": "Dibujar la música",
+      "goal": "Convertir lo que se oye en trazos: rápidos, lentos, suaves o fuertes.",
+      "materials": ["Una hoja grande de papel", "2 o 3 crayones gruesos", "Tu voz para cantar o tararear"],
+      "steps": [
+        "Pega la hoja a la mesa con un poco de cinta para que no se mueva.",
+        "Tararea una canción lenta y que mueva el crayón despacio, siguiéndola.",
+        "Cambia a una canción rápida y que dibuje rápido, con rayas y saltos.",
+        "Al terminar, miren el papel y busquen las partes lentas y las rápidas."
+      ],
+      "variants": [
+        "Más fácil: guía tú su mano las primeras veces, despacio y rápido.",
+        "Más difícil: que cambie de color cada vez que cambie la canción."
+      ],
+      "safety": "Usa crayones gruesos que no se partan en trozos pequeños y recógelos al terminar.",
+      "tags": ["música", "canciones", "crayones", "papel", "en la mesa", "antes de dormir"]
+    },
+    "art-patio-chalk": {
+      "title": "Tizas en el patio",
+      "goal": "Dibujar en grande al aire libre y crear un escenario para jugar.",
+      "materials": ["Tizas gruesas de colores (gises)", "El suelo del patio, la terraza o el balcón", "Un coche de juguete grande"],
+      "steps": [
+        "Dibujen juntos una carretera larga con curvas en el suelo.",
+        "Que añada casas, árboles o un lago a los lados.",
+        "Que lleve el coche por la carretera que acaban de dibujar.",
+        "Al terminar, que borre una parte con un trapo húmedo y dibuje algo nuevo."
+      ],
+      "variants": [
+        "Más fácil: que dibuje libremente rayas y círculos grandes.",
+        "Más difícil: dibuja tú la silueta de su cuerpo tumbado en el suelo y que le dibuje la cara y la ropa."
+      ],
+      "safety": "Usa tizas gruesas, quédate a su lado para que no se lleve los trozos a la boca y dibujen lejos de escalones y bordes del balcón.",
+      "tags": ["tizas", "coches", "carretera", "colores", "en el patio", "por la mañana", "con hermanos"]
+    },
+    "art-paper-chain": {
+      "title": "Cadena de papel",
+      "goal": "Seguir un patrón de colores y unir piezas con las manos.",
+      "materials": ["Tiras de papel de colores cortadas por el adulto, de un dedo de ancho", "Cinta adhesiva o pegamento en barra para niños"],
+      "steps": [
+        "Corta tú tiras de papel de dos o tres colores, largas y anchas.",
+        "Enséñale a cerrar una tira en forma de anillo y pégala con cinta.",
+        "Que pase la siguiente tira por dentro del anillo y la cierre.",
+        "Sigan un patrón de colores: rojo, azul, rojo, azul.",
+        "Cuelguen la cadena en su habitación, a una altura que no alcance."
+      ],
+      "variants": [
+        "Más fácil: que elija el color que quiera en cada anillo, sin patrón.",
+        "Más difícil: que invente un patrón de tres colores y lo siga sin ayuda."
+      ],
+      "safety": "Sin tijeras para el niño: las tiras las cortas tú, y la cadena se cuelga lejos de la cama y fuera de su alcance.",
+      "tags": ["papel", "colores", "cinta", "manualidades", "contar", "para un día de lluvia", "en la mesa"]
     },
     "language-spoon-story": {
       "title": "Cuento con cucharas",
@@ -340,6 +1232,213 @@
       "safety": "Usa solo ollas frías y recipientes de plástico, nunca vidrio, y no metas nada pequeño dentro para hacer sonajeros.",
       "tags": ["música", "sonidos", "cocina", "ollas", "animales", "con hermanos"]
     },
+    "language-towel-body-parts": {
+      "title": "Secar y nombrar",
+      "goal": "Aprender los nombres de las partes del cuerpo mientras lo secas después del baño.",
+      "materials": ["Una toalla grande y suave"],
+      "steps": [
+        "Al salir del baño, envuélvele en la toalla y siéntense en un lugar cálido.",
+        "Seca una parte del cuerpo despacio y nómbrala: «ahora, los pies».",
+        "Pregúntale: «¿Qué secamos ahora?» y que te señale una parte.",
+        "Terminen con un abrazo dentro de la toalla."
+      ],
+      "variants": [
+        "Más fácil: nombra solo cuatro partes grandes: manos, pies, panza y cabeza.",
+        "Más difícil: añadan partes más pequeñas como codos, rodillas, tobillos y orejas."
+      ],
+      "safety": "Sécale sentado en el suelo o sobre una alfombra antideslizante, nunca de pie en la bañera ni sobre una superficie mojada.",
+      "tags": ["toallas", "cuerpo", "palabras", "en el baño", "después del baño", "tranquilo"]
+    },
+    "language-tube-phone": {
+      "title": "Teléfono de cartón",
+      "goal": "Practicar turnos para hablar y escuchar en una conversación de juego.",
+      "materials": ["Un tubo de cartón del papel de cocina o dos del papel higiénico"],
+      "steps": [
+        "Pon un extremo del tubo en tu boca y el otro cerca de su oreja, sin tocarla.",
+        "Saluda bajito: «Hola, ¿quién habla?» y espera su respuesta.",
+        "Cambien de lugar: ahora habla y tú escuchas.",
+        "Hagan preguntas sencillas: qué comió, con qué juega, cómo está su peluche."
+      ],
+      "variants": [
+        "Más fácil: solo saluden y despídanse por turnos: «hola», «adiós».",
+        "Más difícil: llamen a un personaje inventado, como el señor Oso, y que conteste por él."
+      ],
+      "safety": "Habla siempre bajito por el tubo y no lo pegues a su oído: déjalo a unos dedos de distancia.",
+      "tags": ["tubos de cartón", "conversación", "palabras", "sin hacer ruido", "rápido", "peluches"]
+    },
+    "language-window-words": {
+      "title": "¿Qué ves por la ventana?",
+      "goal": "Describir lo que ve con palabras nuevas: el tiempo, los colores y lo que se mueve.",
+      "materials": ["Una ventana cerrada con algo de vista", "Un cojín para sentarse juntos"],
+      "steps": [
+        "Por la mañana, miren juntos por la ventana.",
+        "Pregúntale: «¿Hace sol o está nublado? ¿Llueve?».",
+        "Busquen cosas que se muevan: un pájaro, un coche, las hojas.",
+        "Nombra cada cosa con una palabra más: «un coche rojo», «un pájaro pequeño»."
+      ],
+      "variants": [
+        "Más fácil: señala tú una cosa y que la nombre.",
+        "Más difícil: que te cuente lo que ve como si fuera un cuento: «Había una vez un perro que…»."
+      ],
+      "safety": "Mantén la ventana cerrada y sostenle en brazos si no llega; nunca le subas a sillas ni muebles junto a la ventana.",
+      "tags": ["ventana", "tiempo", "colores", "coches", "por la mañana", "palabras", "tranquilo"]
+    },
+    "language-whisper-secrets": {
+      "title": "Secretos al oído",
+      "goal": "Escuchar con atención y repetir palabras en voz baja, controlando el volumen.",
+      "materials": ["Un cojín para sentarse juntos en un rincón tranquilo"],
+      "steps": [
+        "Siéntense muy cerca, cada uno en su cojín o los dos en el mismo.",
+        "Dile al oído una palabra, bajito: «gato».",
+        "Que te la repita también al oído, muy bajito.",
+        "Pasen a dos palabras juntas, «gato dormido», y luego que te cuente un secreto a ti."
+      ],
+      "variants": [
+        "Más fácil: usen palabras que conozca mucho, como mamá, agua o pan.",
+        "Más difícil: pásense una frase corta entre tres personas y comparen cómo llega al final."
+      ],
+      "safety": "Habla al oído con voz suave, sin soplar ni gritar, y no acerques ningún objeto a su oreja.",
+      "tags": ["sin hacer ruido", "palabras", "escuchar", "cojines", "antes de dormir", "con hermanos"]
+    },
+    "language-opposites-cushions": {
+      "title": "Arriba y abajo, grande y pequeño",
+      "goal": "Entender palabras contrarias moviendo el cuerpo con cojines.",
+      "materials": ["2 o 3 cojines o almohadas"],
+      "steps": [
+        "Pon los cojines en el suelo, lejos de muebles y esquinas.",
+        "Di «arriba» y levanten un cojín por encima de la cabeza; di «abajo» y déjenlo en el suelo.",
+        "Sigan con otros contrarios: «grande» estirándose, «pequeño» hechos una bolita.",
+        "Prueben «rápido» y «despacio» caminando alrededor de los cojines."
+      ],
+      "variants": [
+        "Más fácil: usen solo un par, arriba y abajo, varias veces.",
+        "Más difícil: di una palabra y que haga lo contrario: si dices «arriba», va abajo."
+      ],
+      "safety": "Jueguen en el suelo, sobre una alfombra y lejos de esquinas, con cojines blandos y sin cremalleras sueltas.",
+      "tags": ["cojines", "almohadas", "contrarios", "palabras", "moverse", "para un día de lluvia"]
+    },
+    "language-day-recap": {
+      "title": "¿Qué hicimos hoy?",
+      "goal": "Recordar el día y contarlo en orden con palabras como primero, después y al final.",
+      "materials": ["Su almohada y su peluche favorito"],
+      "steps": [
+        "Ya en la cama, recuéstate a su lado y baja la voz.",
+        "Pregúntale: «¿Qué fue lo primero que hicimos hoy?».",
+        "Sigue con «¿Y después?» y ayúdale con pistas si se queda en blanco.",
+        "Terminen con lo último del día: «y al final, nos fuimos a dormir»."
+      ],
+      "variants": [
+        "Más fácil: pregunta solo por una cosa: «¿Qué te gustó más hoy?».",
+        "Más difícil: que le cuente el día a su peluche, en orden, y tú solo escuchas."
+      ],
+      "safety": "Deja la almohada y el peluche junto a su cabeza, nunca sobre la cara, y quita de la cama los cojines que sobren.",
+      "tags": ["antes de dormir", "almohadas", "peluches", "recuerdos", "palabras", "tranquilo"]
+    },
+    "language-question-cube": {
+      "title": "El cubo que pregunta",
+      "goal": "Responder preguntas sencillas y hablar de su mundo con ayuda de dibujos.",
+      "materials": ["Una caja de cartón pequeña con forma de cubo", "Papel, cinta adhesiva y un marcador"],
+      "steps": [
+        "Forra tú la caja con papel y cinta, y dibuja en cada cara algo cercano: un gato, la casa, el sol, la comida, la familia, un juguete.",
+        "Que lance el cubo al suelo con suavidad.",
+        "Miren la cara de arriba y pregúntale: «¿Qué sabes de esto? ¿Te gusta?».",
+        "Escucha su respuesta, añade una frase tuya y que vuelva a lanzar."
+      ],
+      "variants": [
+        "Más fácil: solo nombren el dibujo que sale.",
+        "Más difícil: que invente una frase que una dos caras seguidas: «el gato come en casa»."
+      ],
+      "safety": "Cierra bien la caja con cinta para que no se abra y que la lance sobre la alfombra, lejos de caras y ventanas.",
+      "tags": ["cajas", "cartón", "cinta", "dibujos", "preguntas", "palabras", "para un día de lluvia"]
+    },
+    "language-rhyme-pot": {
+      "title": "La olla de las rimas",
+      "goal": "Escuchar cómo terminan las palabras y descubrir cuáles riman.",
+      "materials": ["Una olla fría y vacía", "Una cuchara de madera"],
+      "steps": [
+        "Explícale que cuando dos palabras suenan igual al final, riman: «gato, pato».",
+        "Di dos palabras despacio: «luna, cuna».",
+        "Si riman, que dé un golpecito suave en la olla con la cuchara; si no, que se quede quieto.",
+        "Alterna parejas que riman y que no: «mesa, fresa», «sol, casa»."
+      ],
+      "variants": [
+        "Más fácil: di siempre la misma primera palabra y cambia solo la segunda: «gato, pato», «gato, zapato», «gato, mesa».",
+        "Más difícil: di una palabra y que busque otra que rime con ella."
+      ],
+      "safety": "Usa una olla fría y vacía, lejos de la estufa encendida, y enséñale a dar golpecitos suaves.",
+      "tags": ["rimas", "palabras", "ollas", "cucharas", "música", "cocina", "en la cocina"]
+    },
+    "language-pretend-shop": {
+      "title": "La tiendita de la cocina",
+      "goal": "Practicar saludos, pedir «por favor» y nombrar alimentos jugando a la tienda.",
+      "materials": ["Cajas y envases vacíos y limpios (de cereal, de galletas, recipientes con tapa)", "Una cesta o una caja para la compra", "Hojas de papel grandes como dinero de juego"],
+      "steps": [
+        "Pon los envases sobre una mesa baja o en el suelo, como si fuera una tienda.",
+        "Sé tú el cliente primero: «Buenos días, ¿me da una caja de cereal, por favor?».",
+        "Que busque el envase, lo ponga en la cesta y te cobre con una hoja de papel.",
+        "Cambien los papeles: ahora compra y tú atiendes.",
+        "Al terminar, guarden juntos los envases en su caja."
+      ],
+      "variants": [
+        "Más fácil: que solo te dé lo que pides y diga «aquí tiene».",
+        "Más difícil: que pida dos o tres cosas de memoria y cuente cuántas lleva en la cesta."
+      ],
+      "safety": "Usa solo envases grandes de cartón o de plástico, vacíos y limpios, sin latas, vidrio, tapas pequeñas ni monedas.",
+      "tags": ["cajas", "recipientes", "cocina", "tienda", "palabras", "juego simbólico", "con hermanos", "para un día de lluvia"]
+    },
+    "language-describe-drawing": {
+      "title": "Dibuja lo que te digo",
+      "goal": "Explicar con palabras lo que quiere ver dibujado y escuchar instrucciones.",
+      "materials": ["Hojas de papel grandes", "Crayones gruesos o marcadores lavables"],
+      "steps": [
+        "Pídele que te diga qué dibujar: «Dibuja una casa».",
+        "Dibuja solo lo que dice y pregunta por los detalles: «¿Tiene ventanas? ¿De qué color es la puerta?».",
+        "Cambien: ahora tú le pides algo sencillo, como un sol con cara, y lo dibuja.",
+        "Al final, que te cuente qué pasa en los dos dibujos."
+      ],
+      "variants": [
+        "Más fácil: dibujen a la vez la misma cosa, cada uno en su hoja, mientras la nombran.",
+        "Más difícil: que te dé las instrucciones de espaldas, sin ver tu dibujo, y luego comparen."
+      ],
+      "safety": "Usa crayones gruesos o marcadores lavables y guarda tú las tapas al terminar, porque son pequeñas.",
+      "tags": ["papel", "marcadores", "dibujar", "palabras", "colores", "en la mesa", "sin hacer ruido"]
+    },
+    "language-story-box": {
+      "title": "La caja de los cuentos",
+      "goal": "Inventar un cuento con principio, medio y final usando objetos de la casa.",
+      "materials": ["Una caja de cartón", "4 objetos grandes y variados (un zapato, una cuchara de madera, un peluche, una toalla pequeña)"],
+      "steps": [
+        "Mete los objetos en la caja sin que los vea.",
+        "Que saque el primero y empiece el cuento con él: «Había una vez un zapato…».",
+        "Saca tú el siguiente y añade una frase que siga la historia.",
+        "Sigan por turnos hasta vaciar la caja.",
+        "Pregúntale cómo termina el cuento y cuéntenlo juntos otra vez desde el principio."
+      ],
+      "variants": [
+        "Más fácil: saquen todos los objetos a la vez y cuenta tú el cuento mientras los señala.",
+        "Más difícil: que cuente el cuento entero sin ayuda y le ponga un título."
+      ],
+      "safety": "Elige objetos grandes, sin piezas sueltas ni filo, y una caja sin grapas.",
+      "tags": ["cajas", "cuentos", "imaginación", "zapatos", "peluches", "para un día de lluvia", "con hermanos"]
+    },
+    "language-sheet-theatre": {
+      "title": "Teatro detrás de la sábana",
+      "goal": "Contar un cuento en voz alta ante su público, con una voz distinta para cada personaje.",
+      "materials": ["Una sábana vieja", "Dos sillas firmes", "2 o 3 peluches o muñecos como personajes"],
+      "steps": [
+        "Cuelga la sábana entre las dos sillas, a la altura de su pecho cuando está de rodillas.",
+        "Elijan juntos los personajes y una historia sencilla: un oso que busca a su amigo.",
+        "Que se esconda detrás de la sábana y mueva los peluches por encima mientras cuenta.",
+        "Ayúdale con preguntas desde el público: «¿Y ahora adónde va el oso?».",
+        "Al terminar, cambien: haces tú la función y ahora mira."
+      ],
+      "variants": [
+        "Más fácil: hagan la función juntos detrás de la sábana, con otro peluche como público.",
+        "Más difícil: que prepare la historia con un principio, un problema y un final, y haga una voz distinta para cada personaje."
+      ],
+      "safety": "Sujeta bien la sábana a sillas firmes que no se vuelquen y no dejes que se la enrolle alrededor del cuello.",
+      "tags": ["sábana", "peluches", "teatro", "cuentos", "sillas", "para un día de lluvia", "con hermanos"]
+    },
     "routine-toy-home": {
       "title": "Cada juguete a su casa",
       "goal": "Aprender a recoger y a que cada cosa tiene su sitio, como en el juego «A su sitio».",
@@ -407,8 +1506,213 @@
       ],
       "safety": "Usa zapatos sin cordones largos y quita de en medio los que tengan tacón o hebillas.",
       "tags": ["zapatos", "parejas", "tamaños", "ordenar", "rápido", "con hermanos"]
+    },
+    "routine-hand-washing": {
+      "title": "Manos limpias con canción",
+      "goal": "Aprender los pasos para lavarse las manos antes de comer.",
+      "materials": ["Un lavabo con un banquito firme y antideslizante", "Jabón suave", "Una toalla pequeña"],
+      "steps": [
+        "Antes de comer, ayúdale a subir al banquito y abre tú el grifo con agua tibia.",
+        "Mójense las manos y pon un poco de jabón en las suyas.",
+        "Froten juntos palmas, dorsos y entre los dedos mientras cantan una canción corta.",
+        "Enjuaguen, cierra el grifo y que se seque con su toalla."
+      ],
+      "variants": [
+        "Más fácil: que solo frote las palmas mientras tú cantas.",
+        "Más difícil: que te diga los pasos en orden antes de empezar y abra y cierre el grifo con tu ayuda."
+      ],
+      "safety": "Comprueba tú la temperatura del agua, quédate a su lado mientras está en el banquito y guarda el jabón fuera de su alcance.",
+      "tags": ["agua", "toallas", "canciones", "en el baño", "antes de comer", "rápido"]
+    },
+    "routine-tooth-brushing": {
+      "title": "Dientes limpios, paso a paso",
+      "goal": "Hacer del cepillado una rutina tranquila antes de dormir, con un orden que se repite cada noche.",
+      "materials": ["Su cepillo de dientes", "Pasta de dientes infantil", "Un espejo"],
+      "steps": [
+        "Antes de dormir, pónganse frente al espejo, cada uno con su cepillo.",
+        "Pon tú una cantidad muy pequeña de pasta en su cepillo.",
+        "Cepillen juntos por orden: los de arriba, los de abajo, por delante y por dentro, contando hasta cinco en cada parte.",
+        "Repasa tú al final y que escupa la pasta."
+      ],
+      "variants": [
+        "Más fácil: que te imite solo con los dientes de delante y tú cepillas el resto.",
+        "Más difícil: que diga en voz alta qué parte toca ahora y cuente hasta diez en cada una."
+      ],
+      "safety": "Usa solo una cantidad de pasta del tamaño de un grano de arroz, guarda el tubo fuera de su alcance y no le dejes caminar con el cepillo en la boca.",
+      "tags": ["cepillo", "espejo", "contar", "en el baño", "antes de dormir", "rápido"]
+    },
+    "routine-sock-dusting": {
+      "title": "El calcetín quitapolvo",
+      "goal": "Ayudar en casa y fortalecer las manos quitando el polvo de muebles bajos con un calcetín.",
+      "materials": ["Un calcetín viejo y limpio para cada uno"],
+      "steps": [
+        "Pónganse un calcetín en la mano, como si fuera un títere.",
+        "Elige un mueble bajo y firme, como una mesa o un estante a su altura.",
+        "Muéstrale cómo pasar la mano de un lado a otro para quitar el polvo.",
+        "Miren juntos el calcetín: «Mira cuánto polvo recogimos».",
+        "Al terminar, lleven los calcetines al cesto de la ropa sucia."
+      ],
+      "variants": [
+        "Más fácil: que limpie solo una silla o el borde de la mesa.",
+        "Más difícil: que limpie las patas de las sillas y diga qué mueble toca después."
+      ],
+      "safety": "Usa el calcetín solo y seco, sin aerosoles ni productos de limpieza, y limpien únicamente muebles bajos y firmes.",
+      "tags": ["calcetines", "limpiar", "ayudar", "muebles", "para un día de lluvia", "en casa"]
+    },
+    "routine-bed-making": {
+      "title": "Hacemos la cama",
+      "goal": "Ayudar a hacer la cama por la mañana y empezar el día con orden.",
+      "materials": ["Su cama con la sábana o el edredón", "Su almohada y sus peluches"],
+      "steps": [
+        "Por la mañana, pónganse cada uno a un lado de la cama.",
+        "Tomen juntos el borde del edredón y estírenlo hacia arriba a la vez.",
+        "Que ponga la almohada en su sitio, arriba.",
+        "Para terminar, que siente a sus peluches sobre la almohada."
+      ],
+      "variants": [
+        "Más fácil: que solo coloque los peluches.",
+        "Más difícil: que estire las arrugas con las manos y doble su pijama para dejarlo bajo la almohada."
+      ],
+      "safety": "Hagan la cama de pie en el suelo, sin subirse ni saltar sobre ella, y con un edredón ligero.",
+      "tags": ["cama", "almohadas", "sábanas", "peluches", "ayudar", "por la mañana"]
+    },
+    "routine-bath-tidy": {
+      "title": "Recoger después del baño",
+      "goal": "Terminar el baño con un pequeño orden de siempre y cuidar sus propias cosas.",
+      "materials": ["Los juguetes del baño", "Una cesta o un cubo con agujeros", "Su toalla", "El cesto de la ropa sucia"],
+      "steps": [
+        "Al terminar el baño, ya seco y vestido, vuelvan juntos a mirar el baño.",
+        "Que saque los juguetes del agua uno a uno y los ponga en la cesta para que se sequen.",
+        "Cuelga la toalla en un gancho bajo y que la estire con las manos.",
+        "Que lleve su ropa sucia al cesto y diga en voz alta qué guarda: «calcetín, camiseta»."
+      ],
+      "variants": [
+        "Más fácil: que solo meta los juguetes en la cesta y tú haces lo demás.",
+        "Más difícil: que cuente los juguetes al guardarlos y compruebe al día siguiente que están todos."
+      ],
+      "safety": "Vacía tú la bañera antes de empezar y seca el suelo para que no resbale.",
+      "tags": ["en el baño", "juguetes", "toalla", "ropa", "ordenar", "antes de dormir"]
+    },
+    "routine-plant-watering": {
+      "title": "Regar las plantas",
+      "goal": "Cuidar algo vivo cada día y aprender que las plantas necesitan agua.",
+      "materials": ["Una taza de plástico pequeña", "Plantas de la casa o del balcón que no sean tóxicas"],
+      "steps": [
+        "Por la mañana, llena tú la taza con un poco de agua.",
+        "Toquen juntos la tierra: si está seca, la planta tiene sed.",
+        "Que vierta el agua despacio, junto al tallo.",
+        "Vuelve a llenar la taza para la siguiente planta y díganle buenos días a cada una."
+      ],
+      "variants": [
+        "Más fácil: rieguen juntos una sola planta, con tu mano sobre la suya.",
+        "Más difícil: que cuente las plantas y recuerde cuáles ya regó."
+      ],
+      "safety": "Usa poca agua y quédate a su lado; en el balcón, mantenle lejos de la baranda y no le dejes llevarse tierra ni hojas a la boca.",
+      "tags": ["plantas", "agua", "tazas", "cuidar", "en el balcón", "por la mañana"]
+    },
+    "routine-morning-dressing": {
+      "title": "Me visto en orden",
+      "goal": "Aprender el orden para vestirse y necesitar cada vez un poco menos de ayuda.",
+      "materials": ["Su ropa del día: ropa interior, camiseta, pantalón y calcetines"],
+      "steps": [
+        "Por la mañana, extiende la ropa en el suelo con forma de muñeco: la camiseta arriba, el pantalón abajo y los calcetines al final.",
+        "Que se siente en el suelo para vestirse.",
+        "Vayan prenda por prenda, en el orden en que se pone, y nombra cada una.",
+        "Ayúdale solo donde lo necesite y al final mírense juntos en el espejo."
+      ],
+      "variants": [
+        "Más fácil: que se ponga solo los calcetines y la camiseta, y tú el resto.",
+        "Más difícil: que elija la ropa la noche antes y la deje preparada con forma de muñeco."
+      ],
+      "safety": "Que se vista sentado en el suelo para no caerse, y evita la ropa con cordones largos o cintas en el cuello.",
+      "tags": ["ropa", "calcetines", "vestirse", "orden", "autonomía", "por la mañana"]
+    },
+    "routine-fruit-washing": {
+      "title": "Lavar papas y manzanas",
+      "goal": "Participar en la cocina lavando fruta y verdura grande con un poco de agua.",
+      "materials": ["Un recipiente de plástico grande con un poco de agua", "Manzanas y papas enteras", "Un paño de cocina"],
+      "steps": [
+        "Pon el recipiente en una mesa baja o en el suelo, sobre un paño, con un poco de agua.",
+        "Muéstrale cómo frotar cada manzana y cada papa con las manos.",
+        "Que las saque y las deje sobre el paño para que se sequen.",
+        "Cuenten juntos cuántas lavaron y guárdenlas en su sitio."
+      ],
+      "variants": [
+        "Más fácil: que lave solo las manzanas y tú las papas.",
+        "Más difícil: que las separe en dos montones, frutas y verduras, y cuente cada uno."
+      ],
+      "safety": "Usa poca agua y quédate a su lado, lejos de la estufa encendida y de los cuchillos, y no le dejes morder las papas crudas.",
+      "tags": ["agua", "fruta", "recipientes", "ayudar", "contar", "cocina", "en la cocina"]
+    },
+    "routine-drawn-list": {
+      "title": "La lista de la compra dibujada",
+      "goal": "Fijarse en lo que falta en casa y recordarlo con dibujos, sin saber leer.",
+      "materials": ["Una hoja grande de papel", "Crayones gruesos o marcadores lavables", "El frutero y la despensa de la cocina"],
+      "steps": [
+        "Miren juntos el frutero y la despensa y pregúntale: «¿Qué se nos está acabando?».",
+        "Que dibuje cada cosa que falta, una debajo de otra, grande y sencilla.",
+        "Escribe tú al lado de cada dibujo su nombre.",
+        "Cuando llegue la compra, que busque cada cosa y tache su dibujo con una raya."
+      ],
+      "variants": [
+        "Más fácil: dibuja tú las cosas y que las coloree y las tache al llegar la compra.",
+        "Más difícil: que dibuje también cuántas hacen falta, por ejemplo tres manzanas."
+      ],
+      "safety": "Deja que tache los dibujos en la mesa, lejos de las bolsas, el vidrio y las latas de la compra.",
+      "tags": ["papel", "crayones", "dibujar", "cocina", "fruta", "ayudar", "para un día de lluvia"]
+    },
+    "routine-picture-schedule": {
+      "title": "Mi día en dibujos",
+      "goal": "Entender el orden de su día y saber qué viene después con un horario dibujado.",
+      "materials": ["Una tira larga de papel o 5 hojas", "Marcadores o crayones gruesos", "Cinta de pintor"],
+      "steps": [
+        "Hablen de lo que hace cada día: despertarse, desayunar, jugar, bañarse y dormir.",
+        "Dibuja tú cada momento con un dibujo sencillo y que lo coloree.",
+        "Peguen los dibujos en orden en la pared, a la altura de sus ojos.",
+        "Durante el día, miren juntos el horario y que señale qué toca ahora."
+      ],
+      "variants": [
+        "Más fácil: hagan solo tres dibujos: mañana, tarde y noche.",
+        "Más difícil: que haga los dibujos y los ponga en orden sin ayuda."
+      ],
+      "safety": "Pega tú la cinta en la pared y guarda las tapas de los marcadores, porque son pequeñas.",
+      "tags": ["papel", "cinta", "marcadores", "dibujar", "rutina", "por la mañana", "para un día de lluvia"]
+    },
+    "routine-backpack-ready": {
+      "title": "La mochila de mañana",
+      "goal": "Pensar en el día siguiente y preparar sus cosas por su cuenta.",
+      "materials": ["Su mochila", "Lo que necesita mañana: una muda de ropa, un pañuelo de tela, su botella de agua, un libro"],
+      "steps": [
+        "Antes de dormir, pregúntale: «¿Qué haremos mañana? ¿Qué necesitas llevar?».",
+        "Hagan juntos una lista en voz alta y cuéntenla con los dedos.",
+        "Que busque cada cosa por la casa y la meta en la mochila.",
+        "Repasen juntos la lista y dejen la mochila junto a la puerta."
+      ],
+      "variants": [
+        "Más fácil: deja tú las cosas sobre la cama y que solo las meta.",
+        "Más difícil: dibujen la lista en un papel y que tache cada cosa a medida que la guarda."
+      ],
+      "safety": "Que la mochila pese poco y no le dejes colgarse las asas ni los cordones alrededor del cuello.",
+      "tags": ["mochila", "ropa", "preparar", "contar", "autonomía", "antes de dormir"]
+    },
+    "routine-recycling-sort": {
+      "title": "Separar para reciclar",
+      "goal": "Clasificar materiales y aprender a cuidar el planeta con lo que se tira en casa.",
+      "materials": ["2 o 3 cajas de cartón grandes", "Residuos limpios: papel, cajas de cartón y botellas de plástico vacías y sin tapa"],
+      "steps": [
+        "Pon un ejemplo en cada caja: una hoja de papel, una caja de cartón, una botella.",
+        "Junta en el suelo los demás residuos limpios.",
+        "Que tome cada uno, diga de qué material es y lo lleve a su caja.",
+        "Al final, que aplaste con las manos las cajas de cartón y lleven juntos todo al contenedor."
+      ],
+      "variants": [
+        "Más fácil: separen solo dos cosas: papel y plástico.",
+        "Más difícil: que te explique por qué cada cosa va en su caja y busque más por la casa."
+      ],
+      "safety": "Revisa tú antes los residuos: nada de vidrio, latas con filo, tapas pequeñas ni bolsas de plástico, y todo bien enjuagado.",
+      "tags": ["cajas", "cartón", "papel", "reciclar", "ordenar", "en la cocina"]
     }
   },
-  "searchHints": ["calcetines", "cajas", "cinta", "animales", "coches", "música", "para un día de lluvia", "antes de dormir", "sin hacer ruido"],
+  "searchHints": ["calcetines", "cajas", "cinta", "papel", "animales", "coches", "música", "en la cocina", "por la mañana", "para un día de lluvia", "antes de dormir", "sin hacer ruido"],
   "noResults": "No encontramos ideas con esa palabra. Prueba con otra o toca una de estas sugerencias."
 }

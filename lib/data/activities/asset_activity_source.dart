@@ -35,6 +35,11 @@ class AssetActivitySource implements IActivitySource {
     return _cache[languageCode] = ActivityLibrary.fromJson(catalog, texts, fallback: fallback);
   }
 
-  Future<Map<String, dynamic>> _json(String name) async =>
-      jsonDecode(await _bundle.loadString('$folder/$name.json', cache: false)) as Map<String, dynamic>;
+  /// Lee los bytes y los decodifica aquí: `loadString` pasa a otro isolate los
+  /// archivos de más de 50 KB, y cada idioma ya los supera. Decodificar 150 KB
+  /// tarda alrededor de un milisegundo, menos que lanzar el isolate.
+  Future<Map<String, dynamic>> _json(String name) async {
+    final ByteData data = await _bundle.load('$folder/$name.json');
+    return jsonDecode(utf8.decode(Uint8List.sublistView(data))) as Map<String, dynamic>;
+  }
 }
