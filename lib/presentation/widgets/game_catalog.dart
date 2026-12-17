@@ -8,6 +8,7 @@ import '../../domain/shadows/shadow_ladder.dart';
 import '../../domain/counting/counting_ladder.dart';
 import '../../domain/opposites/opposite_ladder.dart';
 import '../../domain/sorting/sort_ladder.dart';
+import '../../domain/traffic/traffic_ladder.dart';
 import '../../domain/vehicles/vehicle_ladder.dart';
 import '../../l10n/app_localizations.dart';
 import '../screens/memory_game_screen.dart';
@@ -16,6 +17,7 @@ import '../screens/shadow_game_screen.dart';
 import '../screens/counting_game_screen.dart';
 import '../screens/opposites_game_screen.dart';
 import '../screens/sort_game_screen.dart';
+import '../screens/traffic_game_screen.dart';
 import '../screens/vehicle_game_screen.dart';
 import '../theme/app_palette.dart';
 import 'game_icon.dart';
@@ -141,6 +143,18 @@ abstract final class GameCatalog {
       foreground: AppPalette.deepTeal,
       border: AppPalette.softCoral,
       screen: () => const CountingGameScreen(),
+    ),
+    MenuGame(
+      id: GameId.trafficLight,
+      keyName: 'traffic-light',
+      title: (l10n) => l10n.trafficGameTitle,
+      icon: (key, size) => GameIcon.trafficLight(key: key, size: size),
+      rounds: TrafficLadder.rounds(),
+      // El estilo de los juegos nuevos (HU-056 P8).
+      background: AppPalette.warmCream,
+      foreground: AppPalette.deepTeal,
+      border: AppPalette.softCoral,
+      screen: () => const TrafficGameScreen(),
     ),
   ];
 }

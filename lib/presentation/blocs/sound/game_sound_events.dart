@@ -5,6 +5,7 @@ import '../shadow_game/shadow_game_state.dart';
 import '../counting_game/counting_game_state.dart';
 import '../opposites_game/opposites_game_state.dart';
 import '../sort_game/sort_game_state.dart';
+import '../traffic_game/traffic_game_state.dart';
 import '../vehicle_game/vehicle_game_state.dart';
 
 /// Qué sonido corresponde a un cambio de estado de los juegos (HU-005 R1, R2).
@@ -95,5 +96,19 @@ abstract final class GameSoundEvents {
     }
     if (previous.round != next.round || next.joinCount <= previous.joinCount) return null;
     return next.board?.isComplete(next.play.matched) ?? false ? null : GameSound.match;
+  }
+
+  /// «Semáforo» (HU-056 3.4): tocar al arrancar un coche y la campanita al
+  /// aparcar; completar el tablero o ganar la medalla, como siempre. Un toque
+  /// en rojo no suena (HU-005: nunca ante un error).
+  static GameSound? traffic(TrafficGameState previous, TrafficGameState next) {
+    if (next.phase == TrafficPhase.celebrating && previous.phase != TrafficPhase.celebrating) {
+      return next.medal != null ? GameSound.badge : GameSound.complete;
+    }
+    if (previous.round != next.round || next.phase != TrafficPhase.playing) return null;
+    // El último aparcado ya suena con la celebración.
+    if (next.parked > previous.parked) return next.parked == next.cars ? null : GameSound.match;
+    if (next.departures > previous.departures) return GameSound.flip;
+    return null;
   }
 }

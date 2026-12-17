@@ -5,6 +5,7 @@ import '../../brand/brand_assets.dart';
 import '../../domain/memory/memory_ladder.dart';
 import '../../domain/odd_one_out/odd_one_out.dart';
 import '../../domain/counting/counting_ladder.dart';
+import '../../domain/traffic/traffic_ladder.dart';
 import '../../domain/opposites/opposite_ladder.dart';
 import '../../domain/sorting/sort_ladder.dart';
 import '../../domain/vehicles/vehicle_ladder.dart';
@@ -37,6 +38,7 @@ abstract final class ProgressGames {
         GameId.sorting => SortLadder.rounds,
         GameId.opposites => OppositeLadder.rounds,
         GameId.counting => CountingLadder.rounds,
+        GameId.trafficLight => TrafficLadder.rounds(),
       };
 
   static String iconOf(GameId game) => switch (game) {
@@ -47,6 +49,7 @@ abstract final class ProgressGames {
         GameId.sorting => BrandAssets.sortingIcon,
         GameId.opposites => BrandAssets.oppositesIcon,
         GameId.counting => BrandAssets.countingIcon,
+        GameId.trafficLight => BrandAssets.trafficLightIcon,
       };
 }
 

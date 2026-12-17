@@ -277,5 +277,14 @@
   "premiumNoticeUnavailable": "Google Play に接続できませんでした。あとでもう一度お試しください。",
   "premiumNoticeFailed": "購入が完了しませんでした。もう一度お試しいただけます。",
   "premiumNoticeRestored": "プレミアムを復元しました。",
-  "premiumNoticeNothing": "この Google アカウントにはプレミアムがありません。"
+  "premiumNoticeNothing": "この Google アカウントにはプレミアムがありません。",
+  "trafficGameTitle": "しんごう",
+  "trafficGameInstructions": "しんごうが あおに なったら くるまを タッチしよう。",
+  "trafficLightRed": "あか：まってね",
+  "trafficLightAmber": "きいろ：まってね",
+  "trafficLightGreen": "あお：すすめ",
+  "trafficQueueFirst": "{vehicle}、れつの いちばん まえ",
+  "trafficCarParked": "{vehicle}、ちゅうしゃじょうに ついたよ",
+  "trafficVictoryMessage": "ぜんぶ ちゅうしゃできた！",
+  "trafficTimeUpFewerCars": "じかんぎれ！ くるまを へらして やってみよう。"
 }

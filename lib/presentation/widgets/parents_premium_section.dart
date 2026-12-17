@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../domain/counting/counting_ladder.dart';
+import '../../domain/traffic/traffic_ladder.dart';
 import '../../domain/odd_one_out/odd_one_out.dart';
 import '../../domain/opposites/opposite_ladder.dart';
 import '../../domain/settings/game_difficulty.dart';
@@ -32,13 +33,24 @@ abstract final class ParentsPremiumTexts {
   static List<String> includes(AppLocalizations l10n) {
     GameDifficulty after(GameDifficulty round) => GameDifficulty.values[round.index + 1];
     // Los cuatro juegos nuevos tienen gratis las mismas rondas.
-    assert([VehicleLadder.lastFreeRound, OppositeLadder.lastFreeRound, CountingLadder.lastFreeRound]
+    assert([
+      VehicleLadder.lastFreeRound,
+      OppositeLadder.lastFreeRound,
+      CountingLadder.lastFreeRound,
+      TrafficLadder.lastFreeRound,
+    ]
         .every((round) => round == SortLadder.lastFreeRound));
     return [
       l10n.premiumIncludesRounds(
         RoundStyle.roundName(l10n, after(SortLadder.lastFreeRound)),
         RoundStyle.roundName(l10n, GameDifficulty.values.last),
-        [l10n.vehiclesGameTitle, l10n.sortingGameTitle, l10n.oppositesGameTitle, l10n.countingGameTitle].join(', '),
+        [
+          l10n.vehiclesGameTitle,
+          l10n.sortingGameTitle,
+          l10n.oppositesGameTitle,
+          l10n.countingGameTitle,
+          l10n.trafficGameTitle,
+        ].join(', '),
       ),
       l10n.premiumIncludesLevel(l10n.shadowsGameTitle),
       l10n.premiumIncludesFromRound(l10n.oddOneOutTitle, RoundStyle.roundName(l10n, after(OddOneOut.lastFreeRound))),

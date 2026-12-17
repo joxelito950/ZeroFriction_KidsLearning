@@ -1622,5 +1622,53 @@
   "premiumNoticeNothing": "This Google account doesn't have Premium.",
   "@premiumNoticeNothing": {
     "description": "Notice after «Restore purchase» found nothing."
+  },
+  "trafficGameTitle": "Traffic light",
+  "@trafficGameTitle": {
+    "description": "Name of the «Traffic light» game (HU-056) in the menu, without article: tap the cars when the light is green."
+  },
+  "trafficGameInstructions": "Tap the cars when the light turns green.",
+  "@trafficGameInstructions": {
+    "description": "One-line instructions under the title of the «Traffic light» game, for the adult."
+  },
+  "trafficLightRed": "Red: wait",
+  "@trafficLightRed": {
+    "description": "Screen reader: the traffic light has just turned red (HU-056 section 6)."
+  },
+  "trafficLightAmber": "Amber: wait",
+  "@trafficLightAmber": {
+    "description": "Screen reader: the traffic light has just turned amber, which also means wait (HU-056 P3)."
+  },
+  "trafficLightGreen": "Green: go",
+  "@trafficLightGreen": {
+    "description": "Screen reader: the traffic light has just turned green (HU-056 section 6). In Japanese, the green light is «あお»."
+  },
+  "trafficQueueFirst": "{vehicle}, first in line",
+  "@trafficQueueFirst": {
+    "description": "Screen reader label of the line of cars: the first one, which leaves on the next tap in green.",
+    "placeholders": {
+      "vehicle": {
+        "type": "String",
+        "example": "Bus"
+      }
+    }
+  },
+  "trafficCarParked": "{vehicle}, parked",
+  "@trafficCarParked": {
+    "description": "Screen reader: a car has just parked. Avoid gendered participles.",
+    "placeholders": {
+      "vehicle": {
+        "type": "String",
+        "example": "Bus"
+      }
+    }
+  },
+  "trafficVictoryMessage": "All the cars are parked!",
+  "@trafficVictoryMessage": {
+    "description": "Message of the celebration when every car of a «Traffic light» board is parked."
+  },
+  "trafficTimeUpFewerCars": "Time's up! Let's try with fewer cars.",
+  "@trafficTimeUpFewerCars": {
+    "description": "Shown when the time is up in «Traffic light» and the next board has fewer cars."
   }
 }

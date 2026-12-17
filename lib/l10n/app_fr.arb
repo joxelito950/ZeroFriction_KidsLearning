@@ -277,5 +277,14 @@
   "premiumNoticeUnavailable": "Impossible de joindre Google Play. Réessayez plus tard.",
   "premiumNoticeFailed": "L'achat n'a pas abouti. Vous pouvez réessayer.",
   "premiumNoticeRestored": "Premium restauré.",
-  "premiumNoticeNothing": "Ce compte Google n'a pas Premium."
+  "premiumNoticeNothing": "Ce compte Google n'a pas Premium.",
+  "trafficGameTitle": "Feu tricolore",
+  "trafficGameInstructions": "Touchez les voitures quand le feu passe au vert.",
+  "trafficLightRed": "Rouge : on attend",
+  "trafficLightAmber": "Orange : on attend",
+  "trafficLightGreen": "Vert : on peut passer",
+  "trafficQueueFirst": "{vehicle}, en tête de file",
+  "trafficCarParked": "{vehicle}, au parking",
+  "trafficVictoryMessage": "Toutes les voitures sont garées !",
+  "trafficTimeUpFewerCars": "Le temps est écoulé ! Essayons avec moins de voitures."
 }

@@ -184,7 +184,7 @@ void main() {
       '${l10n.menuMemoryTitle}: ${l10n.roundBronze} · ${l10n.shadowsGameTitle}: ${l10n.roundBronze} · '
       '${l10n.oddOneOutTitle}: ${l10n.roundBronze} · ${l10n.vehiclesGameTitle}: ${l10n.roundBronze} · '
       '${l10n.sortingGameTitle}: ${l10n.roundBronze} · ${l10n.oppositesGameTitle}: ${l10n.roundBronze} · '
-      '${l10n.countingGameTitle}: ${l10n.roundBronze}',
+      '${l10n.countingGameTitle}: ${l10n.roundBronze} · ${l10n.trafficGameTitle}: ${l10n.roundBronze}',
     );
   });
 
