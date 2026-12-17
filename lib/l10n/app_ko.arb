@@ -277,5 +277,14 @@
   "premiumNoticeUnavailable": "Google Play에 연결할 수 없어요. 나중에 다시 시도해 주세요.",
   "premiumNoticeFailed": "구매가 완료되지 않았어요. 다시 시도할 수 있어요.",
   "premiumNoticeRestored": "프리미엄을 복원했어요.",
-  "premiumNoticeNothing": "이 Google 계정에는 프리미엄이 없어요."
+  "premiumNoticeNothing": "이 Google 계정에는 프리미엄이 없어요.",
+  "trafficGameTitle": "신호등",
+  "trafficGameInstructions": "신호등이 초록불이 되면 자동차를 눌러요.",
+  "trafficLightRed": "빨간불: 기다려요",
+  "trafficLightAmber": "노란불: 기다려요",
+  "trafficLightGreen": "초록불: 건너요",
+  "trafficQueueFirst": "{vehicle}, 줄 맨 앞",
+  "trafficCarParked": "{vehicle}, 주차했어요",
+  "trafficVictoryMessage": "자동차가 모두 주차했어요!",
+  "trafficTimeUpFewerCars": "시간이 다 됐어요! 자동차를 줄여서 해 봐요."
 }

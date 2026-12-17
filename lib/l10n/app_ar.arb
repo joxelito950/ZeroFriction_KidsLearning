@@ -277,5 +277,14 @@
   "premiumNoticeUnavailable": "تعذّر الاتصال بـ Google Play. حاول مرة أخرى لاحقًا.",
   "premiumNoticeFailed": "لم يكتمل الشراء. يمكنك المحاولة مرة أخرى.",
   "premiumNoticeRestored": "تمت استعادة بريميوم.",
-  "premiumNoticeNothing": "لا يملك حساب Google هذا بريميوم."
+  "premiumNoticeNothing": "لا يملك حساب Google هذا بريميوم.",
+  "trafficGameTitle": "إشارة المرور",
+  "trafficGameInstructions": "المس السيارات عندما تصبح الإشارة خضراء.",
+  "trafficLightRed": "أحمر: انتظر",
+  "trafficLightAmber": "أصفر: انتظر",
+  "trafficLightGreen": "أخضر: يمكنك المرور",
+  "trafficQueueFirst": "{vehicle}، في أول الصف",
+  "trafficCarParked": "{vehicle}، في الموقف",
+  "trafficVictoryMessage": "كل السيارات في الموقف!",
+  "trafficTimeUpFewerCars": "انتهى الوقت! لنجرّب بسيارات أقل."
 }

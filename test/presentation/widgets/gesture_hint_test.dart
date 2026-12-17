@@ -187,4 +187,71 @@ void main() {
       }
     });
   });
+
+  group('waitThenTap (HU-056 3.3)', () {
+    final GlobalKey target = GlobalKey();
+
+    Widget waiting({required Object board, required bool holding, required int token, bool enabled = true}) =>
+        MaterialApp(
+          home: Scaffold(
+            body: GestureHint(
+              boardId: board,
+              target: target,
+              gesture: HintGesture.waitThenTap,
+              holding: holding,
+              playToken: token,
+              enabled: enabled,
+              child: Center(child: SizedBox(key: target, width: 100, height: 100)),
+            ),
+          ),
+        );
+
+    testWidgets('waits still while holding, taps on each token, at most twice per board', (tester) async {
+      await tester.pumpWidget(waiting(board: 1, holding: true, token: 0));
+      await tester.pump();
+      expect(_hand, findsOneWidget, reason: 'waiting in red, with no timer');
+      await tester.pumpWidget(waiting(board: 1, holding: false, token: 1));
+      await tester.pump(const Duration(milliseconds: 1200));
+      expect(find.byKey(const ValueKey<String>('gesture-hint-ripple')), findsOneWidget);
+      await tester.pump(GestureHint.cycle);
+      expect(_hand, findsNothing, reason: 'in green, after the tap, it goes');
+      await tester.pumpWidget(waiting(board: 1, holding: true, token: 1));
+      await tester.pump();
+      expect(_hand, findsOneWidget);
+      await tester.pumpWidget(waiting(board: 1, holding: false, token: 2));
+      await tester.pump(GestureHint.cycle * 2);
+      // Ya tocó dos veces: no espera ni vuelve a tocar en este tablero.
+      await tester.pumpWidget(waiting(board: 1, holding: true, token: 2));
+      await tester.pump();
+      expect(_hand, findsNothing);
+      await tester.pumpWidget(waiting(board: 1, holding: false, token: 3));
+      await tester.pump(const Duration(milliseconds: 1200));
+      expect(_hand, findsNothing);
+      // Un tablero nuevo la devuelve.
+      await tester.pumpWidget(waiting(board: 2, holding: true, token: 3));
+      await tester.pump();
+      expect(_hand, findsOneWidget);
+    });
+
+    testWidgets('nothing while disabled, and a touch sends it away', (tester) async {
+      await tester.pumpWidget(waiting(board: 1, holding: true, token: 0, enabled: false));
+      await tester.pump();
+      expect(_hand, findsNothing);
+      await tester.pumpWidget(waiting(board: 1, holding: true, token: 0));
+      await tester.pump();
+      expect(_hand, findsOneWidget);
+      await tester.tapAt(const Offset(5, 5));
+      await tester.pumpWidget(waiting(board: 1, holding: false, token: 1));
+      await tester.pump(const Duration(milliseconds: 1200));
+      expect(find.byKey(const ValueKey<String>('gesture-hint-ripple')), findsNothing);
+    });
+
+    test('the tap pose of waitThenTap is the tap pose', () {
+      const Offset from = Offset(100, 100);
+      final HandPose tap = handPoseAt(0.5, gesture: HintGesture.tap, from: from, to: from);
+      final HandPose wait = handPoseAt(0.5, gesture: HintGesture.waitThenTap, from: from, to: from);
+      expect(wait.fingertip, tap.fingertip);
+      expect(wait.ripple, tap.ripple);
+    });
+  });
 }

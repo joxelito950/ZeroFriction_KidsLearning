@@ -1,5 +1,6 @@
 /// La calle del juego «Semáforo» (HU-056 3.2): la fila de coches de cada
-/// carril, los que cruzan y los aparcados, los toques en rojo y los patitos.
+/// carril, los que cruzan y los aparcados, los toques en rojo, los patitos y
+/// lo que pasa para distraer.
 /// Es pura: la pantalla le dice qué hora es ([advanceTo]) y qué carril se
 /// tocó ([tap]); no tiene reloj.
 library;
@@ -32,6 +33,47 @@ enum TrafficTap {
 }
 
 /// Un coche que salió de su fila en [departedAt].
+/// Lo que pasa por la calle para distraer (4.2): solo pasa; nunca cambia el
+/// semáforo ni se puede tocar.
+enum TrafficPasser {
+  /// Un pájaro que cruza volando, rápido (rubí).
+  bird(Duration(milliseconds: 2500)),
+
+  /// Una mariposa que cruza despacio, ondulando (rubí).
+  butterfly(Duration(seconds: 4)),
+
+  /// Una pelota que rueda por la acera (esmeralda).
+  ball(Duration(seconds: 3));
+
+  const TrafficPasser(this.duration);
+
+  /// Lo que tarda en cruzar la calle.
+  final Duration duration;
+}
+
+/// Una distracción que pasa desde [start].
+final class TrafficPass {
+  const TrafficPass(this.passer, this.start);
+
+  final TrafficPasser passer;
+  final Duration start;
+
+  Duration get end => start + passer.duration;
+
+  /// Cuánto ha cruzado en [time], de 0 a 1, o `null` si no está.
+  double? progressAt(Duration time) =>
+      time < start || time >= end ? null : (time - start).inMicroseconds / passer.duration.inMicroseconds;
+
+  @override
+  bool operator ==(Object other) => other is TrafficPass && other.passer == passer && other.start == start;
+
+  @override
+  int get hashCode => Object.hash(passer, start);
+
+  @override
+  String toString() => 'TrafficPass(${passer.name}, $start)';
+}
+
 final class CrossingCar {
   const CrossingCar({required this.vehicle, required this.lane, required this.departedAt});
 
@@ -187,6 +229,48 @@ final class TrafficStreet {
     final (Duration start, Duration end) = walk;
     if (_now < start || _now >= end) return null;
     return (_now - start).inMicroseconds / (end - start).inMicroseconds;
+  }
+
+  /// Una distracción empieza como muy tarde este tiempo antes del verde.
+  static const Duration passLatestStart = Duration(milliseconds: 500);
+
+  /// La distracción del rojo [red] de [lane], o `null` si la ronda no tiene
+  /// (hasta oro). Cada rojo trae una, sorteada con su propio principio: así es
+  /// determinista sin tocar el sorteo de las luces. Empieza en algún momento
+  /// del rojo y puede seguir pasando ya en verde.
+  TrafficPass? passOf(int lane, LightSpan red) {
+    final List<TrafficDistraction> extras = [
+      for (final TrafficDistraction kind in TrafficDistraction.values)
+        if (kind != TrafficDistraction.ducks && rules.distractions.contains(kind)) kind,
+    ];
+    if (extras.isEmpty) return null;
+    final Random random = Random(red.start.inMilliseconds * 31 + lane);
+    final TrafficPasser passer = switch (extras[random.nextInt(extras.length)]) {
+      TrafficDistraction.ball => TrafficPasser.ball,
+      _ => random.nextBool() ? TrafficPasser.bird : TrafficPasser.butterfly,
+    };
+    final Duration room = red.end - red.start - passLatestStart;
+    final int steps = max(1, room.inMilliseconds ~/ TrafficRules.step.inMilliseconds + 1);
+    return TrafficPass(passer, red.start + TrafficRules.step * random.nextInt(steps));
+  }
+
+  /// Lo que pasa ahora por [lane], con cuánto ha cruzado: la distracción de
+  /// este rojo o la del anterior, que puede seguir pasando en verde.
+  List<(TrafficPasser, double)> passersAt(int lane) {
+    final List<(TrafficPasser, double)> passing = [];
+    Duration probe = _now;
+    for (int reds = 0; reds < 2;) {
+      final LightSpan span = schedule.spanAt(lane, probe);
+      if (span.light == LightPhase.red) {
+        reds++;
+        final TrafficPass? pass = passOf(lane, span);
+        final double? progress = pass?.progressAt(_now);
+        if (progress != null) passing.add((pass!.passer, progress));
+      }
+      if (span.start == Duration.zero) break;
+      probe = span.start - const Duration(milliseconds: 1);
+    }
+    return passing;
   }
 
   /// Cuándo cruzan los patitos en la espera de [lane] en la que cae [time].

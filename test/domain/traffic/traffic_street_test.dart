@@ -159,6 +159,85 @@ void main() {
     }
   });
 
+  /// Las distracciones de los primeros [count] rojos de [lane].
+  List<(LightSpan, TrafficPass?)> passesOf(TrafficStreet s, {int lane = 0, int count = 12}) {
+    final List<(LightSpan, TrafficPass?)> passes = [];
+    Duration time = Duration.zero;
+    while (passes.length < count) {
+      final LightSpan span = s.schedule.spanAt(lane, time);
+      if (span.light == LightPhase.red) passes.add((span, s.passOf(lane, span)));
+      time = span.end;
+    }
+    return passes;
+  }
+
+  group('distractions (4.2)', () {
+    test('none up to gold: only the ducks', () {
+      for (final GameDifficulty round in [GameDifficulty.bronze, GameDifficulty.silver, GameDifficulty.gold]) {
+        expect(passesOf(street(round)).every((pass) => pass.$2 == null), isTrue, reason: round.name);
+      }
+    });
+
+    test('ruby: a bird or a butterfly in every red, starting inside it', () {
+      final List<(LightSpan, TrafficPass?)> passes = passesOf(street(GameDifficulty.ruby, seed: 3), count: 20);
+      final Set<TrafficPasser> kinds = {for (final (_, TrafficPass? pass) in passes) pass!.passer};
+      expect(kinds, {TrafficPasser.bird, TrafficPasser.butterfly});
+      for (final (LightSpan red, TrafficPass? pass) in passes) {
+        expect(pass!.start, greaterThanOrEqualTo(red.start));
+        expect(pass.start, lessThanOrEqualTo(red.end - TrafficStreet.passLatestStart));
+        expect(pass.start.inMilliseconds % TrafficRules.step.inMilliseconds, 0);
+      }
+    });
+
+    test('emerald: the ball; from sapphire, all three; both lanes from obsidian', () {
+      expect({for (final (_, TrafficPass? p) in passesOf(street(GameDifficulty.emerald))) p!.passer},
+          {TrafficPasser.ball});
+      expect(
+          {for (final (_, TrafficPass? p) in passesOf(street(GameDifficulty.sapphire, seed: 5), count: 30)) p!.passer},
+          TrafficPasser.values.toSet());
+      final TrafficStreet two = street(GameDifficulty.diamond);
+      expect(passesOf(two, lane: 1).every((pass) => pass.$2 != null), isTrue);
+    });
+
+    test('the same street gives the same passes', () {
+      expect(passesOf(street(GameDifficulty.sapphire, seed: 9)), passesOf(street(GameDifficulty.sapphire, seed: 9)));
+    });
+
+    test('passersAt: what is crossing now, and nothing once it has passed', () {
+      final TrafficStreet s = street(GameDifficulty.ruby, seed: 3);
+      final (_, TrafficPass? pass) = passesOf(s).first;
+      s.advanceTo(pass!.start);
+      expect(s.passersAt(0), [(pass.passer, 0.0)]);
+      final Duration half = pass.start + pass.passer.duration ~/ 2;
+      s.advanceTo(half);
+      expect(s.passersAt(0).single.$2, closeTo(0.5, 1e-9));
+      s.advanceTo(pass.end);
+      expect(s.passersAt(0).where((p) => p.$1 == pass.passer && p.$2 > 0.99), isEmpty);
+      expect(street(GameDifficulty.gold).passersAt(0), isEmpty);
+    });
+
+    test('a pass that outlives its red is still seen in green', () {
+      final TrafficStreet s = street(GameDifficulty.ruby, seed: 3);
+      final (LightSpan red, TrafficPass? pass) =
+          passesOf(s, count: 40).firstWhere((p) => p.$2!.end > p.$1.end + TrafficRules.step);
+      s.advanceTo(red.end + const Duration(milliseconds: 100));
+      expect(s.schedule.lightAt(0, s.now), isNot(LightPhase.red));
+      expect(s.passersAt(0).map((p) => p.$1), contains(pass!.passer));
+    });
+
+    test('TrafficPass: progress, equality and text', () {
+      const TrafficPass pass = TrafficPass(TrafficPasser.ball, Duration(seconds: 1));
+      expect(pass.end, const Duration(seconds: 4));
+      expect(pass.progressAt(ms(999)), isNull);
+      expect(pass.progressAt(ms(2500)), closeTo(0.5, 1e-9));
+      expect(pass.progressAt(ms(4000)), isNull);
+      expect(pass, const TrafficPass(TrafficPasser.ball, Duration(seconds: 1)));
+      expect(pass.hashCode, const TrafficPass(TrafficPasser.ball, Duration(seconds: 1)).hashCode);
+      expect(pass, isNot(const TrafficPass(TrafficPasser.bird, Duration(seconds: 1))));
+      expect(pass.toString(), contains('ball'));
+    });
+  });
+
   test('TrafficTap.isMove', () {
     expect(TrafficTap.values.where((tap) => tap.isMove), [TrafficTap.departed, TrafficTap.tooSoon, TrafficTap.rush]);
   });
