@@ -44,12 +44,21 @@ class TrafficLaneView extends StatelessWidget {
   /// Huecos del aparcamiento por fila.
   static const int slotsPerRow = 3;
 
+  /// Alto máximo de la escena respecto a su ancho.
+  static const double maxAspect = 0.9;
+
   @override
   Widget build(BuildContext context) {
     final AppLocalizations l10n = AppLocalizations.of(context);
     return LayoutBuilder(builder: (context, constraints) {
+      // En vertical, la escena no se estira: como mucho, algo menos alta que
+      // ancha, y centrada en el sitio que le toca.
+      final Size scene = Size(
+        constraints.maxWidth,
+        math.min(constraints.maxHeight, constraints.maxWidth * maxAspect),
+      );
       final _LaneGeometry g = _LaneGeometry(
-        constraints.biggest,
+        scene,
         carsInLane: street.queues[lane].length + _crossingOrParked.length,
       );
       final List<Vehicle> queue = street.queues[lane];
@@ -64,11 +73,7 @@ class TrafficLaneView extends StatelessWidget {
             Positioned.fromRect(rect: g.slot(slot), child: const _ParkingSlot()),
           // Los aparcados, en su hueco; los que cruzan, de la línea a su hueco.
           for (final (int index, CrossingCar car) in _crossingOrParked.indexed)
-            _car(
-              g,
-              car.vehicle,
-              Offset.lerp(g.queueSpot(0), g.slot(index).center, Curves.easeInOut.transform(car.progressAt(now)))!,
-            ),
+            _crossing(g, car, index, Curves.easeInOut.transform(car.progressAt(now))),
           for (final (int index, Vehicle vehicle) in queue.indexed)
             _car(g, vehicle, g.queueSpot(index), key: index == 0 ? firstCarKey : null),
           if (ducks != null) ..._ducks(g, ducks),
@@ -109,7 +114,12 @@ class TrafficLaneView extends StatelessWidget {
       );
       return Directionality(
         textDirection: TextDirection.ltr,
-        child: Transform.flip(flipX: leftHanded, child: lane0),
+        child: Center(
+          child: SizedBox.fromSize(
+            size: scene,
+            child: Transform.flip(flipX: leftHanded, child: lane0),
+          ),
+        ),
       );
     });
   }
@@ -119,11 +129,24 @@ class TrafficLaneView extends StatelessWidget {
           if (car.lane == lane) car,
       ]..sort((a, b) => a.departedAt.compareTo(b.departedAt));
 
-  Widget _car(_LaneGeometry g, Vehicle vehicle, Offset center, {Key? key}) => Positioned(
-        left: center.dx - g.car / 2,
-        top: center.dy - g.car / 2,
-        width: g.car,
-        height: g.car,
+  /// Un coche que cruza [t] (0 en la línea, 1 aparcado): va encogiendo hasta
+  /// caber en su hueco.
+  Widget _crossing(_LaneGeometry g, CrossingCar car, int index, double t) {
+    final Rect slot = g.slot(index);
+    final double parked = math.min(g.car, math.min(slot.width, slot.height) - 6);
+    return _car(
+      g,
+      car.vehicle,
+      Offset.lerp(g.queueSpot(0), slot.center, t)!,
+      size: g.car + (parked - g.car) * t,
+    );
+  }
+
+  Widget _car(_LaneGeometry g, Vehicle vehicle, Offset center, {Key? key, double? size}) => Positioned(
+        left: center.dx - (size ?? g.car) / 2,
+        top: center.dy - (size ?? g.car) / 2,
+        width: size ?? g.car,
+        height: size ?? g.car,
         child: ExcludeSemantics(
           child: FittedBox(
             key: key,
@@ -188,7 +211,7 @@ final class _LaneGeometry {
     final int row = index ~/ 3;
     final int column = index % 3;
     final double y = road.bottom - car * 0.7 - row * car * 1.1;
-    return Offset(queueArea.left + car * 0.6 + column * car * 1.05, y);
+    return Offset(queueArea.left + 4 + car * (0.5 + column), y);
   }
 
   /// El hueco [index] del aparcamiento.
@@ -196,10 +219,12 @@ final class _LaneGeometry {
     final int columns = math.min(slots, TrafficLaneView.slotsPerRow);
     final int rows = (slots / columns).ceil();
     final double width = parking.width / columns;
-    final double height = parking.height / rows;
+    // Huecos no mucho más altos que anchos, centrados en el aparcamiento.
+    final double height = math.min(parking.height / rows, width * 1.4);
+    final double top = parking.top + (parking.height - rows * height) / 2;
     return Rect.fromLTWH(
       parking.left + (index % columns) * width,
-      parking.top + (index ~/ columns) * height,
+      top + (index ~/ columns) * height,
       width,
       height,
     ).deflate(3);
