@@ -230,11 +230,14 @@ Solo dominio, sin nada visible: `GameId.trafficLight`, el cubit y la pantalla ll
   - Sale destacado como nuevo en el menú hasta abrirlo tres veces (HU-041), sin cambios en el código del aviso.
 - **El reloj lo marca la pantalla:** un `Ticker` le pasa al cubit lo que avanzó cada fotograma, hasta 100 ms. Así, con la app en segundo plano o con otra pantalla encima, la calle se para sola. El cubit solo emite cuando cambia algo que la pantalla tiene que oír (luz, salida, aparcado, prisa, una décima de la barra de tiempo). Lo que se mueve sin parar (coches cruzando, patitos, anillo) lo repinta solo la calle, leyendo `TrafficStreet`.
 - **El cronómetro** arranca con el primer toque, como en los demás juegos. El límite viene del ciclo (15.1) y, con el lector de pantalla, se dobla con las luces.
-- **La calle** (`TrafficLaneView`):
-  - el semáforo está en la línea de espera, con la fila de coches del lado de la mano (tres por hilera), el paso de cebra en medio y un hueco de aparcamiento por coche al otro lado;
+- **La calle** (`TrafficLaneView`), rehecha tras verla en el moto g55 el 2026-12-17:
+  - arriba, fuera de la calzada, el aparcamiento (un hueco por coche, de tres en tres) y el semáforo, junto a la línea de parada; entre los dos queda libre el paso de los patitos, que bajan por el paso de cebra;
+  - abajo, la calzada de dos carriles con la línea blanca discontinua y la línea de parada en el de la fila;
+  - los coches llegan conduciendo desde el borde, esperan uno detrás de otro en la línea de parada y se ven como mucho tres: los demás van entrando, conduciendo, a medida que se llena el aparcamiento;
+  - el que sale cruza el paso de cebra por su carril y gira hasta su hueco; la fila avanza un puesto y el siguiente se para en la línea si la luz ya está en rojo;
+  - todo se mide en tamaños de coche, así que la escena guarda su forma en vertical y en horizontal;
   - toda la fila se toca (P4);
-  - con la mano izquierda se refleja entero; en árabe no cambia;
-  - los patitos (una mamá y tres detrás) cruzan el paso de cebra cuando lo dice la calle.
+  - con la mano izquierda se refleja entero; en árabe no cambia.
 - **Desde obsidiana, dos carriles**, uno sobre otro, cada uno con su semáforo. Estaban previstos para la entrega 3, pero el dominio ya los tenía y, mientras todo sea gratis (D-040), cualquiera puede llegar a esas rondas.
 - **El semáforo** (`TrafficLightView`):
   - caja teal profundo con las luces en rubí, ámbar y esmeralda (D-044); las apagadas, al 20 %;

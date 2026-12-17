@@ -1,4 +1,5 @@
 import 'dart:math' as math;
+import 'dart:ui' show lerpDouble;
 
 import 'package:flutter/material.dart';
 
@@ -9,10 +10,11 @@ import '../../l10n/app_localizations.dart';
 import '../theme/app_palette.dart';
 import 'traffic_light_view.dart';
 
-/// Un carril del «Semáforo» (HU-056 3.1): el semáforo en la línea de espera,
-/// la fila de coches del lado de la mano, el paso de cebra en medio y el
-/// aparcamiento al otro lado. Lo que se mueve (coches cruzando, patitos,
-/// anillo) se lee de [street] en cada fotograma.
+/// Un carril del «Semáforo» (HU-056 3.1). Arriba, fuera de la calzada, el
+/// aparcamiento y el semáforo, con el paso de los patitos libre entre los dos.
+/// Abajo, la calzada de dos carriles con su línea blanca: los coches llegan
+/// conduciendo, esperan en fila en la línea de parada, cruzan el paso de cebra
+/// y giran hasta su hueco. Todo se lee de [street] en cada fotograma.
 ///
 /// Se dibuja siempre de izquierda a derecha, con la fila a la derecha; con la
 /// mano izquierda se refleja entero ([leftHanded]). En árabe no cambia: la
@@ -38,48 +40,58 @@ class TrafficLaneView extends StatelessWidget {
   final bool calming;
   final bool leftHanded;
 
-  /// Para la mano del tutorial: el primer coche de la fila.
+  /// Para la mano del tutorial: el sitio del primer coche, en la línea de
+  /// parada (no el coche, que llega conduciendo).
   final GlobalKey? firstCarKey;
 
   /// Huecos del aparcamiento por fila.
   static const int slotsPerRow = 3;
 
-  /// Alto máximo de la escena respecto a su ancho.
-  static const double maxAspect = 0.9;
+  /// Coches de la fila a la vista; los demás llegan conduciendo cuando hay
+  /// sitio, a medida que se llena el aparcamiento.
+  static const int visibleCars = 3;
+
+  /// Lo que tarda la fila en avanzar un puesto cuando sale el primero.
+  static const Duration queueShift = Duration(milliseconds: 500);
+
+  /// Al empezar, cada coche llega conduciendo un poco después del anterior.
+  static const Duration arrivalStagger = Duration(milliseconds: 300);
+  static const Duration arrivalDrive = Duration(milliseconds: 900);
 
   @override
   Widget build(BuildContext context) {
     final AppLocalizations l10n = AppLocalizations.of(context);
     return LayoutBuilder(builder: (context, constraints) {
-      // En vertical, la escena no se estira: como mucho, algo menos alta que
-      // ancha, y centrada en el sitio que le toca.
-      final Size scene = Size(
-        constraints.maxWidth,
-        math.min(constraints.maxHeight, constraints.maxWidth * maxAspect),
-      );
-      final _LaneGeometry g = _LaneGeometry(
-        scene,
+      final _LaneGeometry g = _LaneGeometry.fit(
+        constraints.biggest,
         carsInLane: street.queues[lane].length + _crossingOrParked.length,
       );
       final List<Vehicle> queue = street.queues[lane];
       final Duration now = street.now;
       final double? ducks = street.ducksAt(lane);
-      final Widget lane0 = Stack(
-        clipBehavior: Clip.none,
+      final Duration? lastDeparture = _lastDeparture;
+      final double shift = lastDeparture == null ? 1 : _progress(now - lastDeparture, queueShift);
+      final Widget scene = Stack(
+        clipBehavior: Clip.hardEdge,
         children: [
-          Positioned.fromRect(rect: g.road, child: const _Road()),
-          Positioned.fromRect(rect: g.zebra, child: const _Zebra()),
+          Positioned.fromRect(rect: g.lot, child: const _Lot()),
           for (int slot = 0; slot < g.slots; slot++)
             Positioned.fromRect(rect: g.slot(slot), child: const _ParkingSlot()),
+          Positioned.fromRect(rect: g.road, child: _Road(g)),
+          Positioned.fromRect(rect: g.zebra, child: const _Zebra()),
+          if (firstCarKey != null)
+            Positioned.fromRect(
+              rect: Rect.fromCenter(center: g.queueSpot(0), width: g.car, height: g.car),
+              child: SizedBox(key: firstCarKey),
+            ),
           // Los aparcados, en su hueco; los que cruzan, de la línea a su hueco.
           for (final (int index, CrossingCar car) in _crossingOrParked.indexed)
             _crossing(g, car, index, Curves.easeInOut.transform(car.progressAt(now))),
           for (final (int index, Vehicle vehicle) in queue.indexed)
-            _car(g, vehicle, g.queueSpot(index), key: index == 0 ? firstCarKey : null),
+            if (index <= g.visible) _car(g, vehicle, _queued(g, index, shift, now)),
           if (ducks != null) ..._ducks(g, ducks),
-          Positioned(
-            left: g.light.left,
-            top: g.light.top,
+          Positioned.fromRect(
+            rect: g.light,
             child: Semantics(
               liveRegion: true,
               label: switch (light) {
@@ -116,8 +128,8 @@ class TrafficLaneView extends StatelessWidget {
         textDirection: TextDirection.ltr,
         child: Center(
           child: SizedBox.fromSize(
-            size: scene,
-            child: Transform.flip(flipX: leftHanded, child: lane0),
+            size: g.size,
+            child: Transform.flip(flipX: leftHanded, child: scene),
           ),
         ),
       );
@@ -129,38 +141,60 @@ class TrafficLaneView extends StatelessWidget {
           if (car.lane == lane) car,
       ]..sort((a, b) => a.departedAt.compareTo(b.departedAt));
 
-  /// Un coche que cruza [t] (0 en la línea, 1 aparcado): va encogiendo hasta
-  /// caber en su hueco.
-  Widget _crossing(_LaneGeometry g, CrossingCar car, int index, double t) {
-    final Rect slot = g.slot(index);
-    final double parked = math.min(g.car, math.min(slot.width, slot.height) - 6);
-    return _car(
-      g,
-      car.vehicle,
-      Offset.lerp(g.queueSpot(0), slot.center, t)!,
-      size: g.car + (parked - g.car) * t,
-    );
+  /// La última salida de este carril: desde ahí, la fila avanza un puesto.
+  Duration? get _lastDeparture {
+    final List<CrossingCar> gone = _crossingOrParked;
+    return gone.isEmpty ? null : gone.last.departedAt;
   }
 
-  Widget _car(_LaneGeometry g, Vehicle vehicle, Offset center, {Key? key, double? size}) => Positioned(
+  static double _progress(Duration elapsed, Duration total) =>
+      (elapsed.inMicroseconds / total.inMicroseconds).clamp(0.0, 1.0);
+
+  /// Dónde va el coche [index] de la fila: avanzando un puesto tras la última
+  /// salida ([shift]) y, al empezar, llegando conduciendo desde el borde.
+  Offset _queued(_LaneGeometry g, int index, double shift, Duration now) {
+    final double eased = Curves.easeOut.transform(shift);
+    final Offset spot = Offset.lerp(g.queueSpot(index + 1), g.queueSpot(index), eased)!;
+    final double arrival = Curves.easeOut.transform(_progress(now - arrivalStagger * index, arrivalDrive));
+    return Offset(lerpDouble(g.offscreen, spot.dx, arrival)!, spot.dy);
+  }
+
+  /// Un coche que sale: cruza el paso de cebra por su carril y gira hasta su
+  /// hueco ([t] 0 en la línea, 1 aparcado), encogiendo hasta caber.
+  Widget _crossing(_LaneGeometry g, CrossingCar car, int index, double t) {
+    final Rect slot = g.slot(index);
+    final Offset start = g.queueSpot(0);
+    final Offset corner = Offset(slot.center.dx, start.dy);
+    final double along = start.dx - corner.dx;
+    final double up = corner.dy - slot.center.dy;
+    final double travelled = t * (along + up);
+    final Offset center = travelled <= along
+        ? Offset(start.dx - travelled, start.dy)
+        : Offset(corner.dx, corner.dy - (travelled - along));
+    final double parked = math.min(g.car, math.min(slot.width, slot.height) - 6);
+    final double turning = along + up == 0 ? 1 : ((travelled - along) / up).clamp(0.0, 1.0);
+    return _car(g, car.vehicle, center, size: g.car + (parked - g.car) * turning);
+  }
+
+  Widget _car(_LaneGeometry g, Vehicle vehicle, Offset center, {double? size}) => Positioned(
         left: center.dx - (size ?? g.car) / 2,
         top: center.dy - (size ?? g.car) / 2,
         width: size ?? g.car,
         height: size ?? g.car,
         child: ExcludeSemantics(
           child: FittedBox(
-            key: key,
             child: Text(vehicle.symbol, style: const TextStyle(fontSize: 64, height: 1)),
           ),
         ),
       );
 
-  /// Una mamá pata y tres patitos detrás, más pequeños (5).
+  /// Una mamá pata y tres patitos detrás, más pequeños (5): bajan por el paso
+  /// de cebra, entre el aparcamiento y el semáforo.
   List<Widget> _ducks(_LaneGeometry g, double progress) {
     final double size = g.car * 0.6;
     final double x = g.zebra.center.dx;
-    final double from = g.road.top - size;
-    final double to = g.road.bottom;
+    final double from = g.road.top - size * 1.5;
+    final double to = g.road.bottom - size * 0.5;
     return [
       for (int i = 0; i < 4; i++)
         Positioned(
@@ -177,63 +211,102 @@ class TrafficLaneView extends StatelessWidget {
   }
 }
 
-/// Dónde va cada cosa en un carril de [size].
+/// Dónde va cada cosa, en tamaños de coche ([car]).
 final class _LaneGeometry {
-  _LaneGeometry(this.size, {required int carsInLane}) : slots = math.max(1, carsInLane) {
-    final double lightHeight = math.min(size.height * 0.5, size.width * 0.5);
-    road = Rect.fromLTRB(0, lightHeight * 0.55, size.width, size.height);
-    final double queueLeft = size.width * 0.6;
-    queueArea = Rect.fromLTRB(queueLeft, road.top, size.width, road.bottom);
-    // Hasta 3 coches por hilera.
-    car = math.min(road.height * 0.42, (queueArea.width - 8) / 3);
-    light = Rect.fromLTWH(
-      queueLeft - lightHeight * TrafficLightView.aspect - 6,
-      0,
-      lightHeight * TrafficLightView.aspect,
-      lightHeight,
-    );
-    zebra = Rect.fromLTRB(size.width * 0.36, road.top, size.width * 0.46, road.bottom);
-    parking = Rect.fromLTRB(4, road.top + 6, size.width * 0.33, road.bottom - 6);
+  _LaneGeometry(this.width, this.car, {required int carsInLane}) : slots = math.max(1, carsInLane) {
+    road = Rect.fromLTWH(0, band * car, width, roadHeight * car);
+    final double laneHeight = road.height / 2;
+    laneY = road.top + laneHeight / 2;
+    centerLine = road.top + laneHeight;
+    lot = Rect.fromLTRB(0.15 * car, 0.1 * car, lotRight * car, road.top - 0.12 * car);
+    zebra = Rect.fromLTRB(zebraLeft * car, road.top, (zebraLeft + 0.9) * car, road.bottom);
+    stopX = zebra.right + 0.25 * car;
+    final double lightHeight = (band - 0.2) * car;
+    light = Rect.fromLTWH(stopX, road.top - lightHeight, lightHeight * TrafficLightView.aspect, lightHeight);
+    queueArea = Rect.fromLTRB(stopX - 0.2 * car, road.top, width, road.bottom);
+    final int fits = ((width - stopX - 0.2 * car) / (spacing * car)).floor();
+    visible = fits.clamp(1, TrafficLaneView.visibleCars);
+    offscreen = width + car;
   }
 
-  final Size size;
+  /// El mayor coche con el que cabe todo en [size]; la escena, centrada.
+  factory _LaneGeometry.fit(Size size, {required int carsInLane}) {
+    final double car = math.min(size.width / widthInCars, size.height / heightInCars);
+    return _LaneGeometry(size.width, car, carsInLane: carsInLane);
+  }
+
+  /// Aparcamiento (3 huecos), paso de cebra y 3 coches en fila.
+  static const double widthInCars = 9.2;
+
+  /// Franja de arriba (aparcamiento y semáforo) y calzada de dos carriles.
+  static const double band = 2.7;
+  static const double roadHeight = 2.5;
+  static const double heightInCars = band + roadHeight;
+  static const double lotRight = 3.9;
+  static const double zebraLeft = 4.2;
+  static const double spacing = 1.15;
+
+  final double width;
+  final double car;
   final int slots;
   late final Rect road;
-  late final Rect queueArea;
-  late final Rect light;
+  late final Rect lot;
   late final Rect zebra;
-  late final Rect parking;
-  late final double car;
+  late final Rect light;
+  late final Rect queueArea;
+  late final double laneY;
+  late final double centerLine;
+  late final double stopX;
+  late final double offscreen;
+  late final int visible;
 
-  /// El sitio del coche [index] de la fila: tres por hilera, el primero en la
-  /// línea de espera y abajo.
+  Size get size => Size(width, heightInCars * car);
+
+  /// El sitio del coche [index] de la fila, uno detrás de otro desde la línea
+  /// de parada; los que no caben esperan fuera, a la derecha.
   Offset queueSpot(int index) {
-    final int row = index ~/ 3;
-    final int column = index % 3;
-    final double y = road.bottom - car * 0.7 - row * car * 1.1;
-    return Offset(queueArea.left + 4 + car * (0.5 + column), y);
+    if (index >= visible) return Offset(offscreen, laneY);
+    return Offset(stopX + 0.15 * car + car / 2 + index * spacing * car, laneY);
   }
 
-  /// El hueco [index] del aparcamiento.
+  /// El hueco [index] del aparcamiento, junto a la calzada.
   Rect slot(int index) {
-    final int columns = math.min(slots, TrafficLaneView.slotsPerRow);
+    final int columns = TrafficLaneView.slotsPerRow;
+    final double slotWidth = (lot.width - 0.2 * car) / columns;
+    final double slotHeight = math.min(1.3 * car, (lot.height - 0.2 * car) / 2);
+    // Con dos hileras se llena primero la de arriba: así nadie pasa por
+    // encima de un coche ya aparcado.
     final int rows = (slots / columns).ceil();
-    final double width = parking.width / columns;
-    // Huecos no mucho más altos que anchos, centrados en el aparcamiento.
-    final double height = math.min(parking.height / rows, width * 1.4);
-    final double top = parking.top + (parking.height - rows * height) / 2;
+    final int fromRoad = rows - 1 - index ~/ columns;
     return Rect.fromLTWH(
-      parking.left + (index % columns) * width,
-      top + (index ~/ columns) * height,
-      width,
-      height,
+      lot.left + 0.1 * car + (index % columns) * slotWidth,
+      lot.bottom - 0.1 * car - (fromRoad + 1) * slotHeight,
+      slotWidth,
+      slotHeight,
     ).deflate(3);
   }
 }
 
-/// La calle: teal profundo al 15 % sobre crema, con bordes blancos (7).
+/// El aparcamiento, fuera de la calzada: crema con borde ámbar (7).
+class _Lot extends StatelessWidget {
+  const _Lot();
+
+  @override
+  Widget build(BuildContext context) => DecoratedBox(
+        decoration: BoxDecoration(
+          color: AppPalette.white.withValues(alpha: 0.6),
+          borderRadius: BorderRadius.circular(12),
+          border: Border.all(color: AppPalette.amber.withValues(alpha: 0.5), width: 2),
+        ),
+      );
+}
+
+/// La calzada: teal profundo al 15 % sobre crema, con bordes blancos, la
+/// línea discontinua entre los dos carriles y la línea de parada (7).
 class _Road extends StatelessWidget {
-  const _Road();
+  const _Road(this.g);
+
+  final _LaneGeometry g;
 
   @override
   Widget build(BuildContext context) => DecoratedBox(
@@ -242,7 +315,34 @@ class _Road extends StatelessWidget {
           borderRadius: BorderRadius.circular(16),
           border: Border.all(color: AppPalette.white, width: 3),
         ),
+        child: CustomPaint(painter: _RoadPainter(g)),
       );
+}
+
+class _RoadPainter extends CustomPainter {
+  _RoadPainter(this.g);
+
+  final _LaneGeometry g;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final Paint paint = Paint()..color = AppPalette.white;
+    final double y = g.centerLine - g.road.top;
+    final double dash = g.car * 0.5;
+    final double thickness = math.max(3, g.car * 0.06);
+    for (double x = dash / 2; x < size.width; x += dash * 2) {
+      if (x + dash > g.zebra.left && x < g.zebra.right) continue;
+      canvas.drawRRect(
+        RRect.fromRectAndRadius(Rect.fromLTWH(x, y - thickness / 2, dash, thickness), const Radius.circular(2)),
+        paint,
+      );
+    }
+    // La línea de parada, solo en el carril de la fila.
+    canvas.drawRect(Rect.fromLTWH(g.stopX - thickness, 0, thickness * 2, y), paint);
+  }
+
+  @override
+  bool shouldRepaint(_RoadPainter oldDelegate) => oldDelegate.g.car != g.car || oldDelegate.g.width != g.width;
 }
 
 /// El paso de cebra: franjas blancas (7).
