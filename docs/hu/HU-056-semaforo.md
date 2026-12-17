@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Estado** | **En curso**: entrega 1 en `develop` (2026-12-16); entrega 2 en `feature/hu-056-2-traffic-game` (2026-12-17, sección 15.2). **Lista (2026-11-25)**: el dueño responde las preguntas el 2026-11-25 (sección 12). Es el juego B de HU-052 (sección 3), que pasa a tener su propia historia |
+| **Estado** | **En curso**: entrega 1 en `develop` (2026-12-16); entrega 2 en `feature/hu-056-2-traffic-game` (2026-12-17, sección 15.2); entrega 3 en `feature/hu-056-3-distractions` (2026-12-17, sección 15.3). **Lista (2026-11-25)**: el dueño responde las preguntas el 2026-11-25 (sección 12). Es el juego B de HU-052 (sección 3), que pasa a tener su propia historia |
 | **Épica** | E4 · Juegos |
 | **Prioridad** | P2 |
 | **Tamaño** | L (5–6 días, 3 entregas) |
@@ -255,4 +255,24 @@ Solo dominio, sin nada visible: `GameId.trafficLight`, el cubit y la pantalla ll
   El aviso del ámbar se añadió a la sección 6. Los nombres de los coches son los de HU-052.
 - **Textos nuevos en los 9 idiomas:** nombre, instrucción, las tres luces, la fila, el aparcado, la celebración y el aviso de tiempo agotado. El aparcado evita participios con género («Ambulancia, en el aparcamiento»). Quedan para la revisión nativa (TD-011).
 - **Tests:** el cubit (13), la pantalla (11, con los dos carriles, las dos manos, el árabe, el lector y los 9 idiomas) y la mano que espera (3). La prueba de humo de integración también abre el juego.
-- **Pendiente para la entrega 3:** el pájaro o la mariposa (rubí) y la pelota (esmeralda), y ajustar los tiempos con niños y en el emulador de gama baja (TD-013).
+- **Pendiente para la entrega 3:** el pájaro o la mariposa (rubí) y la pelota (esmeralda), y ajustar los tiempos con niños y en el emulador de gama baja (TD-013). Las distracciones llegaron en la entrega 3 (15.3).
+
+### 15.3 Entrega 3 (2026-12-17, rama `feature/hu-056-3-distractions`): las distracciones
+
+- **Cada rojo trae una distracción** desde rubí (tabla 4.2):
+  - en rubí, un pájaro 🐦 o una mariposa 🦋;
+  - en esmeralda, la pelota ⚽;
+  - desde zafiro, cualquiera de las tres.
+
+  Empieza en algún momento del rojo (hasta 0,5 s antes del verde) y puede seguir pasando ya en verde, así que también distrae cuando hay que tocar.
+- **Determinista sin tocar las luces:** `TrafficStreet.passOf` sortea cada distracción con el principio de su rojo y el carril, no con el sorteo del tablero. Así el horario de las luces y sus tests no cambian. `passersAt` dice lo que pasa ahora: la distracción de este rojo o la del anterior, que puede seguir en verde.
+- **Cómo pasan:**
+  - el pájaro (2,5 s) y la mariposa (4 s, más ondulante) cruzan volando de derecha a izquierda por la franja de arriba, sobre el aparcamiento;
+  - la pelota (3 s) rueda girando de izquierda a derecha por una **acera nueva bajo la calzada**, donde ahora terminan también los patitos.
+
+  Con «reducir animaciones» pasan igual, pero sin ondular ni girar.
+- **No se tocan ni se anuncian** (4.2): ni cambian el semáforo ni cuentan como movimiento o prisa. No tienen texto para el lector de pantalla, porque son ruido a propósito y anunciarlas solo confundiría.
+- **Tests:**
+  - dominio (7): nada hasta oro; qué pasa en cada ronda y en los dos carriles; dentro del rojo; determinista; lo que sigue en verde;
+  - pantalla (3): rubí sin efecto al tocar, la pelota en esmeralda con animaciones reducidas y nada hasta oro.
+- **Queda:** ajustar los tiempos viendo jugar a niños y medir en el emulador de gama baja (TD-013).

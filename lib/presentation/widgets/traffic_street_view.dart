@@ -69,6 +69,7 @@ class TrafficLaneView extends StatelessWidget {
       final List<Vehicle> queue = street.queues[lane];
       final Duration now = street.now;
       final double? ducks = street.ducksAt(lane);
+      final bool still = MediaQuery.disableAnimationsOf(context);
       final Duration? lastDeparture = _lastDeparture;
       final double shift = lastDeparture == null ? 1 : _progress(now - lastDeparture, queueShift);
       final Widget scene = Stack(
@@ -77,6 +78,7 @@ class TrafficLaneView extends StatelessWidget {
           Positioned.fromRect(rect: g.lot, child: const _Lot()),
           for (int slot = 0; slot < g.slots; slot++)
             Positioned.fromRect(rect: g.slot(slot), child: const _ParkingSlot()),
+          Positioned.fromRect(rect: g.sidewalk, child: const _Lot()),
           Positioned.fromRect(rect: g.road, child: _Road(g)),
           Positioned.fromRect(rect: g.zebra, child: const _Zebra()),
           if (firstCarKey != null)
@@ -90,6 +92,8 @@ class TrafficLaneView extends StatelessWidget {
           for (final (int index, Vehicle vehicle) in queue.indexed)
             if (index <= g.visible) _car(g, vehicle, _queued(g, index, shift, now)),
           if (ducks != null) ..._ducks(g, ducks),
+          for (final (TrafficPasser passer, double progress) in street.passersAt(lane))
+            _passer(g, passer, progress, still: still),
           Positioned.fromRect(
             rect: g.light,
             child: Semantics(
@@ -194,7 +198,7 @@ class TrafficLaneView extends StatelessWidget {
     final double size = g.car * 0.6;
     final double x = g.zebra.center.dx;
     final double from = g.road.top - size * 1.5;
-    final double to = g.road.bottom - size * 0.5;
+    final double to = g.sidewalk.center.dy - size / 2;
     return [
       for (int i = 0; i < 4; i++)
         Positioned(
@@ -209,12 +213,56 @@ class TrafficLaneView extends StatelessWidget {
         ),
     ];
   }
+
+  /// Lo que pasa para distraer (4.2): el pájaro y la mariposa vuelan por
+  /// arriba, sobre el aparcamiento; la pelota rueda por la acera. No se
+  /// tocan ni se anuncian. Con «reducir animaciones», sin ondular ni girar.
+  Widget _passer(_LaneGeometry g, TrafficPasser passer, double progress, {required bool still}) {
+    final bool ball = passer == TrafficPasser.ball;
+    final double size = g.car * (ball ? 0.5 : 0.6);
+    final double x;
+    final double y;
+    double turn = 0;
+    if (ball) {
+      x = lerpDouble(-size, g.width + size, progress)!;
+      y = g.sidewalk.center.dy;
+      if (!still) turn = (x + size) / (size / 2);
+    } else {
+      final bool butterfly = passer == TrafficPasser.butterfly;
+      x = lerpDouble(g.width + size, -size, progress)!;
+      final double wave = math.sin(progress * math.pi * (butterfly ? 6 : 3)) * g.car * (butterfly ? 0.3 : 0.15);
+      y = g.road.top * 0.35 + (still ? 0 : wave);
+    }
+    return Positioned(
+      key: ValueKey<String>('traffic-passer-${passer.name}'),
+      left: x - size / 2,
+      top: y - size / 2,
+      width: size,
+      height: size,
+      child: IgnorePointer(
+        child: ExcludeSemantics(
+          child: Transform.rotate(
+            angle: turn,
+            child: FittedBox(child: Text(_symbols[passer]!, style: const TextStyle(fontSize: 64, height: 1))),
+          ),
+        ),
+      ),
+    );
+  }
+
+  static const Map<TrafficPasser, String> _symbols = {
+    TrafficPasser.bird: '🐦',
+    TrafficPasser.butterfly: '🦋',
+    TrafficPasser.ball: '⚽',
+  };
 }
 
 /// Dónde va cada cosa, en tamaños de coche ([car]).
 final class _LaneGeometry {
   _LaneGeometry(this.width, this.car, {required int carsInLane}) : slots = math.max(1, carsInLane) {
     road = Rect.fromLTWH(0, band * car, width, roadHeight * car);
+    sidewalk =
+        Rect.fromLTRB(0.15 * car, road.bottom + 0.12 * car, width - 0.15 * car, road.bottom + sidewalkHeight * car);
     final double laneHeight = road.height / 2;
     laneY = road.top + laneHeight / 2;
     centerLine = road.top + laneHeight;
@@ -238,10 +286,12 @@ final class _LaneGeometry {
   /// Aparcamiento (3 huecos), paso de cebra y 3 coches en fila.
   static const double widthInCars = 9.2;
 
-  /// Franja de arriba (aparcamiento y semáforo) y calzada de dos carriles.
+  /// Franja de arriba (aparcamiento y semáforo), calzada de dos carriles y
+  /// acera.
   static const double band = 2.7;
   static const double roadHeight = 2.5;
-  static const double heightInCars = band + roadHeight;
+  static const double sidewalkHeight = 0.8;
+  static const double heightInCars = band + roadHeight + sidewalkHeight;
   static const double lotRight = 3.9;
   static const double zebraLeft = 4.2;
   static const double spacing = 1.15;
@@ -250,6 +300,7 @@ final class _LaneGeometry {
   final double car;
   final int slots;
   late final Rect road;
+  late final Rect sidewalk;
   late final Rect lot;
   late final Rect zebra;
   late final Rect light;
@@ -287,7 +338,7 @@ final class _LaneGeometry {
   }
 }
 
-/// El aparcamiento, fuera de la calzada: crema con borde ámbar (7).
+/// El aparcamiento y la acera, fuera de la calzada: crema con borde ámbar (7).
 class _Lot extends StatelessWidget {
   const _Lot();
 
