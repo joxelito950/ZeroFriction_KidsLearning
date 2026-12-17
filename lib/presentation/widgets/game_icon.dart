@@ -40,6 +40,16 @@ class GameIcon extends StatefulWidget {
   const GameIcon.counting({Key? key, required double size, double goldFraction = 0, bool animateGold = false})
       : this(key: key, asset: BrandAssets.countingIcon, size: size, goldFraction: goldFraction, animateGold: animateGold);
 
+  /// «Semáforo» (HU-056): un coche esperando al semáforo en verde.
+  const GameIcon.trafficLight({Key? key, required double size, double goldFraction = 0, bool animateGold = false})
+      : this(
+          key: key,
+          asset: BrandAssets.trafficLightIcon,
+          size: size,
+          goldFraction: goldFraction,
+          animateGold: animateGold,
+        );
+
   /// «Opuestos» (HU-036): un sol y una luna abrazados.
   const GameIcon.opposites({Key? key, required double size, double goldFraction = 0, bool animateGold = false})
       : this(key: key, asset: BrandAssets.oppositesIcon, size: size, goldFraction: goldFraction, animateGold: animateGold);

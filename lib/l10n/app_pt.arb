@@ -277,5 +277,14 @@
   "premiumNoticeUnavailable": "Não conseguimos conectar ao Google Play. Tente de novo mais tarde.",
   "premiumNoticeFailed": "A compra não foi concluída. Você pode tentar de novo.",
   "premiumNoticeRestored": "Premium restaurado.",
-  "premiumNoticeNothing": "Esta conta do Google não tem Premium."
+  "premiumNoticeNothing": "Esta conta do Google não tem Premium.",
+  "trafficGameTitle": "Semáforo",
+  "trafficGameInstructions": "Toque nos carros quando o semáforo ficar verde.",
+  "trafficLightRed": "Vermelho: esperar",
+  "trafficLightAmber": "Amarelo: esperar",
+  "trafficLightGreen": "Verde: podem passar",
+  "trafficQueueFirst": "{vehicle}, na frente da fila",
+  "trafficCarParked": "{vehicle}, no estacionamento",
+  "trafficVictoryMessage": "Todos os carros estacionados!",
+  "trafficTimeUpFewerCars": "Acabou o tempo! Vamos tentar com menos carros."
 }

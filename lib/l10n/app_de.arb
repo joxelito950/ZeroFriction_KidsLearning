@@ -277,5 +277,14 @@
   "premiumNoticeUnavailable": "Google Play ist gerade nicht erreichbar. Versuch es später noch einmal.",
   "premiumNoticeFailed": "Der Kauf hat nicht geklappt. Du kannst es noch einmal versuchen.",
   "premiumNoticeRestored": "Premium wiederhergestellt.",
-  "premiumNoticeNothing": "Dieses Google-Konto hat kein Premium."
+  "premiumNoticeNothing": "Dieses Google-Konto hat kein Premium.",
+  "trafficGameTitle": "Ampel",
+  "trafficGameInstructions": "Tippen Sie auf die Autos, wenn die Ampel grün wird.",
+  "trafficLightRed": "Rot: warten",
+  "trafficLightAmber": "Gelb: warten",
+  "trafficLightGreen": "Grün: losfahren",
+  "trafficQueueFirst": "{vehicle}, vorne in der Reihe",
+  "trafficCarParked": "{vehicle}, geparkt",
+  "trafficVictoryMessage": "Alle Autos sind geparkt!",
+  "trafficTimeUpFewerCars": "Die Zeit ist um! Versuchen wir es mit weniger Autos."
 }

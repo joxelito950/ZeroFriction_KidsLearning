@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Estado** | **En curso (2026-12-16)**: entrega 1 en `feature/hu-056-1-traffic-light` (sección 15). **Lista (2026-11-25)**: el dueño responde las preguntas el 2026-11-25 (sección 12). Es el juego B de HU-052 (sección 3), que pasa a tener su propia historia |
+| **Estado** | **En curso**: entrega 1 en `develop` (2026-12-16); entrega 2 en `feature/hu-056-2-traffic-game` (2026-12-17, sección 15.2). **Lista (2026-11-25)**: el dueño responde las preguntas el 2026-11-25 (sección 12). Es el juego B de HU-052 (sección 3), que pasa a tener su propia historia |
 | **Épica** | E4 · Juegos |
 | **Prioridad** | P2 |
 | **Tamaño** | L (5–6 días, 3 entregas) |
@@ -104,21 +104,21 @@ En el tutorial (nivel 1), la mano **espera quieta y abierta** junto a la fila mi
 ## 6. Accesibilidad e idiomas
 
 - **Sin texto para el niño.**
-- **Lector de pantalla:** el semáforo es una región que anuncia cada cambio («Rojo: esperar», «Verde: ya pueden pasar»); cada coche se nombra («Autobús»); al aparcar, «Autobús aparcado». Con el lector activo, los ciclos se alargan al doble, para que dé tiempo a oír el aviso y tocar.
+- **Lector de pantalla:** el semáforo es una región que anuncia cada cambio («Rojo: esperar», «Ámbar: esperar», «Verde: ya pueden pasar»); cada coche se nombra («Autobús»); al aparcar, «Autobús aparcado». Con el lector activo, los ciclos se alargan al doble, para que dé tiempo a oír el aviso y tocar.
 - **Daltonismo:** la luz encendida no depende solo del color: **la posición** (rojo arriba, verde abajo, como los semáforos reales), el **brillo** (la encendida grande y luminosa, las apagadas al 20 %) y una **forma** dentro de cada luz (una mano ✋ dibujada en la roja; una flecha en la verde).
 - **Nombre del juego y avisos:**
 
-| Idioma | Nombre | «Rojo: esperar» | «Verde: ya pueden pasar» |
-|---|---|---|---|
-| es | El semáforo | Rojo: esperar | Verde: ya pueden pasar |
-| en | Traffic light | Red: wait | Green: go |
-| fr | Le feu tricolore | Rouge : on attend | Vert : on peut passer |
-| it | Il semaforo | Rosso: aspetta | Verde: si passa |
-| de | Die Ampel | Rot: warten | Grün: losfahren |
-| pt | O semáforo | Vermelho: esperar | Verde: podem passar |
-| ja | しんごう | あか：まってね | あお：すすめ |
-| ko | 신호등 | 빨간불: 기다려요 | 초록불: 건너요 |
-| ar | إشارة المرور | أحمر: انتظر | أخضر: يمكنك المرور |
+| Idioma | Nombre | «Rojo: esperar» | «Ámbar: esperar» | «Verde: ya pueden pasar» |
+|---|---|---|---|---|
+| es | El semáforo | Rojo: esperar | Ámbar: esperar | Verde: ya pueden pasar |
+| en | Traffic light | Red: wait | Amber: wait | Green: go |
+| fr | Le feu tricolore | Rouge : on attend | Orange : on attend | Vert : on peut passer |
+| it | Il semaforo | Rosso: aspetta | Giallo: aspetta | Verde: si passa |
+| de | Die Ampel | Rot: warten | Gelb: warten | Grün: losfahren |
+| pt | O semáforo | Vermelho: esperar | Amarelo: esperar | Verde: podem passar |
+| ja | しんごう | あか：まってね | きいろ：まってね | あお：すすめ |
+| ko | 신호등 | 빨간불: 기다려요 | 노란불: 기다려요 | 초록불: 건너요 |
+| ar | إشارة المرور | أحمر: انتظر | أصفر: انتظر | أخضر: يمكنك المرور |
 
 - En japonés, el verde del semáforo se dice «あお»: se usa así a propósito.
 
@@ -222,3 +222,37 @@ Solo dominio, sin nada visible: `GameId.trafficLight`, el cubit y la pantalla ll
 
   Ya está en `assets/brand/traffic_light_icon.png` (256 px, recortado a su contorno). La tarjeta del menú llega con la entrega 2.
 - **Tests:** 28 (ciclo, escalera y calle), con el 100 % de líneas. Una simulación de partidas al azar en las 8 rondas comprueba que todos los coches aparcan y que nunca hay un patito y un coche a la vez en el paso de cebra de un carril.
+
+### 15.2 Entrega 2 (2026-12-17, rama `feature/hu-056-2-traffic-game`): el juego
+
+- **El octavo juego en el menú**, con tarjeta crema y borde coral, y en la Zona de Padres: la ronda en «Juegos», «Su progreso» y la lista de «Premium». La cuadrícula del menú ya acoge 8 juegos sin cambios: las pruebas de diseño pasan en los 4 teléfonos, los 9 idiomas, vertical y horizontal y con el texto al doble.
+  - `GameId.trafficLight` guarda el progreso en la caja común, sin tipos nuevos.
+  - Sale destacado como nuevo en el menú hasta abrirlo tres veces (HU-041), sin cambios en el código del aviso.
+- **El reloj lo marca la pantalla:** un `Ticker` le pasa al cubit lo que avanzó cada fotograma, hasta 100 ms. Así, con la app en segundo plano o con otra pantalla encima, la calle se para sola. El cubit solo emite cuando cambia algo que la pantalla tiene que oír (luz, salida, aparcado, prisa, una décima de la barra de tiempo). Lo que se mueve sin parar (coches cruzando, patitos, anillo) lo repinta solo la calle, leyendo `TrafficStreet`.
+- **El cronómetro** arranca con el primer toque, como en los demás juegos. El límite viene del ciclo (15.1) y, con el lector de pantalla, se dobla con las luces.
+- **La calle** (`TrafficLaneView`), rehecha tras verla en el moto g55 el 2026-12-17:
+  - arriba, fuera de la calzada, el aparcamiento (un hueco por coche, de tres en tres) y el semáforo, junto a la línea de parada; entre los dos queda libre el paso de los patitos, que bajan por el paso de cebra;
+  - abajo, la calzada de dos carriles con la línea blanca discontinua y la línea de parada en el de la fila;
+  - los coches llegan conduciendo desde el borde, esperan uno detrás de otro en la línea de parada y se ven como mucho tres: los demás van entrando, conduciendo, a medida que se llena el aparcamiento;
+  - el que sale cruza el paso de cebra por su carril y gira hasta su hueco; la fila avanza un puesto y el siguiente se para en la línea si la luz ya está en rojo;
+  - todo se mide en tamaños de coche, así que la escena guarda su forma en vertical y en horizontal;
+  - toda la fila se toca (P4);
+  - con la mano izquierda se refleja entero; en árabe no cambia.
+- **Desde obsidiana, dos carriles**, uno sobre otro, cada uno con su semáforo. Estaban previstos para la entrega 3, pero el dominio ya los tenía y, mientras todo sea gratis (D-040), cualquiera puede llegar a esas rondas.
+- **El semáforo** (`TrafficLightView`):
+  - caja teal profundo con las luces en rubí, ámbar y esmeralda (D-044); las apagadas, al 20 %;
+  - una mano en la roja y una flecha en la verde;
+  - el anillo blanco de espera, de bronce a rubí;
+  - fundido de 300 ms entre luces, dos parpadeos suaves al tocar en rojo y una respiración lenta desde el tercer toque;
+  - con «reducir animaciones», nada de eso.
+- **Mano guía (3.3):** `HintGesture.waitThenTap`. En el tutorial y en bronce, la mano espera quieta junto al primer coche mientras está en rojo y toca cuando se pone verde, dos veces por tablero. Un toque del niño la quita, como siempre.
+- **Sonidos (3.4):** no hay un «brum» propio. Al salir un coche suena el toque (`flip`) y al aparcar, la campanita del acierto (`match`); el último aparcado suena con la celebración. Un toque en rojo no suena (HU-005).
+- **Lector de pantalla (6):**
+  - el semáforo es una región viva que dice «Rojo: esperar», «Ámbar: esperar» o «Verde: ya pueden pasar»;
+  - la fila se anuncia como «Autobús, el primero de la fila»;
+  - cada coche que aparca se anuncia.
+
+  El aviso del ámbar se añadió a la sección 6. Los nombres de los coches son los de HU-052.
+- **Textos nuevos en los 9 idiomas:** nombre, instrucción, las tres luces, la fila, el aparcado, la celebración y el aviso de tiempo agotado. El aparcado evita participios con género («Ambulancia, en el aparcamiento»). Quedan para la revisión nativa (TD-011).
+- **Tests:** el cubit (13), la pantalla (11, con los dos carriles, las dos manos, el árabe, el lector y los 9 idiomas) y la mano que espera (3). La prueba de humo de integración también abre el juego.
+- **Pendiente para la entrega 3:** el pájaro o la mariposa (rubí) y la pelota (esmeralda), y ajustar los tiempos con niños y en el emulador de gama baja (TD-013).

@@ -41,7 +41,7 @@ void main() {
     await wait(tester);
     expect(find.byType(MainMenuScreen), findsOneWidget);
 
-    for (final String game in ['memory', 'shadows', 'odd-one-out', 'vehicles', 'sorting', 'opposites', 'counting']) {
+    for (final String game in ['memory', 'shadows', 'odd-one-out', 'vehicles', 'sorting', 'opposites', 'counting', 'traffic-light']) {
       final Finder card = find.byKey(ValueKey<String>('menu-$game'));
       await tester.ensureVisible(card);
       await tester.tap(card);

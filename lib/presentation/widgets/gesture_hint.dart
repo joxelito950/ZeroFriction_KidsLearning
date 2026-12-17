@@ -20,6 +20,12 @@ enum HintGesture {
   /// Tocar el objetivo y después [GestureHint.dragTo]: lo que enseña un juego
   /// de arrastrar cuando el adulto eligió «Tocar» (HU-039 §3.2).
   tapThenTap,
+
+  /// Esperar quieta y abierta junto al objetivo mientras [GestureHint.holding]
+  /// y tocarlo cuando cambia [GestureHint.playToken]: el «Semáforo» enseña así
+  /// a esperar al verde, dos veces por tablero (HU-056 3.3). No usa los
+  /// temporizadores: el juego dice cuándo.
+  waitThenTap,
 }
 
 /// Tutorial visual sin texto ni sonido (HU-022, D-034): si el niño no toca nada
@@ -39,7 +45,12 @@ class GestureHint extends StatefulWidget {
     this.enabled = true,
     this.firstDelay = defaultFirstDelay,
     this.repeatEvery = defaultRepeatEvery,
-  }) : assert(gesture == HintGesture.tap || dragTo != null);
+    this.holding = false,
+    this.playToken,
+  }) : assert(gesture == HintGesture.tap || gesture == HintGesture.waitThenTap || dragTo != null);
+
+  /// Con [HintGesture.waitThenTap], cuántas veces toca la mano en un tablero.
+  static const int waitThenTapPlays = 2;
 
   static const Duration defaultFirstDelay = Duration(seconds: 4);
   static const Duration defaultRepeatEvery = Duration(seconds: 8);
@@ -81,6 +92,12 @@ class GestureHint extends StatefulWidget {
   final Duration repeatEvery;
   final Widget child;
 
+  /// Con [HintGesture.waitThenTap]: la mano espera quieta sobre el objetivo.
+  final bool holding;
+
+  /// Con [HintGesture.waitThenTap]: cada vez que cambia, la mano toca.
+  final Object? playToken;
+
   @override
   State<GestureHint> createState() => _GestureHintState();
 }
@@ -91,6 +108,13 @@ class _GestureHintState extends State<GestureHint> with SingleTickerProviderStat
 
   /// El niño ya tocó en este tablero (R3).
   bool _touched = false;
+
+  /// Toques de la mano en este tablero, con [HintGesture.waitThenTap].
+  int _plays = 0;
+
+  bool get _waits => widget.gesture == HintGesture.waitThenTap;
+
+  bool _retryScheduled = false;
 
   @override
   void initState() {
@@ -103,9 +127,18 @@ class _GestureHintState extends State<GestureHint> with SingleTickerProviderStat
     super.didUpdateWidget(oldWidget);
     if (widget.boardId != oldWidget.boardId) {
       _touched = false;
+      _plays = 0;
       _arm();
     } else if (widget.enabled != oldWidget.enabled) {
       _arm();
+    }
+    if (_waits &&
+        widget.playToken != oldWidget.playToken &&
+        widget.enabled &&
+        !_touched &&
+        _plays < GestureHint.waitThenTapPlays) {
+      _plays++;
+      _cycle.forward(from: 0);
     }
   }
 
@@ -120,7 +153,7 @@ class _GestureHintState extends State<GestureHint> with SingleTickerProviderStat
   void _arm() {
     _timer?.cancel();
     _cycle.reset();
-    if (!widget.enabled || _touched) return;
+    if (!widget.enabled || _touched || _waits) return;
     _timer = Timer(widget.firstDelay, _play);
   }
 
@@ -171,13 +204,46 @@ class _GestureHintState extends State<GestureHint> with SingleTickerProviderStat
 
   Widget _buildHand(BuildContext context, HowToPlay how) {
     final double t = _cycle.value;
-    if (!_cycle.isAnimating || t == 0) return const SizedBox.shrink();
+    final bool playing = _cycle.isAnimating && t > 0;
+    // Con «esperar y tocar», entre toques la mano espera quieta (HU-056 3.3).
+    final bool waiting = _waits && !playing && widget.enabled && widget.holding && _plays < GestureHint.waitThenTapPlays;
+    if (!playing && !waiting) return const SizedBox.shrink();
     final Rect? from = _rectOf(widget.target);
-    if (from == null) return const SizedBox.shrink();
+    if (from == null) {
+      // El objetivo aún no tiene sitio: la mano que espera lo busca en el
+      // fotograma siguiente (no hay animación que la redibuje).
+      if (waiting && !_retryScheduled) {
+        _retryScheduled = true;
+        WidgetsBinding.instance.addPostFrameCallback((_) {
+          _retryScheduled = false;
+          if (mounted) setState(() {});
+        });
+      }
+      return const SizedBox.shrink();
+    }
+    if (waiting) {
+      final Offset anchor = how.leftHanded ? GestureHint.leftFingertipAnchor : GestureHint.fingertipAnchor;
+      final Offset rest = from.center + Offset(how.leftHanded ? -36 : 36, 48);
+      return Stack(
+        children: [
+          Positioned(
+            left: rest.dx - GestureHint.handWidth * anchor.dx,
+            top: rest.dy - GestureHint.handSize * anchor.dy,
+            child: Transform.flip(
+              flipX: how.leftHanded,
+              child: const _Hand(key: ValueKey<String>('gesture-hint-hand')),
+            ),
+          ),
+        ],
+      );
+    }
     // Cómo juega (HU-039, HU-031): con «Tocar» un juego de arrastrar enseña
     // los dos toques; con la mano izquierda, la mano se ve reflejada.
-    final HintGesture gesture =
-        widget.gesture == HintGesture.drag && how.moveMode == MoveMode.tap ? HintGesture.tapThenTap : widget.gesture;
+    final HintGesture gesture = switch (widget.gesture) {
+      HintGesture.drag when how.moveMode == MoveMode.tap => HintGesture.tapThenTap,
+      HintGesture.waitThenTap => HintGesture.tap,
+      final HintGesture other => other,
+    };
     final Rect? to = gesture == HintGesture.tap ? null : _rectOf(widget.dragTo);
     final bool still = MediaQuery.disableAnimationsOf(context);
 
@@ -272,7 +338,7 @@ HandPose handPoseAt(
   if (still) return HandPose(fingertip: from, opacity: opacity, scale: 1, ripple: 0);
 
   switch (gesture) {
-    case HintGesture.tap:
+    case HintGesture.tap || HintGesture.waitThenTap:
       // Llega desde abajo, del lado de la mano, presiona y suelta.
       final Offset start = from + Offset(leftHanded ? -36 : 36, 48);
       final double approach = Curves.easeOut.transform(phase(0.12, 0.45));
