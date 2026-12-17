@@ -217,4 +217,38 @@ void main() {
       await tester.pumpWidget(const SizedBox());
     }
   });
+
+  Finder passers() => find.byWidgetPredicate(
+      (widget) => widget.key is ValueKey<String> && (widget.key! as ValueKey<String>).value.startsWith('traffic-passer-'));
+
+  testWidgets('from ruby a bird or a butterfly flies by: it cannot be tapped and changes nothing (4.2)', (tester) async {
+    await pumpScreen(tester, round: GameDifficulty.ruby, premium: true);
+    await pumpUntil(tester, () => passers().evaluate().isNotEmpty);
+    final String name = (passers().evaluate().first.widget.key! as ValueKey<String>).value;
+    expect(name, anyOf('traffic-passer-bird', 'traffic-passer-butterfly'));
+    final TrafficGameState before = stateOf(tester);
+    await tester.tap(passers().first, warnIfMissed: false);
+    await tester.pump();
+    expect(stateOf(tester).moves, before.moves);
+    expect(stateOf(tester).rushes, before.rushes);
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('in emerald the ball rolls along the sidewalk, also with reduced animations', (tester) async {
+    tester.platformDispatcher.accessibilityFeaturesTestValue = FakeAccessibilityFeatures(disableAnimations: true);
+    addTearDown(tester.platformDispatcher.clearAccessibilityFeaturesTestValue);
+    await pumpScreen(tester, round: GameDifficulty.emerald, premium: true, size: landscape);
+    await pumpUntil(tester, () => passers().evaluate().isNotEmpty);
+    expect(find.byKey(const ValueKey<String>('traffic-passer-ball')), findsOneWidget);
+    expect(find.text('⚽'), findsOneWidget);
+    expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('up to gold nothing but the ducks passes', (tester) async {
+    await pumpScreen(tester, round: GameDifficulty.gold, premium: true);
+    for (int i = 0; i < 200; i++) {
+      await tester.pump(const Duration(milliseconds: 50));
+      expect(passers(), findsNothing);
+    }
+  });
 }
