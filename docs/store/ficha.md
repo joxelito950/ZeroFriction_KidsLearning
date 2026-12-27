@@ -22,7 +22,7 @@ Límites de Google Play: nombre ≤ 30 caracteres, descripción breve ≤ 80, de
 
 ToddlerLogic reúne juegos de lógica y atención pensados para los más pequeños, con animales, frutas, vehículos y mucho más.
 
-Siete juegos
+Ocho juegos
 • Memoria: encontrar las parejas de cartas, de 4 a 16 cartas.
 • Sombras: llevar cada dibujo hasta la sombra con su misma forma.
 • ¿Cuál es diferente?: tocar el que no es como los demás, de formas y colores a grupos como selva o granja.
@@ -30,6 +30,7 @@ Siete juegos
 • Clasificar: llevar cada cosa a su cesta, por color, por tamaño o por los dos.
 • Opuestos: juntar cada dibujo con su contrario, como el sol y la luna.
 • ¿Cuántos hay?: juntar las cartas que tienen la misma cantidad de cosas.
+• Semáforo: esperar en rojo y hacer pasar los coches cuando se pone verde.
 
 Hecho para niños de 2 a 5 años
 • Se entiende mirando: sin textos que leer y una mano animada que enseña a jugar.
@@ -41,7 +42,7 @@ Tranquilidad para la familia
 • Sin recoger datos: todo se queda en el teléfono y los juegos funcionan sin internet.
 • Zona de padres protegida con un desafío para adultos.
 • Tiempo de juego diario y hora de dormir: al llegar, una pantalla de descanso tranquila.
-• Actividades sin pantallas: ideas para jugar en casa con cosas cotidianas, con una idea para cada día.
+• 100 actividades sin pantallas: ideas para jugar en casa con cosas cotidianas, con una idea para cada día.
 • Su progreso: un resumen para los padres de lo que juega y cómo avanza.
 • Recomendaciones para usar los controles parentales del teléfono.
 • Desde la Zona de padres, escríbenos con un correo ya preparado: la app no envía nada por su cuenta.
@@ -58,7 +59,7 @@ En 9 idiomas: español, inglés, portugués, alemán, francés, italiano, japon�
 
 ToddlerLogic brings together logic and attention games made for little ones, with animals, fruit, vehicles and much more.
 
-Seven games
+Eight games
 • Memory: find the matching pairs of cards, from 4 to 16 cards.
 • Shadows: drag each picture onto the shadow with the same shape.
 • Odd one out: tap the one that is not like the others, from shapes and colours to groups like jungle or farm.
@@ -66,6 +67,7 @@ Seven games
 • Sorting: put each thing in its basket, by colour, by size or by both.
 • Opposites: match each picture with its opposite, like the sun and the moon.
 • How many?: match the cards with the same number of things.
+• Traffic light: wait on red and send the cars across when it turns green.
 
 Made for children aged 2 to 5
 • Easy to understand just by looking: no text to read, and an animated hand shows how to play.
@@ -77,7 +79,7 @@ Peace of mind for families
 • No data collected: everything stays on the phone and the games work offline.
 • Parents' Zone protected by a grown-ups-only challenge.
 • Daily play time and bedtime: when they arrive, a calm rest screen appears.
-• Screen-free activities: ideas to play at home with everyday things, with an idea for each day.
+• 100 screen-free activities: ideas to play at home with everyday things, with an idea for each day.
 • Their progress: a summary for parents of what the child plays and how they are doing.
 • Tips for using the phone's own parental controls.
 • From the Parents' Zone, write to us with a ready-made email: the app sends nothing by itself.
@@ -94,7 +96,7 @@ In 9 languages: English, Spanish, Portuguese, German, French, Italian, Japanese,
 
 O ToddlerLogic reúne jogos de lógica e atenção pensados para os pequenos, com animais, frutas, veículos e muito mais.
 
-Sete jogos
+Oito jogos
 • Jogo da memória: encontrar os pares de cartas, de 4 a 16 cartas.
 • Sombras: levar cada desenho até a sombra com a mesma forma.
 • Qual é diferente?: tocar no que não é como os outros, de formas e cores a grupos como selva ou fazenda.
@@ -102,6 +104,7 @@ Sete jogos
 • Classificar: levar cada coisa ao seu cesto, por cor, por tamanho ou pelos dois.
 • Opostos: juntar cada desenho com o seu contrário, como o sol e a lua.
 • Quantos são?: juntar as cartas que têm a mesma quantidade de coisas.
+• Semáforo: esperar no vermelho e fazer os carros passarem quando ficar verde.
 
 Feito para crianças de 2 a 5 anos
 • Dá para entender só olhando: sem textos para ler e com uma mãozinha animada que ensina a jogar.
@@ -113,7 +116,7 @@ Tranquilidade para a família
 • Sem coleta de dados: tudo fica no celular e os jogos funcionam sem internet.
 • Área dos Pais protegida por um desafio para adultos.
 • Tempo de jogo diário e hora de dormir: quando chega a hora, aparece uma tela de descanso tranquila.
-• Atividades sem telas: ideias para brincar em casa com coisas do dia a dia, com uma ideia para cada dia.
+• 100 atividades sem telas: ideias para brincar em casa com coisas do dia a dia, com uma ideia para cada dia.
 • Seu progresso: um resumo para os pais do que a criança joga e de como está avançando.
 • Dicas para usar os controles parentais do próprio celular.
 • Na Área dos Pais, escreva para nós com um e-mail já preparado: o app não envia nada sozinho.
@@ -134,7 +137,7 @@ Em 9 idiomas: português, espanhol, inglês, alemão, francês, italiano, japon�
 
 ToddlerLogic vereint Logik- und Konzentrationsspiele für die Kleinsten, mit Tieren, Obst, Fahrzeugen und vielem mehr.
 
-Sieben Spiele
+Acht Spiele
 • Memory-Spiel: die passenden Kartenpaare finden, von 4 bis 16 Karten.
 • Schatten: jedes Bild zum Schatten mit derselben Form ziehen.
 • Was passt nicht? Das antippen, was anders ist als die anderen, von Formen und Farben bis zu Gruppen wie Dschungel oder Bauernhof.
@@ -142,6 +145,7 @@ Sieben Spiele
 • Sortieren: jedes Ding in seinen Korb legen, nach Farbe, nach Größe oder nach beidem.
 • Gegenteile: jedes Bild mit seinem Gegenteil zusammenbringen, wie Sonne und Mond.
 • Wie viele? Die Karten mit derselben Anzahl von Dingen zusammenbringen.
+• Ampel: bei Rot warten und die Autos bei Grün losfahren lassen.
 
 Gemacht für Kinder von 2 bis 5 Jahren
 • Verständlich durch Hinschauen: keine Texte zum Lesen, und eine animierte Hand zeigt, wie es geht.
@@ -153,7 +157,7 @@ Ein gutes Gefühl für die Familie
 • Keine Datenerfassung: Alles bleibt auf dem Handy, und die Spiele funktionieren ohne Internet.
 • Elternbereich, geschützt durch eine Aufgabe nur für Erwachsene.
 • Tägliche Spielzeit und Schlafenszeit: Wenn es so weit ist, erscheint ein ruhiger Pausenbildschirm.
-• Spiele ohne Bildschirm: Ideen zum Spielen zu Hause mit Alltagsdingen, mit einer Idee für jeden Tag.
+• 100 Spiele ohne Bildschirm: Ideen zum Spielen zu Hause mit Alltagsdingen, mit einer Idee für jeden Tag.
 • Fortschritt: eine Übersicht für Eltern, was das Kind spielt und wie es vorankommt.
 • Tipps zur Nutzung der Kindersicherung des Handys.
 • Aus dem Elternbereich können Sie uns mit einer vorbereiteten E-Mail schreiben: Die App sendet von sich aus nichts.
@@ -174,7 +178,7 @@ In 9 Sprachen: Deutsch, Englisch, Spanisch, Portugiesisch, Französisch, Italien
 
 ToddlerLogic réunit des jeux de logique et d'attention pensés pour les tout-petits, avec des animaux, des fruits, des véhicules et bien plus encore.
 
-Sept jeux
+Huit jeux
 • Jeu de mémoire : retrouver les paires de cartes, de 4 à 16 cartes.
 • Ombres : amener chaque dessin jusqu'à l'ombre qui a la même forme.
 • Lequel est différent ? Toucher celui qui n'est pas comme les autres, des formes et des couleurs jusqu'aux groupes comme la jungle ou la ferme.
@@ -182,6 +186,7 @@ Sept jeux
 • Trier : mettre chaque chose dans son panier, par couleur, par taille ou les deux.
 • Contraires : associer chaque dessin à son contraire, comme le soleil et la lune.
 • Combien ? Associer les cartes qui ont le même nombre de choses.
+• Feu tricolore : attendre au rouge et faire passer les voitures quand il passe au vert.
 
 Conçu pour les enfants de 2 à 5 ans
 • On comprend en regardant : aucun texte à lire, et une main animée montre comment jouer.
@@ -193,7 +198,7 @@ L'esprit tranquille pour la famille
 • Aucune collecte de données : tout reste sur le téléphone et les jeux fonctionnent sans Internet.
 • Espace parents protégé par un défi réservé aux adultes.
 • Temps de jeu quotidien et heure du coucher : le moment venu, un écran de repos tout calme s'affiche.
-• Activités sans écran : des idées pour jouer à la maison avec des objets du quotidien, avec une idée pour chaque jour.
+• 100 activités sans écran : des idées pour jouer à la maison avec des objets du quotidien, avec une idée pour chaque jour.
 • Ses progrès : un résumé pour les parents de ce à quoi joue l'enfant et de la façon dont il avance.
 • Conseils pour utiliser le contrôle parental du téléphone.
 • Depuis l'Espace parents, écrivez-nous avec un e-mail déjà préparé : l'application n'envoie rien d'elle-même.
@@ -214,7 +219,7 @@ En 9 langues : français, anglais, espagnol, portugais, allemand, italien, japo
 
 ToddlerLogic riunisce giochi di logica e attenzione pensati per i più piccoli, con animali, frutta, veicoli e molto altro.
 
-Sette giochi
+Otto giochi
 • Gioco di memoria: trovare le coppie di carte, da 4 a 16 carte.
 • Ombre: portare ogni disegno sull'ombra con la stessa forma.
 • Qual è diverso?: toccare quello che non è come gli altri, dalle forme e dai colori a gruppi come giungla o fattoria.
@@ -222,6 +227,7 @@ Sette giochi
 • Smistare: portare ogni cosa nel suo cesto, per colore, per grandezza o per entrambi.
 • Contrari: abbinare ogni disegno al suo contrario, come il sole e la luna.
 • Quanti sono?: abbinare le carte con lo stesso numero di cose.
+• Semaforo: aspettare col rosso e far passare le auto quando diventa verde.
 
 Pensato per bambini da 2 a 5 anni
 • Si capisce guardando: niente testi da leggere e una manina animata che insegna a giocare.
@@ -233,7 +239,7 @@ Serenità per la famiglia
 • Nessuna raccolta di dati: tutto resta sul telefono e i giochi funzionano senza internet.
 • Area genitori protetta da una prova per adulti.
 • Tempo di gioco giornaliero e ora di dormire: quando arriva il momento, compare una tranquilla schermata di riposo.
-• Attività senza schermi: idee per giocare in casa con oggetti di tutti i giorni, con un'idea per ogni giorno.
+• 100 attività senza schermi: idee per giocare in casa con oggetti di tutti i giorni, con un'idea per ogni giorno.
 • I suoi progressi: un riepilogo per i genitori di cosa gioca il bambino e di come sta andando.
 • Consigli per usare i controlli parentali del telefono.
 • Dall'Area genitori, scrivici con un'email già pronta: l'app non invia nulla da sola.
@@ -254,7 +260,7 @@ In 9 lingue: italiano, spagnolo, inglese, portoghese, tedesco, francese, giappon
 
 ToddlerLogic は、小さなお子さまのための論理と注意力のゲームを集めたアプリです。動物、果物、乗り物など、たくさんの絵が登場します。
 
-7つのゲーム
+8つのゲーム
 • 神経衰弱ゲーム：同じカードのペアを見つけます。カードは4枚から16枚まで。
 • かげあわせ：それぞれの絵を、同じ形のかげまで動かします。
 • どれが ちがう？：ほかと違うものをタップします。形や色から、ジャングルや農場などのグループまで。
@@ -262,6 +268,7 @@ ToddlerLogic は、小さなお子さまのための論理と注意力のゲー�
 • なかまわけ：色や大きさ、またはその両方で、ものをかごに分けます。
 • はんたいことば：太陽と月のように、反対のもの同士の絵を合わせます。
 • いくつ？：同じ数のものが描かれたカードを合わせます。
+• しんごう：赤のあいだは待って、青になったら車を進ませます。
 
 2〜5歳のお子さまのために
 • 見るだけでわかります。読む文字はなく、動く手が遊び方を教えてくれます。
@@ -273,7 +280,7 @@ ToddlerLogic は、小さなお子さまのための論理と注意力のゲー�
 • データを収集しません。すべてスマートフォンの中に残り、ゲームはインターネットなしで遊べます。
 • 保護者エリアは、大人向けのチャレンジで守られています。
 • 1日の遊ぶ時間とおやすみの時間：時間になると、落ち着いた休憩画面が表示されます。
-• 画面を使わない遊び：身近なもので家で遊べるアイデアを、毎日ひとつずつご紹介します。
+• 画面を使わない遊び100種類：身近なもので家で遊べるアイデアを、毎日ひとつずつご紹介します。
 • これまでの成長：お子さまが何で遊び、どう進んでいるかを保護者向けにまとめます。
 • スマートフォン本体のペアレンタル コントロールを使うためのアドバイス。
 • 保護者エリアから、用意されたメールでご連絡いただけます。アプリが自動で何かを送ることはありません。
@@ -294,7 +301,7 @@ ToddlerLogic は、小さなお子さまのための論理と注意力のゲー�
 
 ToddlerLogic은 어린아이를 위한 논리·집중력 게임을 모은 앱이에요. 동물, 과일, 탈것 등 다양한 그림이 나와요.
 
-일곱 가지 게임
+여덟 가지 게임
 • 기억력 게임: 같은 카드 짝을 찾아요. 카드는 4장부터 16장까지예요.
 • 그림자: 각 그림을 모양이 같은 그림자로 옮겨요.
 • 어느 그림이 다를까요?: 다른 것들과 다른 하나를 눌러요. 모양과 색깔부터 정글이나 농장 같은 무리까지 있어요.
@@ -302,6 +309,7 @@ ToddlerLogic은 어린아이를 위한 논리·집중력 게임을 모은 앱이
 • 분류하기: 색깔이나 크기, 또는 둘 다에 따라 물건을 바구니에 넣어요.
 • 반대말: 해와 달처럼 서로 반대인 그림을 짝지어요.
 • 몇 개일까?: 물건 개수가 같은 카드를 짝지어요.
+• 신호등: 빨간불에는 기다리고, 초록불이 되면 자동차를 보내요.
 
 2~5세 아이를 위해 만들었어요
 • 보기만 해도 알 수 있어요. 읽을 글자가 없고, 움직이는 손이 노는 방법을 알려 줘요.
@@ -313,7 +321,7 @@ ToddlerLogic은 어린아이를 위한 논리·집중력 게임을 모은 앱이
 • 데이터를 수집하지 않아요. 모든 정보는 휴대폰에만 남고, 게임은 인터넷 없이 할 수 있어요.
 • 부모 공간은 어른만 풀 수 있는 문제로 보호돼요.
 • 하루 놀이 시간과 잠자는 시간: 시간이 되면 차분한 휴식 화면이 나타나요.
-• 화면 없는 놀이: 집에 있는 물건으로 할 수 있는 놀이 아이디어를 매일 하나씩 알려 드려요.
+• 화면 없는 놀이 100가지: 집에 있는 물건으로 할 수 있는 놀이 아이디어를 매일 하나씩 알려 드려요.
 • 아이의 성장: 아이가 무엇을 하고 어떻게 나아가고 있는지 부모님께 요약해 드려요.
 • 휴대폰 자체의 자녀 보호 기능을 활용하는 방법을 알려 드려요.
 • 부모 공간에서 미리 작성된 메일로 연락하실 수 있어요. 앱이 스스로 보내는 것은 없어요.
@@ -334,7 +342,7 @@ ToddlerLogic은 어린아이를 위한 논리·집중력 게임을 모은 앱이
 
 ToddlerLogic يجمع ألعاب منطق وانتباه مصمَّمة للصغار، مع حيوانات وفواكه ومركبات وأشياء أخرى كثيرة.
 
-سبع ألعاب
+ثماني ألعاب
 • لعبة الذاكرة: العثور على أزواج البطاقات المتطابقة، من 4 إلى 16 بطاقة.
 • الظلال: سحب كل رسمة إلى الظل الذي له الشكل نفسه.
 • أيها مختلف؟: لمس الشيء الذي لا يشبه البقية، من الأشكال والألوان إلى مجموعات مثل الغابة أو المزرعة.
@@ -342,6 +350,7 @@ ToddlerLogic يجمع ألعاب منطق وانتباه مصمَّمة للصغ
 • التصنيف: وضع كل شيء في سلته، حسب اللون أو الحجم أو كليهما.
 • الأضداد: مطابقة كل رسمة مع ضدها، مثل الشمس والقمر.
 • كم عددها؟: مطابقة البطاقات التي فيها العدد نفسه من الأشياء.
+• إشارة المرور: الانتظار عند الأحمر وتمرير السيارات عندما تصبح خضراء.
 
 مصمَّم للأطفال من 2 إلى 5 سنوات
 • يُفهم بالنظر: لا نصوص للقراءة، ويد متحركة تعلّم طريقة اللعب.
@@ -353,7 +362,7 @@ ToddlerLogic يجمع ألعاب منطق وانتباه مصمَّمة للصغ
 • بلا جمع بيانات: يبقى كل شيء على الهاتف وتعمل الألعاب دون إنترنت.
 • ركن الوالدين محمي بتحدٍّ للكبار.
 • وقت لعب يومي ووقت للنوم: عند حلوله تظهر شاشة استراحة هادئة.
-• أنشطة بلا شاشات: أفكار للعب في البيت بأشياء يومية، مع فكرة لكل يوم.
+• 100 نشاط بلا شاشات: أفكار للعب في البيت بأشياء يومية، مع فكرة لكل يوم.
 • تقدّم طفلك: ملخص للوالدين عمّا يلعبه وكيف يتقدّم.
 • نصائح لاستخدام أدوات الرقابة الأبوية في الهاتف.
 • من ركن الوالدين، راسلنا برسالة بريد جاهزة: التطبيق لا يرسل شيئًا من تلقاء نفسه.
@@ -378,6 +387,60 @@ ToddlerLogic يجمع ألعاب منطق وانتباه مصمَّمة للصغ
 - Capturas de Sombras y de «¿Cuál es diferente?»: faltan (hacerlas en el moto g55 con la versión `1.0.0-rc.5`, que trae las medallas nuevas y el niño en las celebraciones).
 
 ## Novedades de la versión (campo «Notas de la versión» de Play Console, máx. 500 caracteres)
+
+**`1.1.0` · es-419** (producción):
+
+> Nuevo juego: Semáforo. Espera en rojo y haz pasar los coches cuando se pone verde, mientras cruzan los patitos. Practica esperar el turno, en ocho rondas.
+> 100 actividades sin pantallas para jugar en casa.
+> Tus medallas y estrellas se conservan.
+
+**`1.1.0` · en-US** (production):
+
+> New game: Traffic light. Wait on red and send the cars across when it turns green, while the ducklings cross. It practises waiting, across eight rounds.
+> 100 screen-free activities to play at home.
+> Your medals and stars are kept.
+
+**`1.1.0` · pt-BR**:
+
+> Novo jogo: Semáforo. Espere no vermelho e faça os carros passarem quando ficar verde, enquanto os patinhos atravessam. Treina esperar a vez, em oito rodadas.
+> 100 atividades sem telas para brincar em casa.
+> Suas medalhas e estrelas são mantidas.
+
+**`1.1.0` · de-DE**:
+
+> Neues Spiel: Ampel. Bei Rot warten und die Autos bei Grün losfahren lassen, während die Entenküken über die Straße gehen. Übt das Warten, in acht Runden.
+> 100 Spiele ohne Bildschirm für zu Hause.
+> Deine Medaillen und Sterne bleiben erhalten.
+
+**`1.1.0` · fr-FR**:
+
+> Nouveau jeu : Feu tricolore. Attendre au rouge et faire passer les voitures au vert, pendant que les canetons traversent. Pour apprendre à attendre, en huit manches.
+> 100 activités sans écran à faire à la maison.
+> Tes médailles et tes étoiles sont conservées.
+
+**`1.1.0` · it-IT**:
+
+> Nuovo gioco: Semaforo. Aspetta col rosso e fai passare le auto quando diventa verde, mentre attraversano gli anatroccoli. Allena ad aspettare, in otto fasi.
+> 100 attività senza schermi da fare in casa.
+> Medaglie e stelle restano.
+
+**`1.1.0` · ja-JP**:
+
+> 新しいゲーム「しんごう」：赤のあいだは待って、青になったら車を進ませよう。アヒルの親子も横断歩道をわたります。待つ練習が8つのラウンドで少しずつ進みます。
+> 画面を使わない遊びが100種類に。
+> メダルと星はそのまま残ります。
+
+**`1.1.0` · ko-KR**:
+
+> 새 게임 「신호등」: 빨간불에는 기다리고, 초록불이 되면 자동차를 보내요. 오리 가족도 건널목을 건너요. 8개의 라운드에서 기다리는 연습을 해요.
+> 화면 없는 놀이 100가지.
+> 메달과 별은 그대로 남아요.
+
+**`1.1.0` · ar**:
+
+> لعبة جديدة: إشارة المرور. انتظر عند الأحمر ومرّر السيارات عندما تصبح خضراء، بينما تعبر صغار البط. تدريب على الانتظار على مدى ثماني جولات.
+> 100 نشاط بلا شاشات للعب في البيت.
+> تبقى ميدالياتك ونجومك كما هي.
 
 **`1.0.0` · es-419** (producción):
 
