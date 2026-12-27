@@ -218,6 +218,26 @@ void main() {
           .founder, isTrue, reason: 'a founder stays a founder after saving');
     });
 
+    // HU-006 entrega 4: la prueba real del pago lee a todos como no fundadores
+    // y no decide nada al guardar.
+    test('with founders ignored, a founder reads as not one and is saved undecided', () {
+      final bool wasFree = AccessPolicy.everythingFree;
+      addTearDown(() {
+        AccessPolicy.everythingFree = wasFree;
+        AccessPolicy.foundersIgnored = false;
+      });
+      AccessPolicy.everythingFree = false;
+      AccessPolicy.foundersIgnored = true;
+      expect(const UserProfileHiveModel(isPremium: false, isSoundEnabled: true, founder: true).toEntity().founder,
+          isFalse);
+      expect(const UserProfileHiveModel(isPremium: false, isSoundEnabled: true).toEntity().founder, isFalse);
+      final UserProfileHiveModel saved =
+          UserProfileHiveModel.fromEntity(const UserProfile(isPremium: true, isSoundEnabled: true));
+      expect(saved.founder, isNull, reason: 'back in a normal version, still a founder');
+      AccessPolicy.foundersIgnored = false;
+      expect(saved.toEntity().founder, isTrue);
+    });
+
     test('saveUserProfile stores the persistence model under the fixed key', () async {
       const userProfile = UserProfile(isPremium: true, isSoundEnabled: true);
       when(() => userProfileBox.put(any(), any())).thenAnswer((_) async {});

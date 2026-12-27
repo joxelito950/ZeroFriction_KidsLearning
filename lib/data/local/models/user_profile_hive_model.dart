@@ -37,7 +37,8 @@ class UserProfileHiveModel {
       // Mientras todo sea gratis (D-040), sin decidir: quien guarde su perfil
       // antes de que salga el pago será fundador, sea cual sea la versión gratis
       // que instaló. Solo la versión con pago guarda «no» a quien llega después.
-      founder: entity.founder ? true : (AccessPolicy.everythingFree ? null : false),
+      // En la prueba real del pago (solo depuración), tampoco se decide nada.
+      founder: entity.founder ? true : (AccessPolicy.everythingFree || AccessPolicy.foundersIgnored ? null : false),
     );
   }
 
@@ -86,7 +87,7 @@ class UserProfileHiveModel {
       languageCode: languageCode,
       highestSeenDate: highestSeenDate,
       activityHiddenOn: activityHiddenOn,
-      founder: founder ?? true,
+      founder: !AccessPolicy.foundersIgnored && (founder ?? true),
       // Un perfil anterior a HU-041 había visto lo de `1.0.0-rc.5` (sección 5).
       discovery: opens == null || features == null
           ? Discovery.beforeNews()

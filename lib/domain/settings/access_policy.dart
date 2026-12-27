@@ -11,6 +11,12 @@ abstract final class AccessPolicy {
   /// lo ponen a `false` para probarlas tal como serán.
   static bool everythingFree = true;
 
+  /// Solo en depuración, para la prueba real del pago (HU-006 entrega 4,
+  /// `--dart-define=PREMIUM_PLAY_TEST=true`): el perfil se lee como «no
+  /// fundador», para poder comprar en un teléfono que ya lo era. Se guarda
+  /// como «sin decidir», que en la versión normal vuelve a ser fundador.
+  static bool foundersIgnored = false;
+
   /// Si se juega con lo Premium: comprado o, mientras dure D-040, para todos.
   static bool hasPremium({required bool purchased}) => everythingFree || purchased;
 }

@@ -242,3 +242,38 @@ Pedido del dueño: que la sección exista desde ahora y diga a cada adulto si es
 - **Todos son fundadores** mientras todo es gratis (§15): la fila dice «Activo en este teléfono · fundador» y la página, el agradecimiento con su leyenda: **solo vale en este teléfono; se pierde al borrar los datos de la app, desinstalarla o cambiar de teléfono** (texto ampliado en los 9 idiomas). Sin botones de comprar ni de restaurar.
 - **La página muestra qué incluye Premium también a quien ya lo tiene** (antes solo a quien no lo tenía), sin la invitación a comprar.
 - Con el pago publicado no cambia nada: `GooglePlayPremiumStore`, botón con el precio y «Restaurar compra» para quien no es fundador.
+
+### 15.5 Entrega 4, en curso desde el 2026-12-27 (`feature/hu-006-4-real-purchase-test`): la prueba real
+
+**Situación:** el producto `premium` está creado y activo en Play Console (2,99 USD, opción `compra-unica`). La `1.0.0` está publicada y la `1.1.0`, en revisión; las dos siguen con «todo gratis» (D-040).
+
+**Qué dice Google** (consultado el 2026-12-27 en la documentación de prueba de Play Billing y en las páginas de ayuda 6062777 y 2741495):
+- Un **probador de licencias** puede comprar desde una app instalada a mano, **incluso firmada con la clave de depuración**. Tienen que coincidir el nombre del paquete y la cuenta.
+- La app tiene que estar publicada en algún canal (lo está en producción) y el producto, activo.
+- Si la app no vino de Play, la compra se hace con la **primera cuenta del teléfono**: tiene que estar en la lista de probadores de licencias.
+- Medios de pago de prueba: «siempre aprueba», «siempre rechaza» y las tarjetas lentas, que aprueban o rechazan a los pocos minutos. Si la app no confirma la compra en 3 minutos, Google la reembolsa sola.
+- Para volver a comprar con la misma cuenta, se reembolsa y revoca el pedido en Play Console → Gestión de pedidos. Un reembolso no se puede deshacer.
+
+**El interruptor `PREMIUM_PLAY_TEST`** (solo en depuración, como `PREMIUM_DEBUG`):
+- apaga «todo gratis» y usa la tienda real de Google Play;
+- lee el perfil como **no fundador** (`AccessPolicy.foundersIgnored`), para poder comprar en el moto g55, que ya era fundador. Al guardar deja «sin decidir», que en la versión normal vuelve a ser fundador, así que el moto no pierde nada;
+- en el release no se compila (`kDebugMode`): lo vigila un test de arquitectura.
+
+```powershell
+flutter build apk --debug --dart-define=PREMIUM_PLAY_TEST=true
+adb install -r build\app\outputs\flutter-apk\app-debug.apk   # conserva el progreso
+```
+
+**Plan de prueba en el moto g55** (Zona de Padres → Premium):
+
+| # | Paso | Se espera |
+|---|---|---|
+| P1 | Abrir «Premium» | Precio de Google Play (2,99 USD o su equivalente local), botón «Comprar» y «Restaurar compra»; sin Premium, las rondas de oro en adelante se juegan como plata (D-043) |
+| P2 | Comprar con «siempre rechaza» | Vuelve sin Premium y sin mensaje de error duro |
+| P3 | Comprar con «siempre aprueba» | «Activo»; se abren las rondas y «Jugar sin tiempo»; no llega el correo de cancelación a los 3 minutos (la compra se confirmó) |
+| P4 | Cerrar y abrir la app | Sigue activo |
+| P5 | «Restaurar compra» | Sigue activo, sin volver a cobrar |
+| P6 | Reembolsar y revocar el pedido en Play Console; volver a abrir la app | Pierde Premium y los ajustes Premium vuelven a los gratis |
+| P7 | Comprar con la tarjeta lenta que aprueba | «Pago pendiente» y, a los minutos, «Activo» |
+| P8 | Reembolsar y revocar; volver a instalar la versión normal (`--release`, sin interruptor) | Vuelve a ser fundador, con todo su progreso |
+

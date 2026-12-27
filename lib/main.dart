@@ -44,6 +44,11 @@ Future<HivePersistenceRepository> createRepository({required String hivePath}) a
 /// `flutter run --dart-define=PREMIUM_DEBUG=true` (HU-006 R11).
 const bool _premiumDebug = bool.fromEnvironment('PREMIUM_DEBUG');
 
+/// `--dart-define=PREMIUM_PLAY_TEST=true` (HU-006 entrega 4): la versión con
+/// pago contra la tienda real de Google Play, para que un probador de licencias
+/// compre sin cobro, también en un teléfono que ya era fundador.
+const bool _premiumPlayTest = bool.fromEnvironment('PREMIUM_PLAY_TEST');
+
 void main() async {
   // Asegura que los bindings de Flutter estén listos antes de inicializar Hive
   WidgetsFlutterBinding.ensureInitialized();
@@ -64,6 +69,11 @@ void main() async {
   // tienda falsa, para probar todo lo Premium sin pagar. `kDebugMode` es
   // constante: en el release esto ni se compila (test de arquitectura).
   if (kDebugMode && _premiumDebug) AccessPolicy.everythingFree = false;
+  // Solo en depuración (HU-006 entrega 4): la tienda real y sin fundadores.
+  if (kDebugMode && _premiumPlayTest) {
+    AccessPolicy.everythingFree = false;
+    AccessPolicy.foundersIgnored = true;
+  }
   final IPremiumStore premiumStore = kDebugMode && _premiumDebug
       ? FakePremiumStore()
       // Google Play Billing solo existe con el pago publicado: mientras todo es

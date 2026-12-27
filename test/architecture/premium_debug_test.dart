@@ -30,4 +30,22 @@ void main() {
     expect(main, contains("bool.fromEnvironment('PREMIUM_DEBUG')"));
     expect(main, contains('if (kDebugMode && _premiumDebug) AccessPolicy.everythingFree = false;'));
   });
+
+  test('the real-store test switch (HU-006 delivery 4) is debug-only too', () {
+    final String main = File('lib/main.dart').readAsStringSync();
+    expect(main, contains("bool.fromEnvironment('PREMIUM_PLAY_TEST')"));
+    final List<String> offenders = [];
+    for (final File file in Directory('lib').listSync(recursive: true).whereType<File>()) {
+      if (!file.path.endsWith('.dart')) continue;
+      final String source = file.readAsStringSync();
+      for (final Match match in RegExp(r'foundersIgnored = true').allMatches(source)) {
+        final int start = source.lastIndexOf(RegExp(r'if \('), match.start);
+        if (start < 0 || !source.substring(start, match.start).contains('kDebugMode && _premiumPlayTest')) {
+          offenders.add(file.path);
+        }
+      }
+    }
+    expect(offenders, isEmpty, reason: 'foundersIgnored set outside the debug switch');
+    expect(main, contains('foundersIgnored = true'));
+  });
 }
