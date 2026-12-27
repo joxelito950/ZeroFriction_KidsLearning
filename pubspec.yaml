@@ -2,7 +2,7 @@ name: toddler_logic
 description: Local-first cognitive development app for toddlers.
 publish_to: 'none'
 
-version: 1.0.0+12
+version: 1.1.0+13
 
 environment:
   sdk: '>=3.3.0 <4.0.0'
