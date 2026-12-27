@@ -69,7 +69,7 @@ Comprobado con la documentación de Google el 2026-12-11.
 2. Monetizar con Play → Productos → **Productos únicos** → **Crear producto único**.
 3. **ID del producto: `premium`** (en minúsculas; no se puede cambiar ni reutilizar, y la app lo busca así). Nombre: `Premium`. Descripción (200 caracteres como máximo): «Un único pago. Desbloquea las rondas avanzadas de los juegos, «Jugar sin tiempo» y los juegos Premium que lleguen después.» En inglés: «One-time payment. Unlocks the advanced rounds of the games, «Play without time» and the Premium games still to come.»
 4. Impuestos y cumplimiento: **contenido digital**.
-   - **Icono** (opcional; PNG de 32 bits, 1:1, de 512 a 1080 px, sin texto, promociones ni elementos de marca): [premium-icon.png](premium-icon.png), la medalla de diamante de la app sobre crema, a 1024 px. Se generó con el mismo `MedalBadge` que usa la app (2026-12-27).
+   - **Icono** (opcional; PNG de 32 bits, 1:1, de 512 a 1080 px, sin texto, promociones ni elementos de marca): [premium-icon.png](premium-icon.png), un diamante con dos estrellas en el estilo 3D de los iconos de los juegos, a 1080 × 1080 px. Original de 1254 px en [`docs/brand/fuentes/icono-premium-diamante.png`](../brand/fuentes/icono-premium-diamante.png), reducido sin recortar (2026-12-27).
 5. **Opción de compra:** ID `compra-unica` (también permanente), tipo **Comprar**, una unidad por compra. Si aparece «compatible con versiones anteriores», dejarla marcada (la app usa Play Billing 9.1, no la necesita).
 6. **Precio:** Definir precios → Edición masiva → todos los países → **2,99 USD** → Aplicar. Disponible en todos los países.
 7. **Activar.** En borrador la app no lo ve; puede tardar unas horas en servirse.
